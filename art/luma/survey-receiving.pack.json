@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "blend": "survey-receiving.blend",
+  "palettes": {
+    "receiving-enamel": {
+      "material": "LUMA colorway enamel",
+      "options": [
+        { "id": "celadon", "name": "Celadon", "color": "#ffffff" },
+        { "id": "glacier", "name": "Glacier", "color": "#9dcde7" },
+        { "id": "iris", "name": "Iris", "color": "#b4b7e0" }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "id": "luma/survey-return-scanner",
+      "name": "Survey return scanner",
+      "target": "outdoor",
+      "category": "Science and survey",
+      "collection": "survey-return-scanner",
+      "palette": "receiving-enamel",
+      "rigidParts": ["ReceivingCassetteTray", "ReceivingScanBridge", "ReceivingOpticalHead"],
+      "timeline": { "name": "Cassette inspection", "last": 205 }
+    },
+    {
+      "id": "luma/survey-optical-cassette",
+      "name": "Survey optical cassette",
+      "target": "outdoor",
+      "category": "Science and survey",
+      "collection": "survey-optical-cassette",
+      "batchStatic": true
+    }
+  ]
+}

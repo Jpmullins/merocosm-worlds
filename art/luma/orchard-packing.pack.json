@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "blend": "orchard-packing.blend",
+  "entries": [
+    {
+      "id": "luma/orchard-packing-intake",
+      "name": "Orchard tray intake lift",
+      "target": "outdoor",
+      "category": "Harvest equipment",
+      "collection": "orchard-packing-intake",
+      "rigidParts": ["OrchardIntakeLift","OrchardIntakeLeadScrew"],
+      "timeline": { "name": "Lift the intake tray", "last": 217 }
+    },
+    {
+      "id": "luma/orchard-packing-washer",
+      "name": "Glazed orchard rinse tunnel",
+      "target": "outdoor",
+      "category": "Harvest equipment",
+      "collection": "orchard-packing-washer",
+      "rigidParts": ["OrchardRinseManifold","OrchardRinseDrops"],
+      "timeline": { "name": "Rinse and pulse the drying manifold", "last": 91 }
+    },
+    {
+      "id": "luma/orchard-packing-grader",
+      "name": "Orchard optical grader",
+      "target": "outdoor",
+      "category": "Harvest equipment",
+      "collection": "orchard-packing-grader",
+      "rigidParts": ["OrchardGradeCarriage","OrchardGradeOptics"],
+      "timeline": { "name": "Inspect the tray with the optical carriage", "last": 83 }
+    },
+    {
+      "id": "luma/orchard-packing-collection",
+      "name": "Orchard tray collection bay",
+      "target": "outdoor",
+      "category": "Harvest equipment",
+      "collection": "orchard-packing-collection",
+      "rigidParts": ["OrchardCollectionLift","OrchardCollectionGate"],
+      "timeline": { "name": "Lower the collection tray", "last": 145 }
+    },
+    {
+      "id": "luma/orchard-packing-tray",
+      "name": "Vented apricot harvest tray",
+      "target": "outdoor",
+      "category": "Harvest equipment",
+      "collection": "orchard-packing-tray",
+      "batchStatic": true
+    }
+  ]
+}

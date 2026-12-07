@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "blend": "tram-platform.blend",
+  "entries": [
+    {
+      "id": "luma/tram-boarding-gate",
+      "name": "Tram boarding gate",
+      "target": "outdoor",
+      "category": "Transit",
+      "collection": "tram-boarding-gate",
+      "rigidParts": ["BoardingGateFront", "BoardingGateRear"],
+      "timeline": { "name": "Glazed gate opening and closing", "last": 157 }
+    },
+    {
+      "id": "luma/tram-platform-signal",
+      "name": "Tram platform arrival sign",
+      "target": "outdoor",
+      "category": "Transit",
+      "collection": "tram-platform-signal",
+      "rigidParts": ["BoardingSignalDrum"],
+      "timeline": { "name": "Arrival and boarding indications", "last": 157 }
+    }
+  ]
+}

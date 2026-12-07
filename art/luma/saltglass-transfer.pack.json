@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "blend": "saltglass-transfer.blend",
+  "entries": [
+    {
+      "id": "luma/saltglass-sample-gantry",
+      "name": "Saltglass cassette transfer gantry",
+      "target": "outdoor",
+      "category": "Harbor field equipment",
+      "collection": "saltglass-sample-gantry",
+      "rigidParts": ["SaltglassWinchCarriage", "SaltglassTwinCables", "SaltglassCassetteCoupler"],
+      "timeline": { "name": "Transfer the water-sample cassette", "last": 121 }
+    },
+    {
+      "id": "luma/saltglass-cassette-rack",
+      "name": "Saltglass cassette receiving rack",
+      "target": "outdoor",
+      "category": "Harbor field equipment",
+      "collection": "saltglass-cassette-rack",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/saltglass-sample-cassette",
+      "name": "Saltglass water-sample cassette",
+      "target": "outdoor",
+      "category": "Harbor field equipment",
+      "collection": "saltglass-sample-cassette",
+      "batchStatic": true
+    }
+  ]
+}

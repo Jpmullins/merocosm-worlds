@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "blend": "saltglass-skiff.blend",
+  "entries": [
+    {
+      "id": "luma/saltglass-survey-skiff",
+      "name": "Tideglass survey skiff",
+      "target": "vehicle",
+      "category": "Coastal survey",
+      "collection": "saltglass-survey-skiff",
+      "rigidParts": ["SkiffSamplingHinge", "SkiffWaterline", "SkiffProbeTip"],
+      "timeline": { "name": "Lower the sampling arm", "last": 111 },
+      "ambientClip": "Lower the sampling arm"
+    },
+    {
+      "id": "luma/saltglass-service-dock",
+      "name": "Saltglass service dock",
+      "target": "outdoor",
+      "category": "Coastal",
+      "collection": "saltglass-service-dock",
+      "batchStatic": true
+    }
+  ]
+}

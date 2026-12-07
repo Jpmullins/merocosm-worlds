@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "blend": "alder-heron.blend",
+  "entries": [
+    {
+      "id": "luma/alder-blue-heron",
+      "name": "Alder blue heron",
+      "target": "wildlife",
+      "category": "Creek wildlife",
+      "collection": "alder-blue-heron",
+      "rigidParts": [
+        "HeronBreast", "HeronHead", "HeronCatch", "HeronBeakTip",
+        "HeronLeftThigh", "HeronLeftShin", "HeronLeftFoot",
+        "HeronRightThigh", "HeronRightShin", "HeronRightFoot"
+      ],
+      "timeline": { "name": "Wade, watch and strike", "last": 241 }
+    },
+    {
+      "id": "luma/alder-heron-shelf",
+      "name": "Alder heron shallows shelf",
+      "target": "outdoor",
+      "category": "Creek wildlife",
+      "collection": "alder-heron-shelf",
+      "batchStatic": true
+    }
+  ]
+}

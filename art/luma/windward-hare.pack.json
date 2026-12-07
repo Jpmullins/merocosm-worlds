@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "blend": "windward-hare.blend",
+  "entries": [
+    {
+      "id": "luma/windward-hare",
+      "name": "Windward meadow hare",
+      "target": "wildlife",
+      "category": "Meadow wildlife",
+      "collection": "windward-hare",
+      "timeline": { "name": "Graze and bound", "last": 337 }
+    },
+    {
+      "id": "luma/windward-hare-refuge",
+      "name": "Windward hare refuge",
+      "target": "outdoor",
+      "category": "Planting",
+      "collection": "windward-hare-refuge",
+      "batchStatic": true
+    }
+  ]
+}

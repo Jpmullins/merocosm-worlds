@@ -1,0 +1,61 @@
+{
+  "buildings": {
+    "luma/research-hall": "Research hall",
+    "luma/studio-hall": "Studio hall",
+    "luma/commons-hall": "Review commons",
+    "luma/greenhouse": "Greenhouse",
+    "luma/supply-depot": "Supply depot",
+    "luma/observatory": "Observatory",
+    "luma/flight-hangar": "Flight hangar",
+    "luma/survey-hub": "Survey hub",
+    "luma/field-operations": "Field operations pavilion",
+    "luma/field-outpost": "Field outpost",
+    "luma/tram-station": "Tram platform"
+  },
+  "surroundings": {
+    "luma/serviceberry-tree": "Serviceberry tree",
+    "luma/apricot-tree": "Apricot tree",
+    "luma/rain-garden": "Rain garden planting bed",
+    "luma/garden-pavilion": "Garden shade pavilion",
+    "luma/path-light": "Path light",
+    "luma/meadow-strip": "Meadow planting strip",
+    "luma/campus-crossing": "Campus crossing",
+    "luma/campus-waypoint": "Campus waypoint",
+    "luma/panoramic-wall": "Panoramic habitat wall",
+    "luma/floor-deck": "Habitat floor deck"
+  },
+  "equipment": {
+    "luma/flight-apron": "Hangar landing apron",
+    "luma/field-apron": "Outpost landing apron",
+    "luma/survey-hub-apron": "Survey hub apron",
+    "luma/survey-charge-pad": "Survey charging pad",
+    "luma/flight-controller": "Flight yard controller",
+    "luma/field-beacon": "Field beacon",
+    "luma/weather-station": "Weather station",
+    "luma/rover-transfer-bay": "Rover transfer bay",
+    "luma/tram-track": "Tram track module",
+    "luma/campus-tram": "Campus tram",
+    "luma/freight-lift": "Articulated freight lift",
+    "luma/freight-tote": "Field cargo tote"
+  },
+  "vehicles": {
+    "survey-drone": "LUMA Survey drone",
+    "survey-scout": "LUMA Scout",
+    "survey-relay": "LUMA Link relay",
+    "survey-kingfisher": "LUMA Kingfisher shoreline drone",
+    "survey-skylark": "LUMA Skylark canopy drone",
+    "courier": "Campus courier",
+    "service-rover": "Ground service rover",
+    "freight-rover": "Open-bed freight rover"
+  },
+  "wildlife": {
+    "luma/meadow-butterfly": "Meadow butterfly"
+  },
+  "crew": {
+    "luma-field": "Field technician",
+    "luma-studio": "Studio operator",
+    "luma-review": "Review facilitator",
+    "luma-courier": "Field courier",
+    "luma-guide": "Garden guide"
+  }
+}

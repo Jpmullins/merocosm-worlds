@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "blend": "estuary.blend",
+  "entries": [
+    {
+      "id": "luma/waterline-profiler",
+      "name": "Waterline profiler",
+      "target": "outdoor",
+      "category": "Instruments",
+      "collection": "waterline-profiler",
+      "timeline": { "name": "Waterline optical sweep", "last": 97 }
+    },
+    {
+      "id": "luma/estuary-reed-bank",
+      "name": "Estuary reed bank",
+      "target": "outdoor",
+      "category": "Waterfront",
+      "collection": "estuary-reed-bank",
+      "batchStatic": true
+    }
+  ]
+}

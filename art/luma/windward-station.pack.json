@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "blend": "windward-station.blend",
+  "entries": [
+    {
+      "id": "luma/windward-aerostat",
+      "name": "Windward weather aerostat",
+      "target": "outdoor",
+      "category": "Science and survey",
+      "collection": "windward-aerostat",
+      "rigidParts": [
+        "WindwardEnvelope", "WindwardOptics", "WindwardCapstan", "WindwardGuide", "WindwardTowEye", "WindwardTether01", "WindwardTether02",
+        "WindwardTether03", "WindwardTether04", "WindwardTether05", "WindwardTether06", "WindwardTether07", "WindwardTether08"
+      ],
+      "timeline": { "name": "Tether and instrument drift", "last": 241 },
+      "ambientClip": "Tether and instrument drift"
+    },
+    {
+      "id": "luma/windward-observation-seat",
+      "name": "Windward observation seat",
+      "target": "outdoor",
+      "category": "Seating",
+      "collection": "windward-observation-seat",
+      "rigidParts": [
+        "WindwardSeatVane01", "WindwardSeatVane02", "WindwardSeatVane03", "WindwardSeatVane04",
+        "WindwardSeatVane05", "WindwardSeatVane06", "WindwardSeatVane07"
+      ],
+      "timeline": { "name": "Breeze across the ceramic leaves", "last": 193 },
+      "ambientClip": "Breeze across the ceramic leaves"
+    }
+  ]
+}

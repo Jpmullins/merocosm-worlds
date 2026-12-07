@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "blend": "windward-chimes.blend",
+  "entries": [{
+    "id": "luma/windward-chimes",
+    "name": "Windward listening chimes",
+    "target": "outdoor",
+    "category": "Weather and gardens",
+    "collection": "windward-chimes",
+    "rigidParts": ["ChimeStriker", "ChimePipe1", "ChimePipe2", "ChimePipe3", "ChimePipe4"],
+    "timeline": { "name": "Listen to the breeze", "last": 241 }
+  }]
+}

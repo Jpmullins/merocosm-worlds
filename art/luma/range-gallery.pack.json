@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "blend": "range-gallery.blend",
+  "entries": [
+    {
+      "id": "luma/range-gallery-shelter",
+      "name": "Range gallery shelter",
+      "target": "outdoor",
+      "category": "Walkways",
+      "collection": "range-gallery-shelter",
+      "rigidParts": ["GalleryWalkwayPort_0", "GalleryWalkwayPort_2"]
+    },
+    {
+      "id": "luma/range-flight-atlas",
+      "name": "Range flight atlas",
+      "target": "outdoor",
+      "category": "Science and survey",
+      "collection": "range-flight-atlas",
+      "rigidParts": ["FlightAtlasMap", "FlightAtlasCorner", "FlightAtlasPointer01", "FlightAtlasPointer02", "FlightAtlasPointer03", "FlightAtlasPointer04"],
+      "timeline": { "name": "Four-formation flyover", "last": 193 }
+    }
+  ]
+}

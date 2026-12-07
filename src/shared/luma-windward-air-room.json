@@ -1,0 +1,8 @@
+[
+  { "id": "air-filter-chamber", "asset": "luma/windward-filter-chamber", "x": -2.24, "z": -2.33, "rotation": 0, "scale": 1 },
+  { "id": "wind-profile-recorder", "asset": "luma/windward-profile-recorder", "x": 1.86, "z": -2.39, "rotation": 0, "scale": 1 },
+  { "id": "filter-prep-island", "asset": "luma/windward-cassette-island", "x": 1.55, "z": 1.06, "rotation": 1, "scale": 1 },
+  { "id": "sample-review-console", "asset": "luma/standing-console", "x": -3.54, "z": 0.64, "rotation": 1, "scale": 1 },
+  { "id": "scout-wind-tunnel", "asset": "luma/scout-wind-tunnel", "x": 3.46, "z": 2.95, "rotation": 3, "scale": 1 },
+  { "id": "air-lab-planting", "asset": "luma/planter", "x": -3.58, "z": 3.30, "rotation": 0, "scale": 0.8 }
+]

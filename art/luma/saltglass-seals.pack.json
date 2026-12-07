@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "blend": "saltglass-seals.blend",
+  "entries": [
+    {
+      "id": "luma/saltglass-harbor-seal",
+      "name": "Saltglass harbor seal",
+      "target": "wildlife",
+      "category": "Coastal wildlife",
+      "collection": "saltglass-harbor-seal",
+      "timeline": { "name": "Breathe and listen", "last": 337 }
+    },
+    {
+      "id": "luma/saltglass-seal-ledge",
+      "name": "Saltglass seal ledge",
+      "target": "outdoor",
+      "category": "Coastal",
+      "collection": "saltglass-seal-ledge",
+      "batchStatic": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "blend": "moving-promenade.blend",
+  "palettes": {
+    "promenade-enamel": {
+      "material": "Promenade glazed enamel",
+      "options": [
+        { "id": "celadon", "name": "Celadon", "color": "#8ab9a5" },
+        { "id": "apricot", "name": "Apricot", "color": "#df9b71" },
+        { "id": "iris", "name": "Iris", "color": "#9faed5" },
+        { "id": "porcelain", "name": "Porcelain", "color": "#eee6d7" }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "id": "luma/promenade-moving-walk",
+      "name": "Moving walkway",
+      "target": "outdoor",
+      "category": "Walkways",
+      "collection": "promenade-moving-walk",
+      "palette": "promenade-enamel",
+      "rigidParts": ["PromenadeTreads"],
+      "timeline": { "name": "Circulating tread", "last": 9 },
+      "ambientClip": "Circulating tread"
+    },
+    {
+      "id": "luma/promenade-transfer-deck",
+      "name": "Promenade transfer shelter",
+      "target": "outdoor",
+      "category": "Walkways",
+      "collection": "promenade-transfer-deck",
+      "palette": "promenade-enamel",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/promenade-landing",
+      "name": "Promenade end landing",
+      "target": "outdoor",
+      "category": "Walkways",
+      "collection": "promenade-landing",
+      "palette": "promenade-enamel",
+      "batchStatic": true
+    }
+  ]
+}

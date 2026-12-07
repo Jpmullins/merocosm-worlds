@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "blend": "alder-shoal.blend",
+  "entries": [
+    {
+      "id": "luma/alder-minnow",
+      "name": "Alder minnow",
+      "target": "wildlife",
+      "category": "Creek wildlife",
+      "collection": "alder-minnow",
+      "rigidParts": ["MinnowOrigin"],
+      "timeline": { "name": "Minnow tail strokes", "last": 49 }
+    },
+    {
+      "id": "luma/alder-shoal-pool",
+      "name": "Alder clear-water shoal",
+      "target": "outdoor",
+      "category": "Creek wildlife",
+      "collection": "alder-shoal-pool",
+      "batchStatic": true
+    }
+  ]
+}

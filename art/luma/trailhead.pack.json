@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "blend": "trailhead.blend",
+  "entries": [
+    {
+      "id": "luma/trail-heliograph",
+      "name": "Heliograph ribbon sculpture",
+      "target": "outdoor",
+      "category": "Trailhead",
+      "collection": "trail-heliograph",
+      "timeline": { "name": "Solar ribbons", "last": 193 },
+      "ambientClip": "Solar ribbons"
+    },
+    {
+      "id": "luma/trail-field-desk",
+      "name": "Sheltered trail field desk",
+      "target": "outdoor",
+      "category": "Trailhead",
+      "collection": "trail-field-desk",
+      "batchStatic": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "blend": "airfield-wind.blend",
+  "entries": [
+    {
+      "id": "luma/airfield-windsock",
+      "name": "Airfield windsock mast",
+      "target": "outdoor",
+      "category": "Airfield weather",
+      "collection": "airfield-windsock",
+      "rigidParts": ["WindSockSwivel"],
+      "timeline": { "name": "Windsock in a shifting breeze", "last": 121 }
+    },
+    {
+      "id": "luma/airfield-streamers",
+      "name": "Twin approach streamers",
+      "target": "outdoor",
+      "category": "Airfield weather",
+      "collection": "airfield-streamers",
+      "rigidParts": ["WindRibbonSwivel"],
+      "timeline": { "name": "Ribbon flutter", "last": 121 }
+    },
+    {
+      "id": "luma/airfield-wind-dial",
+      "name": "Airfield wind-speed dial",
+      "target": "outdoor",
+      "category": "Airfield weather",
+      "collection": "airfield-wind-dial",
+      "rigidParts": ["WindDialNeedle"],
+      "timeline": { "name": "Wind dial sweep", "last": 121 }
+    }
+  ]
+}

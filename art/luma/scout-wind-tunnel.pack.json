@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "blend": "scout-wind-tunnel.blend",
+  "entries": [
+    {
+      "id": "luma/scout-wind-tunnel",
+      "name": "Scout wind tunnel",
+      "target": "furnishing",
+      "category": "Atmospheric lab",
+      "collection": "scout-wind-tunnel",
+      "rigidParts": [
+        "TunnelVisor", "TunnelAxialFan", "TunnelAirflowNeedle", "TunnelScoutCradle",
+        "TunnelScoutRotor1", "TunnelScoutRotor2", "TunnelTelltale1", "TunnelTelltale2", "TunnelTelltale3"
+      ],
+      "timeline": { "name": "Run the Scout airflow test", "last": 337 },
+      "ambientClip": "Run the Scout airflow test"
+    }
+  ]
+}

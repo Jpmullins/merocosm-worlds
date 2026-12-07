@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "blend": "meridian-deck.blend",
+  "entries": [
+    {
+      "id": "luma/moonwatch-refractor",
+      "name": "Moonwatch refractor",
+      "target": "outdoor",
+      "category": "Science and survey",
+      "collection": "moonwatch-refractor",
+      "rigidParts": ["OpticsAzimuth", "OpticsElevation", "AperturePort", "ApertureStarboard"],
+      "timeline": { "name": "Night observation", "last": 241 },
+      "ambientClip": "Night observation",
+      "ambientLighting": "dusk"
+    },
+    {
+      "id": "luma/meridian-chart-console",
+      "name": "Meridian chart console",
+      "target": "outdoor",
+      "category": "Science and survey",
+      "collection": "meridian-chart-console",
+      "rigidParts": ["InclinedChartFace", "ChartSweepArm"],
+      "timeline": { "name": "Chart sweep", "last": 133 },
+      "ambientClip": "Chart sweep",
+      "lightSources": true
+    },
+    {
+      "id": "luma/meridian-deck",
+      "name": "Meridian viewing deck",
+      "target": "outdoor",
+      "category": "Walkways",
+      "collection": "meridian-deck",
+      "batchStatic": true,
+      "lightSources": true
+    }
+  ]
+}

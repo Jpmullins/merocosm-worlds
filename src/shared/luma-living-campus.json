@@ -1,0 +1,49 @@
+{
+  "places": [
+    { "id": "east-survey-hub", "name": "East survey hub", "asset": "luma/survey-hub", "x": 45, "z": 0, "rotation": 1, "purpose": "Eastern environmental surveys and 24 charging docks." },
+    { "id": "west-survey-hub", "name": "West survey hub", "asset": "luma/survey-hub", "x": -45, "z": 0, "rotation": 3, "purpose": "Western environmental surveys and 24 charging docks." },
+    { "id": "east-lab", "name": "Sunrise instruments lab", "asset": "luma/research-hall", "x": 22, "z": -14, "rotation": 0, "purpose": "Optical and atmospheric survey instruments." },
+    { "id": "west-garden", "name": "Meadow growing house", "asset": "luma/greenhouse", "x": -22, "z": -14, "rotation": 0, "roomStyle": "habitat-seed-lab", "purpose": "Native plant propagation and field survey records." },
+    { "id": "field-operations", "name": "Field operations", "asset": "luma/field-operations", "x": 0, "z": -15, "rotation": 0, "purpose": "Field check-in, route planning and sample review." },
+    { "id": "observatory", "name": "Meadow observatory", "asset": "luma/observatory", "x": -22, "z": 12, "rotation": 1, "purpose": "Optics and night-sky observations." },
+    { "id": "studio", "name": "Harbor studio", "asset": "luma/studio-hall", "x": 22, "z": 12, "rotation": 3, "purpose": "Campus art, exhibits and prototypes." },
+    { "id": "commons", "name": "Cedar commons", "asset": "luma/commons-hall", "x": 0, "z": -30, "rotation": 0, "roomStyle": "habitat-conservatory", "purpose": "Public gatherings in a timber and porcelain reading lounge." },
+    { "id": "supply-west", "name": "Meadow supply depot", "asset": "luma/supply-depot", "x": -12, "z": -20, "rotation": 1, "purpose": "Outbound field kits and rover cargo handling." },
+    { "id": "supply-east", "name": "Harbor receiving depot", "asset": "luma/supply-depot", "x": 12, "z": -29, "rotation": 0, "purpose": "Receives field kits across the campus service paths." },
+    { "id": "meadow-stop", "name": "Meadow tram stop", "asset": "luma/tram-station", "x": -23, "z": 29, "rotation": 3, "purpose": "Western stop on the promenade transit line." },
+    { "id": "studio-stop", "name": "Studio tram stop", "asset": "luma/tram-station", "x": 23, "z": 29, "rotation": 3, "purpose": "Eastern stop on the promenade transit line." }
+  ],
+  "layouts": [
+    { "preset": "canopied-promenade", "x": 0, "z": 4.5, "rotation": 1 },
+    { "preset": "renewables-courtyard", "x": 7.25, "z": 19.9, "rotation": 0 },
+    { "preset": "rainwater-garden", "x": -8.25, "z": 19.45, "rotation": 0 },
+    { "preset": "pollinator-garden", "x": -12.2, "z": 6.8, "rotation": 3 },
+    { "preset": "biodiversity-plot", "x": -33, "z": 13.8, "rotation": 1, "id": "west-sampling" },
+    { "preset": "biodiversity-plot", "x": 33, "z": 12.35, "rotation": 3, "id": "east-sampling" },
+    { "preset": "water-and-shade", "x": -22.0, "z": -24.8, "rotation": 2 },
+    { "preset": "field-service-court", "x": 22.0, "z": -24.8, "rotation": 0 },
+    { "preset": "birch-glade", "x": -18, "z": -34, "rotation": 2 }
+  ],
+  "props": [
+    { "asset": "luma/promenade-gate", "id": "promenade-gate", "x": 9.05, "z": 4.5, "rotation": 1 },
+    { "asset": "luma/campus-status-pylon", "id": "commons-wayfinding", "x": 12.5, "z": 1.1, "rotation": 1 },
+    { "asset": "luma/meadow-birch", "id": "promenade-birches", "x": -7.5, "z": -2, "rotation": 0 },
+    { "asset": "luma/meadow-birch", "id": "tram-shade-birches", "x": -15, "z": 24, "rotation": 0 },
+    { "asset": "luma/meadow-bank", "id": "meadow-bank-west", "x": -5, "z": 11, "rotation": 0 },
+    { "asset": "luma/meadow-bank", "id": "meadow-bank-east", "x": 7.5, "z": 10.5, "rotation": 1 },
+    { "asset": "luma/meadow-limestone", "id": "meadow-stones-garden", "x": -4, "z": 15, "rotation": 1 },
+    { "asset": "luma/meadow-limestone", "id": "meadow-stones-walk", "x": 4, "z": 9.5, "rotation": 1 },
+    { "asset": "luma/meadow-limestone", "id": "meadow-stones-lab", "x": 8.5, "z": -2, "rotation": 1 },
+    { "asset": "luma/meadow-limestone", "id": "meadow-stones-pavilion", "x": -4, "z": -3, "rotation": 1 },
+    { "asset": "luma/meadow-daisies", "id": "garden-landing-flowers", "x": -2, "z": 16.5, "rotation": 1 },
+    { "asset": "luma/meadow-silvergrass", "id": "canopy-silvergrass", "x": 4.5, "z": 13, "rotation": 1 },
+    { "asset": "luma/meadow-fern", "id": "west-path-ferns", "x": -5, "z": 4, "rotation": 0 },
+    { "asset": "luma/meadow-silvergrass", "id": "pollinator-silvergrass", "x": -8.5, "z": 8, "rotation": 1 },
+    { "asset": "luma/meadow-fern", "id": "east-path-ferns", "x": 13.5, "z": -2, "rotation": 0 },
+    { "asset": "luma/meadow-silvergrass", "id": "rainwater-silvergrass", "x": -7, "z": 14, "rotation": 0 },
+    { "asset": "luma/meadow-daisies", "id": "pavilion-flowers", "x": 2, "z": -4, "rotation": 0 },
+    { "asset": "luma/meadow-silvergrass", "id": "pavilion-silvergrass", "x": -6.5, "z": -5, "rotation": 0 },
+    { "asset": "luma/meadow-daisies", "id": "promenade-flowers", "x": -5, "z": 7, "rotation": 0 },
+    { "asset": "luma/meadow-silvergrass", "id": "gateway-silvergrass", "x": 7.5, "z": 1, "rotation": 0 }
+  ]
+}

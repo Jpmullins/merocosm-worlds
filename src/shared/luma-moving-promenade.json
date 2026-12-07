@@ -1,0 +1,6 @@
+{
+  "treadPitch": 0.2,
+  "framesPerTread": 8,
+  "framesPerSecond": 24,
+  "rideHalfLength": 2.5
+}

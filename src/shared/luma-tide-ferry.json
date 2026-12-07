@@ -1,0 +1,15 @@
+{
+  "portZ": 10.55,
+  "berthZ": 5.58,
+  "deckY": 0.235,
+  "basinBottom": -1.12,
+  "waterY": -0.52,
+  "waterWidth": 18.7,
+  "waterDepth": 17.18,
+  "boardingDistance": 3.08,
+  "rampTravel": 0.54,
+  "rampRise": 0.038,
+  "gateTravel": 0.92,
+  "voyageSpeed": 2.05,
+  "deadheadSpeed": 2.65
+}

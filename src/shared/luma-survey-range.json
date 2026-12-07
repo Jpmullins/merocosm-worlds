@@ -1,0 +1,46 @@
+{
+  "places": [
+    { "id": "northeast-yard", "name": "Sunrise survey hub", "asset": "luma/survey-hub", "x": 37, "z": -29, "rotation": 1, "purpose": "Calibrates survey aircraft and serves the Sunrise measurement plot." },
+    { "id": "northwest-yard", "name": "Birch survey hub", "asset": "luma/survey-hub", "x": -37, "z": -29, "rotation": 3, "purpose": "Calibrates survey aircraft and serves the Birch measurement plot." },
+    { "id": "southeast-yard", "name": "Harbor survey hub", "asset": "luma/survey-hub", "x": 37, "z": 29, "rotation": 1, "purpose": "Calibrates survey aircraft and serves the Harbor measurement plot." },
+    { "id": "southwest-yard", "name": "Meadow survey hub", "asset": "luma/survey-hub", "x": -37, "z": 29, "rotation": 3, "purpose": "Calibrates survey aircraft and serves the Meadow measurement plot." },
+    { "id": "field-operations", "name": "Range field operations", "asset": "luma/field-operations", "x": 0, "z": -11, "rotation": 0, "purpose": "Covered visitor check-in, survey scheduling and sample review." },
+    { "id": "observatory", "name": "Range observatory", "asset": "luma/observatory", "x": 0, "z": 13, "rotation": 2, "purpose": "Public sky observations and optical instrument testing." }
+  ],
+  "props": [
+    { "id": "sunrise-windsock", "asset": "luma/airfield-windsock", "x": 55.90, "z": -25, "rotation": 1 },
+    { "id": "birch-windsock", "asset": "luma/airfield-windsock", "x": -55.90, "z": -33, "rotation": 3 },
+    { "id": "harbor-windsock", "asset": "luma/airfield-windsock", "x": 55.90, "z": 33, "rotation": 1 },
+    { "id": "meadow-windsock", "asset": "luma/airfield-windsock", "x": -55.90, "z": 25, "rotation": 3 },
+    { "id": "sunrise-observation-station", "asset": "luma/flight-observation-station", "x": 14.2, "z": -13, "rotation": 0 },
+    { "id": "birch-observation-station", "asset": "luma/flight-observation-station", "x": -14.2, "z": -13, "rotation": 0 },
+    { "id": "range-formation-table", "asset": "luma/formation-rehearsal-table", "x": 5.3, "z": 4.45, "rotation": 2 },
+    { "id": "sunrise-receiving", "asset": "luma/survey-return-scanner", "x": 46.55, "z": -17.58, "rotation": 2 },
+    { "id": "birch-receiving", "asset": "luma/survey-return-scanner", "x": -46.55, "z": -40.42, "rotation": 0 },
+    { "id": "harbor-receiving", "asset": "luma/survey-return-scanner", "x": 46.55, "z": 40.42, "rotation": 2, "finish": "glacier" },
+    { "id": "meadow-receiving", "asset": "luma/survey-return-scanner", "x": -46.55, "z": 17.58, "rotation": 0, "finish": "iris" },
+    { "id": "sunrise-coverage", "asset": "luma/survey-coverage-field", "x": 23, "z": -50, "rotation": 1 },
+    { "id": "birch-coverage", "asset": "luma/survey-coverage-field", "x": -23, "z": -50, "rotation": 3 },
+    { "id": "harbor-coverage", "asset": "luma/survey-coverage-field", "x": 23, "z": 50, "rotation": 1 },
+    { "id": "meadow-coverage", "asset": "luma/survey-coverage-field", "x": -23, "z": 50, "rotation": 3 }
+  ],
+  "layouts": [
+    { "preset": "aerial-calibration-plot", "x": 25, "z": -28, "rotation": 0, "id": "sunrise-plot" },
+    { "preset": "aerial-calibration-plot", "x": -25, "z": -28, "rotation": 0, "id": "birch-plot" },
+    { "preset": "aerial-calibration-plot", "x": 25, "z": 28, "rotation": 2, "id": "harbor-plot" },
+    { "preset": "aerial-calibration-plot", "x": -25, "z": 28, "rotation": 2, "id": "meadow-plot" },
+    { "preset": "skylark-turnaround", "x": 46.35, "z": -21.45, "rotation": 2, "id": "sunrise-service" },
+    { "preset": "skylark-turnaround", "x": -46.35, "z": -36.55, "rotation": 0, "id": "birch-service" },
+    { "preset": "skylark-turnaround", "x": 46.35, "z": 36.55, "rotation": 2, "id": "harbor-service" },
+    { "preset": "skylark-turnaround", "x": -46.35, "z": 21.45, "rotation": 0, "id": "meadow-service" },
+    { "preset": "survey-dispatch-overlook", "x": 51.35, "z": -20.4, "rotation": 2, "id": "sunrise-dispatch" },
+    { "preset": "survey-dispatch-overlook", "x": -51.35, "z": -37.6, "rotation": 0, "id": "birch-dispatch" },
+    { "preset": "survey-dispatch-overlook", "x": 51.35, "z": 37.6, "rotation": 2, "id": "harbor-dispatch" },
+    { "preset": "survey-dispatch-overlook", "x": -51.35, "z": 20.4, "rotation": 0, "id": "meadow-dispatch" },
+    { "preset": "range-survey-gallery", "x": 0, "z": 0, "rotation": 1, "id": "range-gallery" },
+    { "preset": "renewables-courtyard", "x": 15, "z": 0, "rotation": 1 },
+    { "preset": "water-and-shade", "x": -15, "z": 0, "rotation": 3 },
+    { "preset": "birch-glade", "x": 0, "z": -33, "rotation": 0, "id": "north-glade" },
+    { "preset": "birch-glade", "x": 0, "z": 34, "rotation": 2, "id": "south-glade" }
+  ]
+}

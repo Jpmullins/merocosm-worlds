@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "blend": "skylark-turnaround.blend",
+  "palettes": {
+    "service-enamel": {
+      "material": "LUMA colorway enamel",
+      "options": [
+        { "id": "porcelain", "name": "Porcelain", "color": "#ffffff" },
+        { "id": "celadon", "name": "Celadon", "color": "#86b6a5" },
+        { "id": "apricot", "name": "Apricot", "color": "#e1a480" },
+        { "id": "iris", "name": "Iris", "color": "#9aaed3" }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "id": "luma/turnaround-shelter",
+      "name": "Survey turnaround shelter",
+      "target": "outdoor",
+      "category": "Science and survey",
+      "collection": "turnaround-shelter",
+      "palette": "service-enamel",
+      "batchStatic": true,
+      "lightSources": true
+    },
+    {
+      "id": "luma/power-pack-locker",
+      "name": "Power pack exchange locker",
+      "target": "outdoor",
+      "category": "Science and survey",
+      "collection": "power-pack-locker",
+      "palette": "service-enamel",
+      "ambientClip": "Pack exchange",
+      "rigidParts": ["PowerPackExchangeTray", "TurnaroundReadySignal", "TurnaroundFlightSignal", "TurnaroundChargeSignal"],
+      "timeline": { "name": "Pack exchange", "last": 169 }
+    },
+    {
+      "id": "luma/turnaround-caddy",
+      "name": "Field equipment caddy",
+      "target": "outdoor",
+      "category": "Science and survey",
+      "collection": "turnaround-caddy",
+      "palette": "service-enamel",
+      "batchStatic": true
+    }
+  ]
+}

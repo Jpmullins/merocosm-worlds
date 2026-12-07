@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "blend": "sweeper-court.blend",
+  "entries": [
+    {
+      "id": "luma/pebble-sweeper",
+      "name": "Pebble courtyard sweeper",
+      "target": "vehicle",
+      "category": "Ground maintenance",
+      "collection": "pebble-sweeper",
+      "rigidParts": ["PebbleWheelLeft", "PebbleWheelRight", "PebbleBrushLeft", "PebbleBrushRight", "PebbleSensor"],
+      "timeline": { "name": "Sweep and inspect", "last": 193 }
+    },
+    {
+      "id": "luma/pebble-charging-dock",
+      "name": "Pebble charging dock",
+      "target": "outdoor",
+      "category": "Ground maintenance",
+      "collection": "pebble-charging-dock",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/sweeper-court",
+      "name": "Sweeper crossing court",
+      "target": "outdoor",
+      "category": "Walkways",
+      "collection": "sweeper-court",
+      "batchStatic": true
+    }
+  ]
+}

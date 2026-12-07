@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "blend": "survey-uplink.blend",
+  "entries": [
+    {
+      "id": "luma/survey-uplink",
+      "name": "Survey uplink station",
+      "target": "outdoor",
+      "category": "Flight operations",
+      "collection": "survey-uplink",
+      "rigidParts": ["UplinkAzimuth", "UplinkElevation", "UplinkStatus"],
+      "timeline": { "name": "Acquire and track the relay", "last": 241 }
+    }
+  ]
+}

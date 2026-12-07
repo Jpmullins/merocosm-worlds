@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "blend": "greenbelt.blend",
+  "entries": [
+    {
+      "id": "luma/wind-pine-copse",
+      "name": "Wind-shaped pine copse",
+      "target": "outdoor",
+      "category": "Greenbelt",
+      "collection": "wind-pine-copse",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/copperleaf-grove",
+      "name": "Copperleaf grove",
+      "target": "outdoor",
+      "category": "Greenbelt",
+      "collection": "copperleaf-grove",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/stratified-limestone",
+      "name": "Stratified limestone bluff",
+      "target": "outdoor",
+      "category": "Greenbelt",
+      "collection": "stratified-limestone",
+      "batchStatic": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "blend": "lantern-court.blend",
+  "palettes": {
+    "street-enamel": {
+      "material": "LUMA colorway enamel",
+      "options": [
+        { "id": "porcelain", "name": "Porcelain", "color": "#ffffff" },
+        { "id": "celadon", "name": "Celadon", "color": "#86b6a5" },
+        { "id": "apricot", "name": "Apricot", "color": "#e1a480" },
+        { "id": "iris", "name": "Iris", "color": "#9aaed3" }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "id": "luma/lantern-kiosk",
+      "name": "Lantern tea kiosk",
+      "target": "outdoor",
+      "category": "Lantern Court",
+      "collection": "lantern-kiosk",
+      "palette": "street-enamel",
+      "timeline": { "name": "Awning adjustment", "last": 97 },
+      "ambientClip": "Awning adjustment",
+      "lightSources": true
+    },
+    {
+      "id": "luma/lantern-court-lamp",
+      "name": "Lantern court lamp",
+      "target": "outdoor",
+      "category": "Lantern Court",
+      "collection": "lantern-court-lamp",
+      "palette": "street-enamel",
+      "batchStatic": true,
+      "lightSources": true
+    },
+    {
+      "id": "luma/lantern-settee",
+      "name": "Lantern settee",
+      "target": "outdoor",
+      "category": "Lantern Court",
+      "collection": "lantern-settee",
+      "palette": "street-enamel",
+      "batchStatic": true
+    }
+  ]
+}

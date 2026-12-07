@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "blend": "propagation-lab.blend",
+  "entries": [
+    {
+      "id": "luma/seedling-propagator",
+      "name": "Seedling propagation wheel",
+      "target": "furnishing",
+      "category": "Propagation lab",
+      "collection": "seedling-propagator",
+      "rigidParts": [
+        "SeedlingWheel", "SeedlingTray01", "SeedlingTray02", "SeedlingTray03",
+        "SeedlingTray04", "SeedlingTray05", "SeedlingTray06", "SeedlingMist"
+      ],
+      "timeline": { "name": "Index and mist the seedling trays", "last": 361 },
+      "ambientClip": "Index and mist the seedling trays"
+    },
+    {
+      "id": "luma/seedling-inspection-bench",
+      "name": "Seedling inspection bench",
+      "target": "furnishing",
+      "category": "Propagation lab",
+      "collection": "seedling-inspection-bench",
+      "rigidParts": ["SeedlingInspectionSled", "SeedlingInspectionTurntable", "SeedlingLensHead"],
+      "timeline": { "name": "Inspect a seedling", "last": 241 },
+      "ambientClip": "Inspect a seedling"
+    }
+  ]
+}

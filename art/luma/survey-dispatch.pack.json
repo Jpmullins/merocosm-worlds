@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "blend": "survey-dispatch.blend",
+  "entries": [
+    {
+      "id": "luma/survey-dispatch-board",
+      "name": "Survey dispatch board",
+      "target": "outdoor",
+      "category": "Science and survey",
+      "collection": "survey-dispatch-board",
+      "rigidParts": [
+        "DispatchDrum01",
+        "DispatchDrum02",
+        "DispatchDrum03",
+        "DispatchDrum04",
+        "DispatchDrum05",
+        "DispatchDrum06",
+        "DispatchDrum07",
+        "DispatchDrum08",
+        "DispatchDrum09",
+        "DispatchDrum10",
+        "DispatchDrum11",
+        "DispatchDrum12",
+        "DispatchDrum13",
+        "DispatchDrum14",
+        "DispatchDrum15",
+        "DispatchDrum16",
+        "DispatchDrum17",
+        "DispatchDrum18",
+        "DispatchDrum19",
+        "DispatchDrum20",
+        "DispatchDrum21",
+        "DispatchDrum22",
+        "DispatchDrum23",
+        "DispatchDrum24"
+      ],
+      "timeline": {
+        "name": "Dispatch rehearsal",
+        "last": 193
+      },
+      "lightSources": true
+    },
+    {
+      "id": "luma/survey-overlook-rail",
+      "name": "Survey overlook rail",
+      "target": "outdoor",
+      "category": "Science and survey",
+      "collection": "survey-overlook-rail",
+      "batchStatic": true
+    }
+  ]
+}

@@ -1,0 +1,2659 @@
+{
+  "outdoor": {
+    "luma/airfield-streamers": {
+      "name": "Twin approach streamers",
+      "category": "Airfield weather",
+      "file": "airfield-streamers-bd7f397969ed5f5e.glb",
+      "width": 1.1400001049041748,
+      "depth": 1.4645174741744995,
+      "height": 1.0636416673660278,
+      "triangles": 9164,
+      "clips": [
+        {
+          "name": "Ribbon flutter",
+          "seconds": 5
+        }
+      ],
+      "source": {
+        "pack": "airfield-wind.pack.json",
+        "blend": "airfield-wind.blend",
+        "collection": "airfield-streamers"
+      },
+      "digest": "63253e8d4d0d642f6ce5141862493d90ade7fcbdb8808a5669e696e5a401c2b6"
+    },
+    "luma/airfield-wind-dial": {
+      "name": "Airfield wind-speed dial",
+      "category": "Airfield weather",
+      "file": "airfield-wind-dial-ca30e42640862dce.glb",
+      "width": 1.190000057220459,
+      "depth": 1.100000023841858,
+      "height": 1.6514999866485596,
+      "triangles": 16584,
+      "clips": [
+        {
+          "name": "Wind dial sweep",
+          "seconds": 5
+        }
+      ],
+      "source": {
+        "pack": "airfield-wind.pack.json",
+        "blend": "airfield-wind.blend",
+        "collection": "airfield-wind-dial"
+      },
+      "digest": "a3cef9113d35e4e37818ac4a324398f84c6d6c43dacee19130b871c50ec85587"
+    },
+    "luma/airfield-windsock": {
+      "name": "Airfield windsock mast",
+      "category": "Airfield weather",
+      "file": "airfield-windsock-52b35377e4dfe9fd.glb",
+      "width": 1.320000171661377,
+      "depth": 2.5990984439849854,
+      "height": 3.3561244010925293,
+      "triangles": 16392,
+      "clips": [
+        {
+          "name": "Windsock in a shifting breeze",
+          "seconds": 5
+        }
+      ],
+      "source": {
+        "pack": "airfield-wind.pack.json",
+        "blend": "airfield-wind.blend",
+        "collection": "airfield-windsock"
+      },
+      "digest": "e69f7c8b1df8fffd583dd5035051ca4a4c9813d2e68d5fd8a20671224314b8e2"
+    },
+    "luma/alder-cableway": {
+      "name": "Alder canopy cableway",
+      "category": "Transport",
+      "file": "alder-cableway-a5c81a20b69578ea.glb",
+      "width": 5.945000171661377,
+      "depth": 19.7189998626709,
+      "height": 6.374324798583984,
+      "triangles": 72456,
+      "clips": [],
+      "source": {
+        "pack": "alder-cableway.pack.json",
+        "blend": "alder-cableway.blend",
+        "collection": "alder-cableway"
+      },
+      "digest": "3540eb2c9f9f16a9c5406f5e34cb966adc0b6d22dcc6c18a09bb521d1d5007cb"
+    },
+    "luma/alder-canopy-overlook": {
+      "name": "Alder canopy overlook",
+      "category": "Walkways",
+      "file": "alder-canopy-overlook-a2477ecfc6944de0.glb",
+      "width": 6.199999809265137,
+      "depth": 6.799999713897705,
+      "height": 5.889883518218994,
+      "triangles": 42660,
+      "clips": [
+        {
+          "name": "Woodland vane turn",
+          "seconds": 8
+        }
+      ],
+      "ambientClip": "Woodland vane turn",
+      "source": {
+        "pack": "alder-canopy.pack.json",
+        "blend": "alder-canopy.blend",
+        "collection": "alder-canopy-overlook"
+      },
+      "digest": "7c1baeca9d19508da262d91f8b0cb58ff7e85ea003b4ebbb116df24db18468f9"
+    },
+    "luma/alder-canopy-ramp": {
+      "name": "Alder canopy ramp",
+      "category": "Walkways",
+      "file": "alder-canopy-ramp-7ffe0f07db8451b8.glb",
+      "width": 3.5799999237060547,
+      "depth": 15.22274398803711,
+      "height": 3.953033685684204,
+      "triangles": 48384,
+      "clips": [],
+      "source": {
+        "pack": "alder-canopy.pack.json",
+        "blend": "alder-canopy.blend",
+        "collection": "alder-canopy-ramp"
+      },
+      "digest": "4a1b21c67327744e56c69caf219b0f422237dc302979abb3a6af4120eae7a4e3"
+    },
+    "luma/alder-cascade": {
+      "name": "Alder spring cascade",
+      "category": "Woodland water",
+      "file": "alder-cascade-a6aa6c72e67ea4ab.glb",
+      "width": 5.099999904632568,
+      "depth": 5,
+      "height": 1.4817554950714111,
+      "triangles": 13806,
+      "clips": [
+        {
+          "name": "Spring foam drift",
+          "seconds": 5
+        }
+      ],
+      "ambientClip": "Spring foam drift",
+      "source": {
+        "pack": "alder-run.pack.json",
+        "blend": "alder-run.blend",
+        "collection": "alder-cascade"
+      },
+      "digest": "6a743c4e3042746c57bf6733c1a3768a343254718e3ae5b6fee3844389758a9c"
+    },
+    "luma/alder-coppice": {
+      "name": "Alder coppice",
+      "category": "Woodland",
+      "file": "alder-coppice-0e61be4925202e37.glb",
+      "width": 4.821707725524902,
+      "depth": 4.40902042388916,
+      "height": 6.832113742828369,
+      "triangles": 70982,
+      "clips": [],
+      "overview": "luma/alder-coppice-overview",
+      "source": {
+        "pack": "alder-grove.pack.json",
+        "blend": "alder-grove.blend",
+        "collection": "alder-coppice"
+      },
+      "digest": "4ea9baa2c0bfe46fcedce3c0517069801a4c8753161dcc733c728a3335ccb200"
+    },
+    "luma/alder-damselfly-pool": {
+      "name": "Alder damselfly pool",
+      "category": "Woodland wildlife",
+      "file": "alder-damselfly-pool-1d31b0e7a1069e3b.glb",
+      "width": 1.4825429916381836,
+      "depth": 1.3368138074874878,
+      "height": 0.9106915593147278,
+      "triangles": 8400,
+      "clips": [
+        {
+          "name": "Damsels over the creek",
+          "seconds": 10
+        }
+      ],
+      "ambientClip": "Damsels over the creek",
+      "ambientWeather": "dry",
+      "source": {
+        "pack": "alder-backwater.pack.json",
+        "blend": "alder-backwater.blend",
+        "collection": "alder-damselfly-pool"
+      },
+      "digest": "9029ee4ae0c54b8a2fd7a3c79b5c71f7390bda68c29978d3ba6a1f3d9e7bbe91"
+    },
+    "luma/alder-driftwood-bank": {
+      "name": "Alder driftwood bank",
+      "category": "Planting",
+      "file": "alder-driftwood-bank-b259d302416db130.glb",
+      "width": 3.6395745277404785,
+      "depth": 1.8472745418548584,
+      "height": 0.6907133460044861,
+      "triangles": 14213,
+      "clips": [],
+      "source": {
+        "pack": "alder-backwater.pack.json",
+        "blend": "alder-backwater.blend",
+        "collection": "alder-driftwood-bank"
+      },
+      "digest": "3720993019861b43d866907db2e6fd4a0ac5e7230ea56a5cb272f002764f607d"
+    },
+    "luma/alder-eddy": {
+      "name": "Alder stream eddy",
+      "category": "Woodland water",
+      "file": "alder-eddy-094aefaf2c042517.glb",
+      "width": 5.099999904632568,
+      "depth": 5,
+      "height": 1.3697720766067505,
+      "triangles": 10698,
+      "clips": [],
+      "source": {
+        "pack": "alder-run.pack.json",
+        "blend": "alder-run.blend",
+        "collection": "alder-eddy"
+      },
+      "digest": "02bc6b6911fa9f304114c4dd75565e55fe272e0c94e2712bde4c95d4a5542fc7"
+    },
+    "luma/alder-footbridge": {
+      "name": "Alder ash footbridge",
+      "category": "Walkways",
+      "file": "alder-footbridge-f43dfa043fde7014.glb",
+      "width": 6.203069686889648,
+      "depth": 2.0530002117156982,
+      "height": 1.4273641109466553,
+      "triangles": 46548,
+      "clips": [],
+      "source": {
+        "pack": "alder-run.pack.json",
+        "blend": "alder-run.blend",
+        "collection": "alder-footbridge"
+      },
+      "digest": "aab915bae00f157ea260472124e1f742bc32a24db492f1cdccc5348efecfd679"
+    },
+    "luma/alder-heron-shelf": {
+      "name": "Alder heron shallows shelf",
+      "category": "Creek wildlife",
+      "file": "alder-heron-shelf-74aec931ed5fafa4.glb",
+      "width": 2.724071979522705,
+      "depth": 3.310299873352051,
+      "height": 1.0864737033843994,
+      "triangles": 15720,
+      "clips": [],
+      "source": {
+        "pack": "alder-heron.pack.json",
+        "blend": "alder-heron.blend",
+        "collection": "alder-heron-shelf"
+      },
+      "digest": "895b9e77f70ae09ffa1f7b9101294c99cc5545147bccf20674a109e29829f088"
+    },
+    "luma/alder-iris-bank": {
+      "name": "Alder marsh iris bank",
+      "category": "Planting",
+      "file": "alder-iris-bank-e8ba6f668fb770df.glb",
+      "width": 3.2368650436401367,
+      "depth": 1.7994903326034546,
+      "height": 1.2237739562988281,
+      "triangles": 9806,
+      "clips": [],
+      "source": {
+        "pack": "alder-backwater.pack.json",
+        "blend": "alder-backwater.blend",
+        "collection": "alder-iris-bank"
+      },
+      "digest": "ff82707b0bae1e5e0fddeeabeffd2f220beebe9d2e14ab49234c55d73a355877"
+    },
+    "luma/alder-reach": {
+      "name": "Alder stream reach",
+      "category": "Woodland water",
+      "file": "alder-reach-773a64f528f4f792.glb",
+      "width": 5.099999904632568,
+      "depth": 5,
+      "height": 1.368574619293213,
+      "triangles": 7214,
+      "clips": [],
+      "source": {
+        "pack": "alder-run.pack.json",
+        "blend": "alder-run.blend",
+        "collection": "alder-reach"
+      },
+      "digest": "7b2a326eea7446882ee132e8c475d7369ef1193dff07878fa04cf063a8826e15"
+    },
+    "luma/alder-shoal-pool": {
+      "name": "Alder clear-water shoal",
+      "category": "Creek wildlife",
+      "file": "alder-shoal-pool-1fb02b22a8fc1e91.glb",
+      "width": 5.099999904632568,
+      "depth": 5,
+      "height": 1.368574619293213,
+      "triangles": 22924,
+      "clips": [],
+      "source": {
+        "pack": "alder-shoal.pack.json",
+        "blend": "alder-shoal.blend",
+        "collection": "alder-shoal-pool"
+      },
+      "digest": "d9f5af30c897c7c8957c1289aa0003aad769e3ecbb0933724148a9bb3442dc10"
+    },
+    "luma/copperleaf-grove": {
+      "name": "Copperleaf grove",
+      "category": "Greenbelt",
+      "file": "copperleaf-grove-2e3223f022d9900a.glb",
+      "width": 8.193502426147461,
+      "depth": 7.5006632804870605,
+      "height": 8.969282150268555,
+      "triangles": 44694,
+      "clips": [],
+      "source": {
+        "pack": "greenbelt.pack.json",
+        "blend": "greenbelt.blend",
+        "collection": "copperleaf-grove"
+      },
+      "digest": "836be1a63410338c841eb4c79b2d820d0b21f9ad7c1e1baa9915b87118f00e6f"
+    },
+    "luma/estuary-reed-bank": {
+      "name": "Estuary reed bank",
+      "category": "Waterfront",
+      "file": "estuary-reed-bank-e51da54b48674510.glb",
+      "width": 4.579999923706055,
+      "depth": 1.3788120746612549,
+      "height": 1.065999984741211,
+      "triangles": 26968,
+      "clips": [],
+      "source": {
+        "pack": "estuary.pack.json",
+        "blend": "estuary.blend",
+        "collection": "estuary-reed-bank"
+      },
+      "digest": "d3befd94c17c26196010d28eff5a5c4d3967473e04c12c717f933283fe7d3cd7"
+    },
+    "luma/field-service-terminal": {
+      "name": "Field service terminal",
+      "category": "Science and survey",
+      "file": "field-service-terminal-d0769616fab8c65d.glb",
+      "width": 1.6999999284744263,
+      "depth": 1.309999942779541,
+      "height": 1.7714999914169312,
+      "triangles": 10618,
+      "clips": [],
+      "source": {
+        "pack": "field-service.pack.json",
+        "blend": "field-service.blend",
+        "collection": "field-service-terminal"
+      },
+      "digest": "02351bb5b08d2ded3942a0099eb0290e1f67a1c584543a3b6d99caf9f34b6500"
+    },
+    "luma/finch-birdbath": {
+      "name": "Garden finch birdbath",
+      "category": "Garden wildlife",
+      "file": "finch-birdbath-663f9597fb29d33a.glb",
+      "width": 1.9800000190734863,
+      "depth": 1.659999966621399,
+      "height": 0.8629999756813049,
+      "triangles": 16756,
+      "clips": [],
+      "source": {
+        "pack": "garden-finch.pack.json",
+        "blend": "garden-finch.blend",
+        "collection": "finch-birdbath"
+      },
+      "digest": "ece960800a7506cea96c923ffe5f7b734370d79a926fa2b91384055db3925b99"
+    },
+    "luma/flight-observation-station": {
+      "name": "Flight observation station",
+      "category": "Flight operations",
+      "file": "flight-observation-station-17dd6e6939fc8052.glb",
+      "width": 2.940000057220459,
+      "depth": 2.2100000381469727,
+      "height": 2.309499979019165,
+      "triangles": 24756,
+      "clips": [
+        {
+          "name": "Azimuth sweep",
+          "seconds": 6
+        }
+      ],
+      "ambientClip": "Azimuth sweep",
+      "source": {
+        "pack": "flight-observation.pack.json",
+        "blend": "flight-observation.blend",
+        "collection": "flight-observation-station"
+      },
+      "digest": "cd28304bc4f0a536b324260d76c84067b80d8ff871115500f713d574c753b4c5"
+    },
+    "luma/formation-rehearsal-table": {
+      "name": "Formation rehearsal table",
+      "category": "Science and survey",
+      "file": "formation-rehearsal-table-3deb9e2b8f888d78.glb",
+      "width": 3.700000047683716,
+      "depth": 2.322000026702881,
+      "height": 1.294710397720337,
+      "triangles": 26564,
+      "clips": [
+        {
+          "name": "Four crews rehearse takeoff and return",
+          "seconds": 9
+        }
+      ],
+      "source": {
+        "pack": "formation-table.pack.json",
+        "blend": "formation-table.blend",
+        "collection": "formation-rehearsal-table"
+      },
+      "digest": "4228bc25d73232dabb6a559974d7ff2546a54f21756858fb6334fcd19c2a2afb"
+    },
+    "luma/forum-louver-canopy": {
+      "name": "Forum louver canopy",
+      "category": "Forum shade court",
+      "file": "forum-louver-canopy-a30c5941eb076608.glb",
+      "width": 3.8289997577667236,
+      "depth": 3.859999895095825,
+      "height": 2.998000144958496,
+      "triangles": 38844,
+      "clips": [
+        {
+          "name": "Open the shading roof",
+          "seconds": 8
+        }
+      ],
+      "source": {
+        "pack": "forum-shade.pack.json",
+        "blend": "forum-shade.blend",
+        "collection": "forum-louver-canopy"
+      },
+      "digest": "bc0d8d07550b015f459ad0550f207f9dd001d13818cf2b7e11a0ff908ede4d5e"
+    },
+    "luma/forum-planter-seat": {
+      "name": "Forum crescent planter seat",
+      "category": "Forum shade court",
+      "file": "forum-planter-seat-61dfdb7dde6a7a94.glb",
+      "width": 2.8299999237060547,
+      "depth": 2.3518714904785156,
+      "height": 1.071877360343933,
+      "triangles": 30156,
+      "clips": [],
+      "source": {
+        "pack": "forum-shade.pack.json",
+        "blend": "forum-shade.blend",
+        "collection": "forum-planter-seat"
+      },
+      "digest": "033fc78e471b2e257e3b119de80df65a58bf86ec1ee3a8783ce63aed169eea2b"
+    },
+    "luma/forum-terrace-screen": {
+      "name": "Forum turning terrace screen",
+      "category": "Forum shade court",
+      "file": "forum-terrace-screen-17afa0ef24a83e93.glb",
+      "width": 2.97123384475708,
+      "depth": 0.7899999618530273,
+      "height": 2.3980000019073486,
+      "triangles": 18544,
+      "clips": [
+        {
+          "name": "Turn the terrace screen",
+          "seconds": 8
+        }
+      ],
+      "source": {
+        "pack": "forum-shade.pack.json",
+        "blend": "forum-shade.blend",
+        "collection": "forum-terrace-screen"
+      },
+      "digest": "990d2f5ff3b2167b446261f20237def3a1958ecd764b054dbc623346bed0dbe5"
+    },
+    "luma/lantern-court-lamp": {
+      "name": "Lantern court lamp",
+      "category": "Lantern Court",
+      "file": "lantern-court-lamp-1bab16ee484d135d.glb",
+      "width": 1.6125000715255737,
+      "depth": 0.8039999604225159,
+      "height": 2.6670000553131104,
+      "triangles": 4380,
+      "clips": [],
+      "finish": {
+        "material": "LUMA colorway enamel",
+        "options": [
+          {
+            "id": "porcelain",
+            "name": "Porcelain",
+            "color": "#ffffff"
+          },
+          {
+            "id": "celadon",
+            "name": "Celadon",
+            "color": "#86b6a5"
+          },
+          {
+            "id": "apricot",
+            "name": "Apricot",
+            "color": "#e1a480"
+          },
+          {
+            "id": "iris",
+            "name": "Iris",
+            "color": "#9aaed3"
+          }
+        ]
+      },
+      "source": {
+        "pack": "lantern-court.pack.json",
+        "blend": "lantern-court.blend",
+        "collection": "lantern-court-lamp"
+      },
+      "digest": "a76f970dab0acafc5da6a104b9532aecb1c8e7d94e89349aebb3202a57f094e6"
+    },
+    "luma/lantern-kiosk": {
+      "name": "Lantern tea kiosk",
+      "category": "Lantern Court",
+      "file": "lantern-kiosk-d9fda7c304ad6fb2.glb",
+      "width": 3.7699999809265137,
+      "depth": 2.559999942779541,
+      "height": 2.7714998722076416,
+      "triangles": 27228,
+      "clips": [
+        {
+          "name": "Awning adjustment",
+          "seconds": 4
+        }
+      ],
+      "ambientClip": "Awning adjustment",
+      "finish": {
+        "material": "LUMA colorway enamel",
+        "options": [
+          {
+            "id": "porcelain",
+            "name": "Porcelain",
+            "color": "#ffffff"
+          },
+          {
+            "id": "celadon",
+            "name": "Celadon",
+            "color": "#86b6a5"
+          },
+          {
+            "id": "apricot",
+            "name": "Apricot",
+            "color": "#e1a480"
+          },
+          {
+            "id": "iris",
+            "name": "Iris",
+            "color": "#9aaed3"
+          }
+        ]
+      },
+      "source": {
+        "pack": "lantern-court.pack.json",
+        "blend": "lantern-court.blend",
+        "collection": "lantern-kiosk"
+      },
+      "digest": "f660ea288380aaeee0bd3d0505a16ecd7c0b32d221e77b6bd813cfa83d536cac"
+    },
+    "luma/lantern-settee": {
+      "name": "Lantern settee",
+      "category": "Lantern Court",
+      "file": "lantern-settee-a8d298fc23586fd9.glb",
+      "width": 2.3299999237060547,
+      "depth": 1.031261920928955,
+      "height": 0.8851789236068726,
+      "triangles": 6924,
+      "clips": [],
+      "finish": {
+        "material": "LUMA colorway enamel",
+        "options": [
+          {
+            "id": "porcelain",
+            "name": "Porcelain",
+            "color": "#ffffff"
+          },
+          {
+            "id": "celadon",
+            "name": "Celadon",
+            "color": "#86b6a5"
+          },
+          {
+            "id": "apricot",
+            "name": "Apricot",
+            "color": "#e1a480"
+          },
+          {
+            "id": "iris",
+            "name": "Iris",
+            "color": "#9aaed3"
+          }
+        ]
+      },
+      "source": {
+        "pack": "lantern-court.pack.json",
+        "blend": "lantern-court.blend",
+        "collection": "lantern-settee"
+      },
+      "digest": "c0c7564932fb64cf90997ef57e9d1af3b641c25a026df40d9703f485f53c3c2f"
+    },
+    "luma/market-petal-mobile": {
+      "name": "Market petal mobile",
+      "category": "Public art",
+      "file": "market-petal-mobile-aa0e059514c57608.glb",
+      "width": 3.25,
+      "depth": 3.249999761581421,
+      "height": 4.083499908447266,
+      "triangles": 24652,
+      "clips": [
+        {
+          "name": "Turning petals",
+          "seconds": 12
+        }
+      ],
+      "ambientClip": "Turning petals",
+      "source": {
+        "pack": "market-court.pack.json",
+        "blend": "market-kit.blend",
+        "collection": "market-petal-mobile"
+      },
+      "digest": "0cfc77f6c9a6439cafc697cfafc31925d15794c269a99cfb2f97ce9737a7957f"
+    },
+    "luma/meridian-chart-console": {
+      "name": "Meridian chart console",
+      "category": "Science and survey",
+      "file": "meridian-chart-console-07126eff49ccee39.glb",
+      "width": 1.3470001220703125,
+      "depth": 0.7479736804962158,
+      "height": 1.5795482397079468,
+      "triangles": 17176,
+      "clips": [
+        {
+          "name": "Chart sweep",
+          "seconds": 5.5
+        }
+      ],
+      "ambientClip": "Chart sweep",
+      "source": {
+        "pack": "meridian-deck.pack.json",
+        "blend": "meridian-deck.blend",
+        "collection": "meridian-chart-console"
+      },
+      "digest": "dfcc183926131abdcfe3bf6ee426b618f2a37acb6deb97fd19667d86703fd2e2"
+    },
+    "luma/meridian-deck": {
+      "name": "Meridian viewing deck",
+      "category": "Walkways",
+      "file": "meridian-deck-cef5517ad87a0daa.glb",
+      "width": 8.0600004196167,
+      "depth": 6.400000095367432,
+      "height": 0.3869999945163727,
+      "triangles": 16220,
+      "clips": [],
+      "source": {
+        "pack": "meridian-deck.pack.json",
+        "blend": "meridian-deck.blend",
+        "collection": "meridian-deck"
+      },
+      "digest": "b59b7576c41f3dfa526a4af6ba0006b8e595932594b4011f4d732ba326d1306b"
+    },
+    "luma/meridian-moonflower-planter": {
+      "name": "Meridian moonflower planter",
+      "category": "Planting",
+      "file": "meridian-moonflower-planter-ae9cc7a77f36f921.glb",
+      "width": 1.820717453956604,
+      "depth": 1.7719999551773071,
+      "height": 1.937999963760376,
+      "triangles": 63644,
+      "clips": [
+        {
+          "name": "Unfurl the moonflowers",
+          "seconds": 5
+        }
+      ],
+      "source": {
+        "pack": "meridian-night-garden.pack.json",
+        "blend": "meridian-night-garden.blend",
+        "collection": "meridian-moonflower-planter"
+      },
+      "digest": "22857b8b46991e496ada79b01f86b2890d0bd0a4830dceba41a7666d94ebbd30"
+    },
+    "luma/microgrid-console": {
+      "name": "Microgrid power console",
+      "category": "Campus power",
+      "file": "microgrid-console-3bdfc23da0012b0d.glb",
+      "width": 1.690999984741211,
+      "depth": 0.8240000605583191,
+      "height": 1.8610001802444458,
+      "triangles": 27692,
+      "clips": [
+        {
+          "name": "Read generation and draw",
+          "seconds": 12
+        }
+      ],
+      "source": {
+        "pack": "microgrid.pack.json",
+        "blend": "microgrid.blend",
+        "collection": "microgrid-console"
+      },
+      "digest": "58008ee95872a53b6bd7390445da4d981b83921ea81dae4737b78dd2d90acc3b"
+    },
+    "luma/microgrid-flywheel": {
+      "name": "Microgrid flywheel store",
+      "category": "Campus power",
+      "file": "microgrid-flywheel-688b314443114f05.glb",
+      "width": 2.7300000190734863,
+      "depth": 1.3420000076293945,
+      "height": 2.302999973297119,
+      "triangles": 50068,
+      "clips": [
+        {
+          "name": "Spin up the energy reserve",
+          "seconds": 12
+        }
+      ],
+      "source": {
+        "pack": "microgrid.pack.json",
+        "blend": "microgrid.blend",
+        "collection": "microgrid-flywheel"
+      },
+      "digest": "47a88f5f400252681610a449e1167bd7776874ba01ad6d1dca6d4ce285abdfc6"
+    },
+    "luma/moon-gate": {
+      "name": "Moon Gate",
+      "category": "Lantern Court",
+      "file": "moon-gate-9c297fedd4b6c6e7.glb",
+      "width": 4.590000152587891,
+      "depth": 1.0299999713897705,
+      "height": 4.099999904632568,
+      "triangles": 23876,
+      "clips": [
+        {
+          "name": "Moon crest drift",
+          "seconds": 6
+        }
+      ],
+      "ambientClip": "Moon crest drift",
+      "finish": {
+        "material": "LUMA colorway enamel",
+        "options": [
+          {
+            "id": "porcelain",
+            "name": "Porcelain",
+            "color": "#ffffff"
+          },
+          {
+            "id": "celadon",
+            "name": "Celadon",
+            "color": "#86b6a5"
+          },
+          {
+            "id": "apricot",
+            "name": "Apricot",
+            "color": "#e1a480"
+          },
+          {
+            "id": "iris",
+            "name": "Iris",
+            "color": "#9aaed3"
+          }
+        ]
+      },
+      "source": {
+        "pack": "moon-gate.pack.json",
+        "blend": "moon-gate.blend",
+        "collection": "moon-gate"
+      },
+      "digest": "9dc9d79617c2d89a3ab48c1e4c1a55425f421e7972c2658c9375d451b81cfecf"
+    },
+    "luma/moonwatch-refractor": {
+      "name": "Moonwatch refractor",
+      "category": "Science and survey",
+      "file": "moonwatch-refractor-a401902e4d970175.glb",
+      "width": 1.997999906539917,
+      "depth": 2.7718379497528076,
+      "height": 2.4649999141693115,
+      "triangles": 42544,
+      "clips": [
+        {
+          "name": "Night observation",
+          "seconds": 10
+        }
+      ],
+      "ambientClip": "Night observation",
+      "ambientLighting": "dusk",
+      "source": {
+        "pack": "meridian-deck.pack.json",
+        "blend": "meridian-deck.blend",
+        "collection": "moonwatch-refractor"
+      },
+      "digest": "7275fe2fa651181ea8261723a79f4bbcba6ccb766d01d219da3b1a360c19d5ab"
+    },
+    "luma/nursery-rill-cistern": {
+      "name": "Pearl cistern",
+      "category": "Nursery waterworks",
+      "file": "nursery-rill-cistern-1bd0b15cb8691311.glb",
+      "width": 2.0300002098083496,
+      "depth": 2.8000001907348633,
+      "height": 1.8559155464172363,
+      "triangles": 15494,
+      "clips": [],
+      "source": {
+        "pack": "nursery-rill.pack.json",
+        "blend": "nursery-rill.blend",
+        "collection": "nursery-rill-cistern"
+      },
+      "digest": "383a7c53b5f716714e0f8cd09f0b71ce5fc833e6e80a57200f41c2e9b7fc9556"
+    },
+    "luma/nursery-rill-divider": {
+      "name": "Twin-outlet divider",
+      "category": "Nursery waterworks",
+      "file": "nursery-rill-divider-980a55aa53c541cc.glb",
+      "width": 2.799999713897705,
+      "depth": 2.8000001907348633,
+      "height": 0.5600000023841858,
+      "triangles": 10394,
+      "clips": [],
+      "source": {
+        "pack": "nursery-rill.pack.json",
+        "blend": "nursery-rill.blend",
+        "collection": "nursery-rill-divider"
+      },
+      "digest": "57e700feaad19f36cd32d15369ebcd9a118ab53192e2cb8953b7d445373c0396"
+    },
+    "luma/nursery-rill-elbow": {
+      "name": "Swept ceramic elbow",
+      "category": "Nursery waterworks",
+      "file": "nursery-rill-elbow-e60f5603e66e9ff8.glb",
+      "width": 2.8000001907348633,
+      "depth": 2.8000001907348633,
+      "height": 0.5600000023841858,
+      "triangles": 13644,
+      "clips": [],
+      "source": {
+        "pack": "nursery-rill.pack.json",
+        "blend": "nursery-rill.blend",
+        "collection": "nursery-rill-elbow"
+      },
+      "digest": "5f928296b3f7d6502a670b6f76d5aba0777f57e5f9d2afa3a228d809a6334201"
+    },
+    "luma/nursery-rill-reed-bed": {
+      "name": "Planted reed bed",
+      "category": "Nursery waterworks",
+      "file": "nursery-rill-reed-bed-5d770a225756a5ea.glb",
+      "width": 2.3600001335144043,
+      "depth": 2.8000001907348633,
+      "height": 0.955365777015686,
+      "triangles": 25072,
+      "clips": [],
+      "source": {
+        "pack": "nursery-rill.pack.json",
+        "blend": "nursery-rill.blend",
+        "collection": "nursery-rill-reed-bed"
+      },
+      "digest": "ed0698ce964f3608fa65f2e397154cc534a3a77e6f3c55b4b2ae3bff1966d892"
+    },
+    "luma/nursery-rill-sluice": {
+      "name": "Counterweighted sluice",
+      "category": "Nursery waterworks",
+      "file": "nursery-rill-sluice-a03be8aef61d2233.glb",
+      "width": 1.7200000286102295,
+      "depth": 2.8000001907348633,
+      "height": 1.4444999694824219,
+      "triangles": 24820,
+      "clips": [
+        {
+          "name": "Raise the nursery sluice",
+          "seconds": 5
+        }
+      ],
+      "source": {
+        "pack": "nursery-rill.pack.json",
+        "blend": "nursery-rill.blend",
+        "collection": "nursery-rill-sluice"
+      },
+      "digest": "4539e829c8657473612e9d5083d7a28612885156b35f6599962e0963da953bd7"
+    },
+    "luma/nursery-rill-straight": {
+      "name": "Celadon straight rill",
+      "category": "Nursery waterworks",
+      "file": "nursery-rill-straight-ac71bd819b40690b.glb",
+      "width": 1.5800000429153442,
+      "depth": 2.8000001907348633,
+      "height": 0.5600000023841858,
+      "triangles": 10484,
+      "clips": [],
+      "source": {
+        "pack": "nursery-rill.pack.json",
+        "blend": "nursery-rill.blend",
+        "collection": "nursery-rill-straight"
+      },
+      "digest": "e13ee9d7776fef941fe5112f375a5a83686d0f07b2898ccc4cad42a38f32f98f"
+    },
+    "luma/orchard-apricot": {
+      "name": "Fruiting apricot",
+      "category": "Orchard and gardens",
+      "file": "orchard-apricot-28963dbfee102630.glb",
+      "width": 2.640897750854492,
+      "depth": 2.570823907852173,
+      "height": 3.210581064224243,
+      "triangles": 27884,
+      "clips": [],
+      "source": {
+        "pack": "orchard.pack.json",
+        "blend": "orchard.blend",
+        "collection": "orchard-apricot"
+      },
+      "digest": "d2ff3af418b75b440934c66fbca2c595ffa092a89333dfd61050929e9760f42d"
+    },
+    "luma/orchard-blossom": {
+      "name": "Apricot in blossom",
+      "category": "Orchard and gardens",
+      "file": "orchard-blossom-1a861c5d8262668e.glb",
+      "width": 2.5544700622558594,
+      "depth": 2.5908331871032715,
+      "height": 3.11388897895813,
+      "triangles": 30986,
+      "clips": [],
+      "source": {
+        "pack": "orchard.pack.json",
+        "blend": "orchard.blend",
+        "collection": "orchard-blossom"
+      },
+      "digest": "1b82a676aee5156085eb077748039feb280b330130cbda0e91e03aa813d78c31"
+    },
+    "luma/orchard-packing-collection": {
+      "name": "Orchard tray collection bay",
+      "category": "Harvest equipment",
+      "file": "orchard-packing-collection-809bec83e589e164.glb",
+      "width": 1.8460001945495605,
+      "depth": 2.8000001907348633,
+      "height": 1.2294514179229736,
+      "triangles": 36420,
+      "clips": [
+        {
+          "name": "Lower the collection tray",
+          "seconds": 6
+        }
+      ],
+      "source": {
+        "pack": "orchard-packing.pack.json",
+        "blend": "orchard-packing.blend",
+        "collection": "orchard-packing-collection"
+      },
+      "digest": "405e2d66cca0e1f4e340ac69181a2b5e5bcd925382a402c3c224484bc6597680"
+    },
+    "luma/orchard-packing-grader": {
+      "name": "Orchard optical grader",
+      "category": "Harvest equipment",
+      "file": "orchard-packing-grader-92de7bdb1d819902.glb",
+      "width": 1.8399999141693115,
+      "depth": 2.799999952316284,
+      "height": 1.7634999752044678,
+      "triangles": 41592,
+      "clips": [
+        {
+          "name": "Inspect the tray with the optical carriage",
+          "seconds": 3.4166666666666665
+        }
+      ],
+      "source": {
+        "pack": "orchard-packing.pack.json",
+        "blend": "orchard-packing.blend",
+        "collection": "orchard-packing-grader"
+      },
+      "digest": "49f124be92d8b88f8f16a447626018af3efb49d32578ac56133cedee4b5f4b26"
+    },
+    "luma/orchard-packing-intake": {
+      "name": "Orchard tray intake lift",
+      "category": "Harvest equipment",
+      "file": "orchard-packing-intake-5ebcfbe783332508.glb",
+      "width": 1.820000171661377,
+      "depth": 2.799999952316284,
+      "height": 1.5260001420974731,
+      "triangles": 53680,
+      "clips": [
+        {
+          "name": "Lift the intake tray",
+          "seconds": 9
+        }
+      ],
+      "source": {
+        "pack": "orchard-packing.pack.json",
+        "blend": "orchard-packing.blend",
+        "collection": "orchard-packing-intake"
+      },
+      "digest": "93557754b4a6dc16cfbce9c09f47dd661609692439b299666862740822a5aa10"
+    },
+    "luma/orchard-packing-tray": {
+      "name": "Vented apricot harvest tray",
+      "category": "Harvest equipment",
+      "file": "orchard-packing-tray-dade440eb43cf9a7.glb",
+      "width": 1.0280790328979492,
+      "depth": 0.7539999485015869,
+      "height": 0.3456404507160187,
+      "triangles": 21692,
+      "clips": [],
+      "source": {
+        "pack": "orchard-packing.pack.json",
+        "blend": "orchard-packing.blend",
+        "collection": "orchard-packing-tray"
+      },
+      "digest": "cb552e3aa1d0c10d3ea0f43b331dec9eb9fe1c49ee6c1cbeb8b080e1ca9a0ffd"
+    },
+    "luma/orchard-packing-washer": {
+      "name": "Glazed orchard rinse tunnel",
+      "category": "Harvest equipment",
+      "file": "orchard-packing-washer-c68bb825e56b14a6.glb",
+      "width": 1.7929999828338623,
+      "depth": 2.799999952316284,
+      "height": 1.6769800186157227,
+      "triangles": 47588,
+      "clips": [
+        {
+          "name": "Rinse and pulse the drying manifold",
+          "seconds": 3.75
+        }
+      ],
+      "source": {
+        "pack": "orchard-packing.pack.json",
+        "blend": "orchard-packing.blend",
+        "collection": "orchard-packing-washer"
+      },
+      "digest": "6759f0f6bd49b8ddc92f8c2c08ea01760294303e7da75a5cc1acf82eae407788"
+    },
+    "luma/orchard-rill": {
+      "name": "Ceramic irrigation rill",
+      "category": "Orchard and gardens",
+      "file": "orchard-rill-f43ffdad9b685ed3.glb",
+      "width": 1.3572800159454346,
+      "depth": 4.860000133514404,
+      "height": 0.41850000619888306,
+      "triangles": 11352,
+      "clips": [],
+      "source": {
+        "pack": "orchard.pack.json",
+        "blend": "orchard.blend",
+        "collection": "orchard-rill"
+      },
+      "digest": "6c4b318dad8f1bf1193cd4a1055838d35be0b2f799624bca3c35c5e57cb60400"
+    },
+    "luma/orchard-scanner": {
+      "name": "Orchard canopy scanner",
+      "category": "Instruments",
+      "file": "orchard-scanner-6ffd956bc9e2625a.glb",
+      "width": 1.5499998331069946,
+      "depth": 1.3999998569488525,
+      "height": 1.6929999589920044,
+      "triangles": 14228,
+      "clips": [
+        {
+          "name": "Canopy sweep",
+          "seconds": 4
+        }
+      ],
+      "source": {
+        "pack": "orchard.pack.json",
+        "blend": "orchard.blend",
+        "collection": "orchard-scanner"
+      },
+      "digest": "e73996ef1ff9fc502e5f0f14b0df9cb73ce09d87ce4100f72beac22ba56b7093"
+    },
+    "luma/pebble-charging-dock": {
+      "name": "Pebble charging dock",
+      "category": "Ground maintenance",
+      "file": "pebble-charging-dock-8ffcefc44acd3fbd.glb",
+      "width": 1.9300000667572021,
+      "depth": 1.5099999904632568,
+      "height": 1.4470000267028809,
+      "triangles": 8560,
+      "clips": [],
+      "source": {
+        "pack": "sweeper-court.pack.json",
+        "blend": "sweeper-court.blend",
+        "collection": "pebble-charging-dock"
+      },
+      "digest": "3c78116d6a1f2d79f67d45bf62b636d0b45bc8d6ad1acb5c8d409935e07b6068"
+    },
+    "luma/power-pack-locker": {
+      "name": "Power pack exchange locker",
+      "category": "Science and survey",
+      "file": "power-pack-locker-200a7f8af28ac36a.glb",
+      "width": 1.988999843597412,
+      "depth": 0.9719999432563782,
+      "height": 2.0415000915527344,
+      "triangles": 18920,
+      "clips": [
+        {
+          "name": "Pack exchange",
+          "seconds": 7
+        }
+      ],
+      "ambientClip": "Pack exchange",
+      "finish": {
+        "material": "LUMA colorway enamel",
+        "options": [
+          {
+            "id": "porcelain",
+            "name": "Porcelain",
+            "color": "#ffffff"
+          },
+          {
+            "id": "celadon",
+            "name": "Celadon",
+            "color": "#86b6a5"
+          },
+          {
+            "id": "apricot",
+            "name": "Apricot",
+            "color": "#e1a480"
+          },
+          {
+            "id": "iris",
+            "name": "Iris",
+            "color": "#9aaed3"
+          }
+        ]
+      },
+      "source": {
+        "pack": "skylark-turnaround.pack.json",
+        "blend": "skylark-turnaround.blend",
+        "collection": "power-pack-locker"
+      },
+      "digest": "05dca82367c089acf7c1354c49ea6c82aeb67d1269fc1fa8d5d1e0fb11653269"
+    },
+    "luma/promenade-landing": {
+      "name": "Promenade end landing",
+      "category": "Walkways",
+      "file": "promenade-landing-d38aa1192eb29f34.glb",
+      "width": 2.559999942779541,
+      "depth": 4,
+      "height": 0.6763834953308105,
+      "triangles": 8316,
+      "clips": [],
+      "finish": {
+        "material": "Promenade glazed enamel",
+        "options": [
+          {
+            "id": "celadon",
+            "name": "Celadon",
+            "color": "#8ab9a5"
+          },
+          {
+            "id": "apricot",
+            "name": "Apricot",
+            "color": "#df9b71"
+          },
+          {
+            "id": "iris",
+            "name": "Iris",
+            "color": "#9faed5"
+          },
+          {
+            "id": "porcelain",
+            "name": "Porcelain",
+            "color": "#eee6d7"
+          }
+        ]
+      },
+      "source": {
+        "pack": "moving-promenade.pack.json",
+        "blend": "moving-promenade.blend",
+        "collection": "promenade-landing"
+      },
+      "digest": "1cccb62eeede133526bff797e7dc9e111cff6420e955634fafd5011e4e1f85b9"
+    },
+    "luma/promenade-moving-walk": {
+      "name": "Moving walkway",
+      "category": "Walkways",
+      "file": "promenade-moving-walk-87b31767db01114e.glb",
+      "width": 2.5960001945495605,
+      "depth": 6,
+      "height": 0.967118501663208,
+      "triangles": 57960,
+      "clips": [
+        {
+          "name": "Circulating tread",
+          "seconds": 0.3333333333333333
+        }
+      ],
+      "ambientClip": "Circulating tread",
+      "finish": {
+        "material": "Promenade glazed enamel",
+        "options": [
+          {
+            "id": "celadon",
+            "name": "Celadon",
+            "color": "#8ab9a5"
+          },
+          {
+            "id": "apricot",
+            "name": "Apricot",
+            "color": "#df9b71"
+          },
+          {
+            "id": "iris",
+            "name": "Iris",
+            "color": "#9faed5"
+          },
+          {
+            "id": "porcelain",
+            "name": "Porcelain",
+            "color": "#eee6d7"
+          }
+        ]
+      },
+      "source": {
+        "pack": "moving-promenade.pack.json",
+        "blend": "moving-promenade.blend",
+        "collection": "promenade-moving-walk"
+      },
+      "digest": "31a10bd2125b1d37616648bc3f6543df1760d64f8570c1d3363fe8e27160d4f4"
+    },
+    "luma/promenade-transfer-deck": {
+      "name": "Promenade transfer shelter",
+      "category": "Walkways",
+      "file": "promenade-transfer-deck-030675f77d17a4e0.glb",
+      "width": 4.71999979019165,
+      "depth": 3,
+      "height": 2.9364852905273438,
+      "triangles": 12296,
+      "clips": [],
+      "finish": {
+        "material": "Promenade glazed enamel",
+        "options": [
+          {
+            "id": "celadon",
+            "name": "Celadon",
+            "color": "#8ab9a5"
+          },
+          {
+            "id": "apricot",
+            "name": "Apricot",
+            "color": "#df9b71"
+          },
+          {
+            "id": "iris",
+            "name": "Iris",
+            "color": "#9faed5"
+          },
+          {
+            "id": "porcelain",
+            "name": "Porcelain",
+            "color": "#eee6d7"
+          }
+        ]
+      },
+      "source": {
+        "pack": "moving-promenade.pack.json",
+        "blend": "moving-promenade.blend",
+        "collection": "promenade-transfer-deck"
+      },
+      "digest": "1c0051895fac2970a47db1419f532ea6837cc52eec4ebe44cf6a9d787aef7c42"
+    },
+    "luma/rainharp-basin": {
+      "name": "Cascade basin",
+      "category": "Water",
+      "file": "rainharp-basin-230f50b60b6ef0d6.glb",
+      "width": 3.4800002574920654,
+      "depth": 2.2899999618530273,
+      "height": 0.8333721160888672,
+      "triangles": 10248,
+      "clips": [],
+      "source": {
+        "pack": "rainharp.pack.json",
+        "blend": "rainharp.blend",
+        "collection": "rainharp-basin"
+      },
+      "digest": "779bff91d59e07fb7f0c6684979eef9b85db2438bc8a3cdf1664580b98379f2a"
+    },
+    "luma/rainharp-collector": {
+      "name": "Rainharp collector",
+      "category": "Water",
+      "file": "rainharp-collector-3afa17a522ad61c1.glb",
+      "width": 4.169191360473633,
+      "depth": 4.169192314147949,
+      "height": 3.645493745803833,
+      "triangles": 27696,
+      "clips": [
+        {
+          "name": "Rainwater runoff",
+          "seconds": 3
+        }
+      ],
+      "ambientClip": "Rainwater runoff",
+      "ambientWeather": "rain",
+      "source": {
+        "pack": "rainharp.pack.json",
+        "blend": "rainharp.blend",
+        "collection": "rainharp-collector"
+      },
+      "digest": "b5e4f6b14c751cad410063dd0516a5e5fcafb802c5f95fb234d10bb5f40066de"
+    },
+    "luma/range-flight-atlas": {
+      "name": "Range flight atlas",
+      "category": "Science and survey",
+      "file": "range-flight-atlas-37aaed717ca2a064.glb",
+      "width": 2.9700002670288086,
+      "depth": 1.806999921798706,
+      "height": 1.3001961708068848,
+      "triangles": 37952,
+      "clips": [
+        {
+          "name": "Four-formation flyover",
+          "seconds": 8
+        }
+      ],
+      "source": {
+        "pack": "range-gallery.pack.json",
+        "blend": "range-gallery.blend",
+        "collection": "range-flight-atlas"
+      },
+      "digest": "30b71edf7ba4426b6dcba4b1f301cb45c9c265c9f7e332570e069ea65b9f1421"
+    },
+    "luma/range-gallery-shelter": {
+      "name": "Range gallery shelter",
+      "category": "Walkways",
+      "file": "range-gallery-shelter-5e4ba47d48812cfb.glb",
+      "width": 8.359999656677246,
+      "depth": 6.413999557495117,
+      "height": 4.070387840270996,
+      "triangles": 89448,
+      "clips": [],
+      "source": {
+        "pack": "range-gallery.pack.json",
+        "blend": "range-gallery.blend",
+        "collection": "range-gallery-shelter"
+      },
+      "digest": "dd2f56961ed274e99277c4face1d31f408009bd50b487bc13cac352d7bc8c105"
+    },
+    "luma/saltglass-cassette-rack": {
+      "name": "Saltglass cassette receiving rack",
+      "category": "Harbor field equipment",
+      "file": "saltglass-cassette-rack-647bab2edeb50687.glb",
+      "width": 1.1699998378753662,
+      "depth": 0.8799999356269836,
+      "height": 0.5401793718338013,
+      "triangles": 8216,
+      "clips": [],
+      "source": {
+        "pack": "saltglass-transfer.pack.json",
+        "blend": "saltglass-transfer.blend",
+        "collection": "saltglass-cassette-rack"
+      },
+      "digest": "3cffbc063011be3c60cefcfc069e697d300af4da112ab8efe38253505b016e14"
+    },
+    "luma/saltglass-causeway": {
+      "name": "Saltglass causeway",
+      "category": "Walkways",
+      "file": "saltglass-causeway-b8c2a78290cf4478.glb",
+      "width": 4.880000114440918,
+      "depth": 6.800000190734863,
+      "height": 1.161961555480957,
+      "triangles": 15468,
+      "clips": [],
+      "source": {
+        "pack": "saltglass-light.pack.json",
+        "blend": "saltglass-light.blend",
+        "collection": "saltglass-causeway"
+      },
+      "digest": "58a6fa194063f53cd5d0ed28c9c348ef510403966de9329ceb586c1a20156e3f"
+    },
+    "luma/saltglass-chalk-headland": {
+      "name": "Saltglass chalk headland",
+      "category": "Coastal landscape",
+      "file": "saltglass-chalk-headland-1236c6d1409cb37a.glb",
+      "width": 33.58513641357422,
+      "depth": 20.028553009033203,
+      "height": 14.2944974899292,
+      "triangles": 58750,
+      "clips": [],
+      "overview": "luma/saltglass-chalk-headland-overview",
+      "source": {
+        "pack": "saltglass-headland.pack.json",
+        "blend": "saltglass-headland.blend",
+        "collection": "saltglass-chalk-headland"
+      },
+      "digest": "534f732b343540e9b4f2ac11c3c246f3cb9595d4887cd2b5e6dd99175f8c0f24"
+    },
+    "luma/saltglass-inlet": {
+      "name": "Saltglass inlet",
+      "category": "Coastal",
+      "file": "saltglass-inlet-1adb09ede3c7d5f3.glb",
+      "width": 18.93878173828125,
+      "depth": 22.003997802734375,
+      "height": 1.4961926937103271,
+      "triangles": 26866,
+      "clips": [],
+      "source": {
+        "pack": "saltglass-light.pack.json",
+        "blend": "saltglass-light.blend",
+        "collection": "saltglass-inlet"
+      },
+      "digest": "bb66f7c18e734ed9fa69aa07274d1eddf4e3b2ecf0f01ff68b755339aa1df77b"
+    },
+    "luma/saltglass-lighthouse": {
+      "name": "Saltglass lighthouse",
+      "category": "Coastal",
+      "file": "saltglass-lighthouse-5ea0c3a121b83416.glb",
+      "width": 3.690000057220459,
+      "depth": 3.930999994277954,
+      "height": 8.488999366760254,
+      "triangles": 68820,
+      "clips": [
+        {
+          "name": "Fresnel rotation",
+          "seconds": 12
+        }
+      ],
+      "ambientClip": "Fresnel rotation",
+      "source": {
+        "pack": "saltglass-light.pack.json",
+        "blend": "saltglass-light.blend",
+        "collection": "saltglass-lighthouse"
+      },
+      "digest": "4c67d8058e50e511bc7578b552748149c2128628209cc66b66bc0f02c1e40a59"
+    },
+    "luma/saltglass-marram-dune": {
+      "name": "Saltglass marram dune",
+      "category": "Coastal landscape",
+      "file": "saltglass-marram-dune-46a71ad8fa9af2ea.glb",
+      "width": 12.399999618530273,
+      "depth": 7.30000114440918,
+      "height": 1.9354040622711182,
+      "triangles": 16732,
+      "clips": [],
+      "overview": "luma/saltglass-marram-dune-overview",
+      "source": {
+        "pack": "saltglass-headland.pack.json",
+        "blend": "saltglass-headland.blend",
+        "collection": "saltglass-marram-dune"
+      },
+      "digest": "4df466eb89044189807c53a29a2ad30889ed4d117f3bb45b535a426992dd3383"
+    },
+    "luma/saltglass-sample-cassette": {
+      "name": "Saltglass water-sample cassette",
+      "category": "Harbor field equipment",
+      "file": "saltglass-sample-cassette-4569c480da2f6fb3.glb",
+      "width": 0.7089998722076416,
+      "depth": 0.45200008153915405,
+      "height": 0.3787119686603546,
+      "triangles": 7044,
+      "clips": [],
+      "source": {
+        "pack": "saltglass-transfer.pack.json",
+        "blend": "saltglass-transfer.blend",
+        "collection": "saltglass-sample-cassette"
+      },
+      "digest": "4ee28db41cae6ba4fa70bf4edf2dc03b4c5507eec29b7947a662409d890a7365"
+    },
+    "luma/saltglass-sample-gantry": {
+      "name": "Saltglass cassette transfer gantry",
+      "category": "Harbor field equipment",
+      "file": "saltglass-sample-gantry-bf3265a123fadb12.glb",
+      "width": 1.7820000648498535,
+      "depth": 4.670000076293945,
+      "height": 2.74399995803833,
+      "triangles": 36920,
+      "clips": [
+        {
+          "name": "Transfer the water-sample cassette",
+          "seconds": 5
+        }
+      ],
+      "source": {
+        "pack": "saltglass-transfer.pack.json",
+        "blend": "saltglass-transfer.blend",
+        "collection": "saltglass-sample-gantry"
+      },
+      "digest": "616b304df8ff2c10dae473b0ed29681d804d38d3a0483b100da1561884eb2c73"
+    },
+    "luma/saltglass-seal-ledge": {
+      "name": "Saltglass seal ledge",
+      "category": "Coastal",
+      "file": "saltglass-seal-ledge-d065a0e354995eb9.glb",
+      "width": 3.8571460247039795,
+      "depth": 3.0182385444641113,
+      "height": 1.0870000123977661,
+      "triangles": 10376,
+      "clips": [],
+      "source": {
+        "pack": "saltglass-seals.pack.json",
+        "blend": "saltglass-seals.blend",
+        "collection": "saltglass-seal-ledge"
+      },
+      "digest": "fa77cabcbf25a436ce423ab284cf7846f600da79760d9fb1f6298b4e0a3f2cf5"
+    },
+    "luma/saltglass-service-dock": {
+      "name": "Saltglass service dock",
+      "category": "Coastal",
+      "file": "saltglass-service-dock-e4e391022fc6c71e.glb",
+      "width": 2.2795000076293945,
+      "depth": 6.203999996185303,
+      "height": 1.6181058883666992,
+      "triangles": 40844,
+      "clips": [],
+      "source": {
+        "pack": "saltglass-skiff.pack.json",
+        "blend": "saltglass-skiff.blend",
+        "collection": "saltglass-service-dock"
+      },
+      "digest": "adec75a73aa6aba99df279182aeaa404c0672bcb6c5f547fa9b6d4ec2ef83e50"
+    },
+    "luma/silver-alder": {
+      "name": "Silver alder",
+      "category": "Woodland",
+      "file": "silver-alder-904ae6dca19a99fa.glb",
+      "width": 4.623739719390869,
+      "depth": 5.038286209106445,
+      "height": 8.18891429901123,
+      "triangles": 36872,
+      "clips": [],
+      "overview": "luma/silver-alder-overview",
+      "source": {
+        "pack": "alder-grove.pack.json",
+        "blend": "alder-grove.blend",
+        "collection": "silver-alder"
+      },
+      "digest": "b2e05ec980aad69fddea893d738128f7302d155b299c511894a48d9723b40dc3"
+    },
+    "luma/sky-garden-lift": {
+      "name": "Sky Garden glazed lift",
+      "category": "Walkways",
+      "file": "sky-garden-lift-bf41d4b299ebc27f.glb",
+      "width": 3.6500000953674316,
+      "depth": 4.9019999504089355,
+      "height": 9.930999755859375,
+      "triangles": 81132,
+      "clips": [
+        {
+          "name": "Ride the garden lift",
+          "seconds": 22
+        }
+      ],
+      "source": {
+        "pack": "sky-garden.pack.json",
+        "blend": "sky-garden.blend",
+        "collection": "sky-garden-lift"
+      },
+      "digest": "1ca2e096a9a7fa09afb15aefa7858214340a8d598b7207d7177a2bcfa6a294ad"
+    },
+    "luma/sky-garden-terrace": {
+      "name": "Sky Garden terrace",
+      "category": "Walkways",
+      "file": "sky-garden-terrace-71d8151d6e71967f.glb",
+      "width": 7.400000095367432,
+      "depth": 8,
+      "height": 8.582262992858887,
+      "triangles": 110640,
+      "clips": [],
+      "source": {
+        "pack": "sky-garden.pack.json",
+        "blend": "sky-garden.blend",
+        "collection": "sky-garden-terrace"
+      },
+      "digest": "c0daf8118c2a7f69f7f49c5651d6a5bf96b6fec930a8ebe6612b8f25655c39d4"
+    },
+    "luma/stratified-limestone": {
+      "name": "Stratified limestone bluff",
+      "category": "Greenbelt",
+      "file": "stratified-limestone-5f7f17e5ea36229a.glb",
+      "width": 8.187836647033691,
+      "depth": 4.6258416175842285,
+      "height": 2.6150424480438232,
+      "triangles": 11803,
+      "clips": [],
+      "source": {
+        "pack": "greenbelt.pack.json",
+        "blend": "greenbelt.blend",
+        "collection": "stratified-limestone"
+      },
+      "digest": "3c9fcd198f5025d6bc9c9fbe5f472f163aca43eff136389d50855f8cd3be21e8"
+    },
+    "luma/survey-coverage-field": {
+      "name": "Survey coverage field",
+      "category": "Science and survey",
+      "file": "survey-coverage-field-49daa59a4dc80b6d.glb",
+      "width": 17.65999984741211,
+      "depth": 11.289999961853027,
+      "height": 0.8569999933242798,
+      "triangles": 165432,
+      "clips": [
+        {
+          "name": "Calibrate and record the coverage grid",
+          "seconds": 8
+        }
+      ],
+      "source": {
+        "pack": "coverage-field.pack.json",
+        "blend": "coverage-field.blend",
+        "collection": "survey-coverage-field"
+      },
+      "digest": "2a19a26120387efd8e4c48bdddf54a767f5ddace3c3d3b8ef1c9ff82f7023089"
+    },
+    "luma/survey-dispatch-board": {
+      "name": "Survey dispatch board",
+      "category": "Science and survey",
+      "file": "survey-dispatch-board-97d1dd3fd3668fce.glb",
+      "width": 3.119999885559082,
+      "depth": 1.1399999856948853,
+      "height": 2.8243343830108643,
+      "triangles": 99724,
+      "clips": [
+        {
+          "name": "Dispatch rehearsal",
+          "seconds": 8
+        }
+      ],
+      "source": {
+        "pack": "survey-dispatch.pack.json",
+        "blend": "survey-dispatch.blend",
+        "collection": "survey-dispatch-board"
+      },
+      "digest": "2937b8f7aafa2f4aa4e7d1c7e83ac5abbdb290d0be8567c515961bb2a2428713"
+    },
+    "luma/survey-optical-cassette": {
+      "name": "Survey optical cassette",
+      "category": "Science and survey",
+      "file": "survey-optical-cassette-eb7f2f53ce9d00e1.glb",
+      "width": 0.7270001173019409,
+      "depth": 0.560265302658081,
+      "height": 0.16600000858306885,
+      "triangles": 6280,
+      "clips": [],
+      "source": {
+        "pack": "survey-receiving.pack.json",
+        "blend": "survey-receiving.blend",
+        "collection": "survey-optical-cassette"
+      },
+      "digest": "6f5eba1b1693084b76b593ea4874c6a56c0d86d70a91e94299d2e736aae19782"
+    },
+    "luma/survey-overlook-rail": {
+      "name": "Survey overlook rail",
+      "category": "Science and survey",
+      "file": "survey-overlook-rail-909787f42acc2c43.glb",
+      "width": 4.049016952514648,
+      "depth": 0.8339999914169312,
+      "height": 1.1772748231887817,
+      "triangles": 7916,
+      "clips": [],
+      "source": {
+        "pack": "survey-dispatch.pack.json",
+        "blend": "survey-dispatch.blend",
+        "collection": "survey-overlook-rail"
+      },
+      "digest": "9760290850707e02ff5fb8d7e25e342c651e352a9e8032c6a6b5253c312694f5"
+    },
+    "luma/survey-return-scanner": {
+      "name": "Survey return scanner",
+      "category": "Science and survey",
+      "file": "survey-return-scanner-0b82d4c3feaed560.glb",
+      "width": 2.563999891281128,
+      "depth": 2.0824999809265137,
+      "height": 2.2039999961853027,
+      "triangles": 42858,
+      "clips": [
+        {
+          "name": "Cassette inspection",
+          "seconds": 8.5
+        }
+      ],
+      "finish": {
+        "material": "LUMA colorway enamel",
+        "options": [
+          {
+            "id": "celadon",
+            "name": "Celadon",
+            "color": "#ffffff"
+          },
+          {
+            "id": "glacier",
+            "name": "Glacier",
+            "color": "#9dcde7"
+          },
+          {
+            "id": "iris",
+            "name": "Iris",
+            "color": "#b4b7e0"
+          }
+        ]
+      },
+      "source": {
+        "pack": "survey-receiving.pack.json",
+        "blend": "survey-receiving.blend",
+        "collection": "survey-return-scanner"
+      },
+      "digest": "d9c30614424fdd521ffd01cc00aaf5541f1e71b0e66e1f1f84d5962fba1196ca"
+    },
+    "luma/survey-uplink": {
+      "name": "Survey uplink station",
+      "category": "Flight operations",
+      "file": "survey-uplink-69534e819d122bf1.glb",
+      "width": 3.619999885559082,
+      "depth": 3.4600000381469727,
+      "height": 4.292451858520508,
+      "triangles": 49962,
+      "clips": [
+        {
+          "name": "Acquire and track the relay",
+          "seconds": 10
+        }
+      ],
+      "source": {
+        "pack": "survey-uplink.pack.json",
+        "blend": "survey-uplink.blend",
+        "collection": "survey-uplink"
+      },
+      "digest": "08829783988ef368ed4aa661baabadc0cf8399215f1f79c677990f800a1328dd"
+    },
+    "luma/sweeper-court": {
+      "name": "Sweeper crossing court",
+      "category": "Walkways",
+      "file": "sweeper-court-de1dc384125659f4.glb",
+      "width": 12.600000381469727,
+      "depth": 8.699999809265137,
+      "height": 0.7429999709129333,
+      "triangles": 27856,
+      "clips": [],
+      "source": {
+        "pack": "sweeper-court.pack.json",
+        "blend": "sweeper-court.blend",
+        "collection": "sweeper-court"
+      },
+      "digest": "6726b93fbc463a5f2fc0a37577053eb75573791a8a83695183ad2b0af76dc307"
+    },
+    "luma/tide-ferry-crossing": {
+      "name": "Tide Ferry crossing",
+      "category": "Walkways",
+      "file": "tide-ferry-crossing-6ee9bf9006cff1ef.glb",
+      "width": 19.466548919677734,
+      "depth": 21.145000457763672,
+      "height": 3.7496681213378906,
+      "triangles": 72152,
+      "clips": [
+        {
+          "name": "Cross between the tide gardens",
+          "seconds": 16
+        }
+      ],
+      "source": {
+        "pack": "tide-ferry.pack.json",
+        "blend": "tide-ferry.blend",
+        "collection": "tide-ferry-crossing"
+      },
+      "digest": "431d96a13c0ec83891330b0ea11f578fcb6045319535a49c476ad1682775aa2a"
+    },
+    "luma/trail-field-desk": {
+      "name": "Sheltered trail field desk",
+      "category": "Trailhead",
+      "file": "trail-field-desk-3e1b5d814783e2a8.glb",
+      "width": 4.050000190734863,
+      "depth": 2.490000009536743,
+      "height": 2.5448684692382812,
+      "triangles": 13194,
+      "clips": [],
+      "source": {
+        "pack": "trailhead.pack.json",
+        "blend": "trailhead.blend",
+        "collection": "trail-field-desk"
+      },
+      "digest": "4f3333e5975e2dd52e6a595bff1a2a163b9db3f398a36084e1d1f499db13e889"
+    },
+    "luma/trail-heliograph": {
+      "name": "Heliograph ribbon sculpture",
+      "category": "Trailhead",
+      "file": "trail-heliograph-f9ee9d598e0bef9b.glb",
+      "width": 3.119999885559082,
+      "depth": 3.0199999809265137,
+      "height": 2.9913341999053955,
+      "triangles": 18740,
+      "clips": [
+        {
+          "name": "Solar ribbons",
+          "seconds": 8
+        }
+      ],
+      "ambientClip": "Solar ribbons",
+      "source": {
+        "pack": "trailhead.pack.json",
+        "blend": "trailhead.blend",
+        "collection": "trail-heliograph"
+      },
+      "digest": "16727f33e20139382cfc0f25126936a54ac24e8360639f29d60b145a07d57f9c"
+    },
+    "luma/tram-boarding-gate": {
+      "name": "Tram boarding gate",
+      "category": "Transit",
+      "file": "tram-boarding-gate-1ebd1f0e2eef2d1d.glb",
+      "width": 0.5370000600814819,
+      "depth": 3.4300003051757812,
+      "height": 1.00950026512146,
+      "triangles": 15656,
+      "clips": [
+        {
+          "name": "Glazed gate opening and closing",
+          "seconds": 6.5
+        }
+      ],
+      "source": {
+        "pack": "tram-platform.pack.json",
+        "blend": "tram-platform.blend",
+        "collection": "tram-boarding-gate"
+      },
+      "digest": "81a51e3c04b8b0fc92bb33195e9dc4fec788db51074a2c200db1f04ba07442ff"
+    },
+    "luma/tram-platform-signal": {
+      "name": "Tram platform arrival sign",
+      "category": "Transit",
+      "file": "tram-platform-signal-e327e050c6462f2a.glb",
+      "width": 1.0237736701965332,
+      "depth": 0.7335957288742065,
+      "height": 1.8380000591278076,
+      "triangles": 15536,
+      "clips": [
+        {
+          "name": "Arrival and boarding indications",
+          "seconds": 6.5
+        }
+      ],
+      "source": {
+        "pack": "tram-platform.pack.json",
+        "blend": "tram-platform.blend",
+        "collection": "tram-platform-signal"
+      },
+      "digest": "aaef7bf36ff8132358de2dcda5eaf6d65de0930c813efd0368657388ce6542d9"
+    },
+    "luma/turnaround-caddy": {
+      "name": "Field equipment caddy",
+      "category": "Science and survey",
+      "file": "turnaround-caddy-5016ce1bb205f5e4.glb",
+      "width": 1.246999979019165,
+      "depth": 0.8698129653930664,
+      "height": 0.968197226524353,
+      "triangles": 9480,
+      "clips": [],
+      "finish": {
+        "material": "LUMA colorway enamel",
+        "options": [
+          {
+            "id": "porcelain",
+            "name": "Porcelain",
+            "color": "#ffffff"
+          },
+          {
+            "id": "celadon",
+            "name": "Celadon",
+            "color": "#86b6a5"
+          },
+          {
+            "id": "apricot",
+            "name": "Apricot",
+            "color": "#e1a480"
+          },
+          {
+            "id": "iris",
+            "name": "Iris",
+            "color": "#9aaed3"
+          }
+        ]
+      },
+      "source": {
+        "pack": "skylark-turnaround.pack.json",
+        "blend": "skylark-turnaround.blend",
+        "collection": "turnaround-caddy"
+      },
+      "digest": "df0ff19eda630f99e3ad3c4d303437bf939bb28aabe0a2f773526457ec36e621"
+    },
+    "luma/turnaround-shelter": {
+      "name": "Survey turnaround shelter",
+      "category": "Science and survey",
+      "file": "turnaround-shelter-04d3999cc29d189b.glb",
+      "width": 5.760000228881836,
+      "depth": 3.1640000343322754,
+      "height": 3.1720123291015625,
+      "triangles": 13340,
+      "clips": [],
+      "finish": {
+        "material": "LUMA colorway enamel",
+        "options": [
+          {
+            "id": "porcelain",
+            "name": "Porcelain",
+            "color": "#ffffff"
+          },
+          {
+            "id": "celadon",
+            "name": "Celadon",
+            "color": "#86b6a5"
+          },
+          {
+            "id": "apricot",
+            "name": "Apricot",
+            "color": "#e1a480"
+          },
+          {
+            "id": "iris",
+            "name": "Iris",
+            "color": "#9aaed3"
+          }
+        ]
+      },
+      "source": {
+        "pack": "skylark-turnaround.pack.json",
+        "blend": "skylark-turnaround.blend",
+        "collection": "turnaround-shelter"
+      },
+      "digest": "c503d80f466e93a791d1ca64451270884d03d22e7d3b5bb2abc05ada3b6c8855"
+    },
+    "luma/waterline-profiler": {
+      "name": "Waterline profiler",
+      "category": "Instruments",
+      "file": "waterline-profiler-08c864931e547948.glb",
+      "width": 2.3499999046325684,
+      "depth": 1.9900000095367432,
+      "height": 2.544999837875366,
+      "triangles": 17988,
+      "clips": [
+        {
+          "name": "Waterline optical sweep",
+          "seconds": 4
+        }
+      ],
+      "source": {
+        "pack": "estuary.pack.json",
+        "blend": "estuary.blend",
+        "collection": "waterline-profiler"
+      },
+      "digest": "c1581aa045e80605b9494952bba320128973f224dba0dce254410b7e9bf42471"
+    },
+    "luma/wind-pine-copse": {
+      "name": "Wind-shaped pine copse",
+      "category": "Greenbelt",
+      "file": "wind-pine-copse-8b591bf65626abee.glb",
+      "width": 8.89035415649414,
+      "depth": 7.023425102233887,
+      "height": 9.327259063720703,
+      "triangles": 57006,
+      "clips": [],
+      "source": {
+        "pack": "greenbelt.pack.json",
+        "blend": "greenbelt.blend",
+        "collection": "wind-pine-copse"
+      },
+      "digest": "7ebf0b386fe9b7dffcaed3e4fd611edd8668fd46926649d2c76224dfd2511a37"
+    },
+    "luma/windward-aerostat": {
+      "name": "Windward weather aerostat",
+      "category": "Science and survey",
+      "file": "windward-aerostat-b8bbbf30034c3ca8.glb",
+      "width": 3.940000534057617,
+      "depth": 5.772287845611572,
+      "height": 8.684776306152344,
+      "triangles": 73652,
+      "clips": [
+        {
+          "name": "Tether and instrument drift",
+          "seconds": 10
+        }
+      ],
+      "ambientClip": "Tether and instrument drift",
+      "source": {
+        "pack": "windward-station.pack.json",
+        "blend": "windward-station.blend",
+        "collection": "windward-aerostat"
+      },
+      "digest": "0c46d050498fac11ac9a234eb1ab3a2657bf30065328ad44f8fadbc042aafed4"
+    },
+    "luma/windward-chimes": {
+      "name": "Windward listening chimes",
+      "category": "Weather and gardens",
+      "file": "windward-chimes-2951b31ed422f0e7.glb",
+      "width": 2.3399996757507324,
+      "depth": 1.7300000190734863,
+      "height": 2.816999912261963,
+      "triangles": 33288,
+      "clips": [
+        {
+          "name": "Listen to the breeze",
+          "seconds": 10
+        }
+      ],
+      "source": {
+        "pack": "windward-chimes.pack.json",
+        "blend": "windward-chimes.blend",
+        "collection": "windward-chimes"
+      },
+      "digest": "6e3a755f15906b4cd5be2ce2ee1c185e9b0361ef61335865fd6e13a016c32ec7"
+    },
+    "luma/windward-hare-refuge": {
+      "name": "Windward hare refuge",
+      "category": "Planting",
+      "file": "windward-hare-refuge-b489838aa7655035.glb",
+      "width": 3.6378211975097656,
+      "depth": 3.1161718368530273,
+      "height": 0.7736635208129883,
+      "triangles": 5200,
+      "clips": [],
+      "source": {
+        "pack": "windward-hare.pack.json",
+        "blend": "windward-hare.blend",
+        "collection": "windward-hare-refuge"
+      },
+      "digest": "654306868e5ab3238dd468380a5082584ae411107c50562314d45bfb1c6bd01f"
+    },
+    "luma/windward-observation-seat": {
+      "name": "Windward observation seat",
+      "category": "Seating",
+      "file": "windward-observation-seat-6343d2a987ec19ae.glb",
+      "width": 3.6800003051757812,
+      "depth": 1.8600000143051147,
+      "height": 1.8294999599456787,
+      "triangles": 7080,
+      "clips": [
+        {
+          "name": "Breeze across the ceramic leaves",
+          "seconds": 8
+        }
+      ],
+      "ambientClip": "Breeze across the ceramic leaves",
+      "source": {
+        "pack": "windward-station.pack.json",
+        "blend": "windward-station.blend",
+        "collection": "windward-observation-seat"
+      },
+      "digest": "f2e5f3e20c95d12ab3a42d5ef028f9a2f708cf500f3bb2267978ed7aa1d55c0a"
+    },
+    "luma/woodland-fallen-log": {
+      "name": "Fallen alder nurse log",
+      "category": "Woodland",
+      "file": "woodland-fallen-log-40a0e889d2ffc394.glb",
+      "width": 4.480867385864258,
+      "depth": 1.3799974918365479,
+      "height": 1.6017698049545288,
+      "triangles": 4842,
+      "clips": [],
+      "source": {
+        "pack": "woodland.pack.json",
+        "blend": "woodland.blend",
+        "collection": "woodland-fallen-log"
+      },
+      "digest": "7b3bc912dd3425bfee18a64b08165eba447d6fff253b0a7aeba9fa94244b25cc"
+    },
+    "luma/woodland-juniper": {
+      "name": "Berrying shore juniper",
+      "category": "Woodland",
+      "file": "woodland-juniper-09ce8701bf45694d.glb",
+      "width": 3.993999481201172,
+      "depth": 2.9859871864318848,
+      "height": 1.0220688581466675,
+      "triangles": 26752,
+      "clips": [],
+      "source": {
+        "pack": "woodland.pack.json",
+        "blend": "woodland.blend",
+        "collection": "woodland-juniper"
+      },
+      "digest": "6fbb5bdef55a01c3af2824317eae954e6ee80f223efba18a87c1c458b897ee8c"
+    },
+    "luma/woodland-lady-fern": {
+      "name": "Woodland lady fern",
+      "category": "Woodland",
+      "file": "woodland-lady-fern-76198f2c4d37307d.glb",
+      "width": 1.9428613185882568,
+      "depth": 2.032503128051758,
+      "height": 1.012723445892334,
+      "triangles": 14688,
+      "clips": [],
+      "overview": "luma/woodland-lady-fern-overview",
+      "source": {
+        "pack": "alder-grove.pack.json",
+        "blend": "alder-grove.blend",
+        "collection": "woodland-lady-fern"
+      },
+      "digest": "9d533119319ad9f702d583d1b7f0e40a73222705e529c11673da9c84666c7e4a"
+    },
+    "luma/woodland-lupine": {
+      "name": "Violet woodland lupines",
+      "category": "Woodland",
+      "file": "woodland-lupine-c746c41ee3a6b7fd.glb",
+      "width": 2.6878788471221924,
+      "depth": 1.7442411184310913,
+      "height": 1.4106906652450562,
+      "triangles": 13152,
+      "clips": [],
+      "source": {
+        "pack": "woodland.pack.json",
+        "blend": "woodland.blend",
+        "collection": "woodland-lupine"
+      },
+      "digest": "d3584794dd4dd25ce09c58bacbebf51eb28d70361c70ebb411415189b49d9eed"
+    }
+  },
+  "furnishings": {
+    "luma/acoustic-workshop-screen": {
+      "name": "Acoustic workshop screen",
+      "category": "Fixtures",
+      "file": "acoustic-workshop-screen-ed72d84f67ba88f8.glb",
+      "width": 2.364999771118164,
+      "depth": 0.6950000524520874,
+      "height": 2.247000217437744,
+      "triangles": 38828,
+      "clips": [],
+      "source": {
+        "pack": "maintenance.pack.json",
+        "blend": "maintenance.blend",
+        "collection": "acoustic-workshop-screen"
+      },
+      "digest": "58085517533fe6e97f4645a4600454c04b519e9a1723b5c511fc3a47ac333c47"
+    },
+    "luma/lens-carousel": {
+      "name": "Lens calibration carousel",
+      "category": "Fixtures",
+      "file": "lens-carousel-f3b27818285a5409.glb",
+      "width": 1.5099998712539673,
+      "depth": 1.2730000019073486,
+      "height": 1.732378602027893,
+      "triangles": 22040,
+      "clips": [
+        {
+          "name": "Lens indexing",
+          "seconds": 6
+        }
+      ],
+      "ambientClip": "Lens indexing",
+      "source": {
+        "pack": "field-service.pack.json",
+        "blend": "field-service.blend",
+        "collection": "lens-carousel"
+      },
+      "digest": "5dae34ba5eca7a6226f785bbd12a101c0303b2ee6234f4f985eddd0e42c56251"
+    },
+    "luma/rotor-balancing-cell": {
+      "name": "Rotor balancing cell",
+      "category": "Workstations",
+      "file": "rotor-balancing-cell-cc096be241e6dd74.glb",
+      "width": 3.109999895095825,
+      "depth": 1.9279999732971191,
+      "height": 2.2149999141693115,
+      "triangles": 29960,
+      "clips": [
+        {
+          "name": "Rotor balancing",
+          "seconds": 11
+        }
+      ],
+      "ambientClip": "Rotor balancing",
+      "source": {
+        "pack": "maintenance.pack.json",
+        "blend": "maintenance.blend",
+        "collection": "rotor-balancing-cell"
+      },
+      "digest": "b3cb95e86ac309cb3b507d3dd882b15a9006c424a33754ecfd2272e627ddea49"
+    },
+    "luma/rotor-wash-cabinet": {
+      "name": "Rotor wash cabinet",
+      "category": "Fixtures",
+      "file": "rotor-wash-cabinet-1bc079b4f6b77bc3.glb",
+      "width": 1.8899998664855957,
+      "depth": 2.228466033935547,
+      "height": 2.2834999561309814,
+      "triangles": 25756,
+      "clips": [],
+      "source": {
+        "pack": "maintenance.pack.json",
+        "blend": "maintenance.blend",
+        "collection": "rotor-wash-cabinet"
+      },
+      "digest": "9459debd5bb53119bae7489bc9252c90804d383c7515b631609ca20b92cf59b0"
+    },
+    "luma/saltglass-chart-table": {
+      "name": "Saltglass chart table",
+      "category": "Coastal lab",
+      "file": "saltglass-chart-table-bbcc28939683580e.glb",
+      "width": 3.017000198364258,
+      "depth": 1.8599815368652344,
+      "height": 1.4002907276153564,
+      "triangles": 11313,
+      "clips": [],
+      "source": {
+        "pack": "saltglass-field-lab.pack.json",
+        "blend": "saltglass-field-lab.blend",
+        "collection": "saltglass-chart-table"
+      },
+      "digest": "d64b2fd8b03f4faac9fbb6689855c3d04a7fd3e595964a9138c4e5cac3de41ae"
+    },
+    "luma/saltglass-optical-bench": {
+      "name": "Saltglass optical bench",
+      "category": "Coastal lab",
+      "file": "saltglass-optical-bench-f4930beac60705bc.glb",
+      "width": 3.248000144958496,
+      "depth": 1.5140001773834229,
+      "height": 1.8524999618530273,
+      "triangles": 21827,
+      "clips": [
+        {
+          "name": "Read water samples",
+          "seconds": 8.333333333333334
+        }
+      ],
+      "ambientClip": "Read water samples",
+      "source": {
+        "pack": "saltglass-field-lab.pack.json",
+        "blend": "saltglass-field-lab.blend",
+        "collection": "saltglass-optical-bench"
+      },
+      "digest": "93b2e952d8d6d182169b84c4ef58b348ca4167c6b203c649aa70da2a5d29655a"
+    },
+    "luma/saltglass-sample-archive": {
+      "name": "Saltglass sample archive",
+      "category": "Coastal lab",
+      "file": "saltglass-sample-archive-97bf2ba3dc72c42f.glb",
+      "width": 2.6610000133514404,
+      "depth": 1.3230000734329224,
+      "height": 2.4830000400543213,
+      "triangles": 47956,
+      "clips": [
+        {
+          "name": "Index the sample carousel",
+          "seconds": 10.583333333333334
+        }
+      ],
+      "ambientClip": "Index the sample carousel",
+      "source": {
+        "pack": "saltglass-field-lab.pack.json",
+        "blend": "saltglass-field-lab.blend",
+        "collection": "saltglass-sample-archive"
+      },
+      "digest": "ee110885131bce1d1b87478772943db98373131c2775176515f2eecb8f6c3332"
+    },
+    "luma/sample-case-shelf": {
+      "name": "Sample case shelf",
+      "category": "Storage",
+      "file": "sample-case-shelf-c921cc567e5ae098.glb",
+      "width": 1.809999942779541,
+      "depth": 0.6784999966621399,
+      "height": 1.9579999446868896,
+      "triangles": 28540,
+      "clips": [],
+      "source": {
+        "pack": "field-service.pack.json",
+        "blend": "field-service.blend",
+        "collection": "sample-case-shelf"
+      },
+      "digest": "e9ffecc659b20e78c9c2763d05d5e3bdaeb8880ff6aca21f0c0e77e757fb2938"
+    },
+    "luma/scout-wind-tunnel": {
+      "name": "Scout wind tunnel",
+      "category": "Atmospheric lab",
+      "file": "scout-wind-tunnel-69735e9f255e133d.glb",
+      "width": 3.0999999046325684,
+      "depth": 1.4904999732971191,
+      "height": 2.1289725303649902,
+      "triangles": 85584,
+      "clips": [
+        {
+          "name": "Run the Scout airflow test",
+          "seconds": 14
+        }
+      ],
+      "ambientClip": "Run the Scout airflow test",
+      "source": {
+        "pack": "scout-wind-tunnel.pack.json",
+        "blend": "scout-wind-tunnel.blend",
+        "collection": "scout-wind-tunnel"
+      },
+      "digest": "a11d3dfd18e166789ca4f491966598b0283a2772c971d45ceefd138037d3df15"
+    },
+    "luma/seedling-inspection-bench": {
+      "name": "Seedling inspection bench",
+      "category": "Propagation lab",
+      "file": "seedling-inspection-bench-cd590914ac25513c.glb",
+      "width": 2.8499999046325684,
+      "depth": 1.3840000629425049,
+      "height": 2.124020576477051,
+      "triangles": 31628,
+      "clips": [
+        {
+          "name": "Inspect a seedling",
+          "seconds": 10
+        }
+      ],
+      "ambientClip": "Inspect a seedling",
+      "source": {
+        "pack": "propagation-lab.pack.json",
+        "blend": "propagation-lab.blend",
+        "collection": "seedling-inspection-bench"
+      },
+      "digest": "d911f1d06cf3fec06d4e6716883a9dff2fc1600a546368279a370d49f9a48505"
+    },
+    "luma/seedling-propagator": {
+      "name": "Seedling propagation wheel",
+      "category": "Propagation lab",
+      "file": "seedling-propagator-d9b8695045744a0b.glb",
+      "width": 3.1700000762939453,
+      "depth": 1.2300000190734863,
+      "height": 2.9660000801086426,
+      "triangles": 82236,
+      "clips": [
+        {
+          "name": "Index and mist the seedling trays",
+          "seconds": 15
+        }
+      ],
+      "ambientClip": "Index and mist the seedling trays",
+      "source": {
+        "pack": "propagation-lab.pack.json",
+        "blend": "propagation-lab.blend",
+        "collection": "seedling-propagator"
+      },
+      "digest": "c5fa4e3db9a994ab6917a8a76f8d0f286f032c1c227e0773e01f8a16821f556b"
+    },
+    "luma/windward-cassette-island": {
+      "name": "Windward cassette island",
+      "category": "Atmospheric lab",
+      "file": "windward-cassette-island-746d43e98f6bb327.glb",
+      "width": 2.9000000953674316,
+      "depth": 1.3920001983642578,
+      "height": 1.3170000314712524,
+      "triangles": 64256,
+      "clips": [],
+      "source": {
+        "pack": "windward-air-lab.pack.json",
+        "blend": "windward-air-lab.blend",
+        "collection": "windward-cassette-island"
+      },
+      "digest": "37f2806a4a8f6a75e5dc7811e6c4c9bc4f982bc405b53ea4563e5b58d1497afd"
+    },
+    "luma/windward-filter-chamber": {
+      "name": "Windward filter chamber",
+      "category": "Atmospheric lab",
+      "file": "windward-filter-chamber-9e8da3350dfbdd28.glb",
+      "width": 2.5440001487731934,
+      "depth": 1.872509241104126,
+      "height": 2.224838972091675,
+      "triangles": 35503,
+      "clips": [
+        {
+          "name": "Load and scan the air filter",
+          "seconds": 12
+        }
+      ],
+      "ambientClip": "Load and scan the air filter",
+      "source": {
+        "pack": "windward-air-lab.pack.json",
+        "blend": "windward-air-lab.blend",
+        "collection": "windward-filter-chamber"
+      },
+      "digest": "20696af24f9c6ec7bad9af1153e1cdaaf2a371a91316592fc89ead7ba6fe0f68"
+    },
+    "luma/windward-profile-recorder": {
+      "name": "Windward profile recorder",
+      "category": "Atmospheric lab",
+      "file": "windward-profile-recorder-2107123ff8ad1122.glb",
+      "width": 2.998000144958496,
+      "depth": 1.4154999256134033,
+      "height": 2.0043587684631348,
+      "triangles": 58116,
+      "clips": [
+        {
+          "name": "Read the wind profile",
+          "seconds": 9.958333333333334
+        }
+      ],
+      "ambientClip": "Read the wind profile",
+      "source": {
+        "pack": "windward-air-lab.pack.json",
+        "blend": "windward-air-lab.blend",
+        "collection": "windward-profile-recorder"
+      },
+      "digest": "0638cf481a29ee3e03fb2cb99e3790e2e721cd829dbf353ef6d6ea0d5a45b8c8"
+    }
+  },
+  "overviews": {
+    "luma/alder-coppice-overview": {
+      "name": "Alder coppice overview",
+      "category": "Woodland",
+      "file": "alder-coppice-overview-10649601e0793a00.glb",
+      "width": 5.3420867919921875,
+      "depth": 4.605465888977051,
+      "height": 6.821050643920898,
+      "triangles": 2568,
+      "clips": [],
+      "source": {
+        "pack": "alder-grove.pack.json",
+        "blend": "alder-grove.blend",
+        "collection": "alder-coppice-overview"
+      },
+      "digest": "033a8f283069c830fa3daaab476c5d40add67cee8d54bfad0589ba653bddce9e"
+    },
+    "luma/saltglass-chalk-headland-overview": {
+      "name": "Saltglass chalk headland overview",
+      "category": "Coastal landscape",
+      "file": "saltglass-chalk-headland-overview-713995ca8df1db7a.glb",
+      "width": 33.58513641357422,
+      "depth": 20.108104705810547,
+      "height": 14.192506790161133,
+      "triangles": 7274,
+      "clips": [],
+      "source": {
+        "pack": "saltglass-headland.pack.json",
+        "blend": "saltglass-headland.blend",
+        "collection": "saltglass-chalk-headland-overview"
+      },
+      "digest": "db577848b9e63d8d24d5dda16dc0c0ea0f79af768278ba0caacf096845583c9f"
+    },
+    "luma/saltglass-marram-dune-overview": {
+      "name": "Saltglass marram dune overview",
+      "category": "Coastal landscape",
+      "file": "saltglass-marram-dune-overview-eb655d2770596a46.glb",
+      "width": 12.399999618530273,
+      "depth": 7.30000114440918,
+      "height": 1.5309290885925293,
+      "triangles": 1512,
+      "clips": [],
+      "source": {
+        "pack": "saltglass-headland.pack.json",
+        "blend": "saltglass-headland.blend",
+        "collection": "saltglass-marram-dune-overview"
+      },
+      "digest": "3f92c6cf51e6ce3e36ccd9fc5b11a83174a8dd61a1c8faf505c934ca8f4d912d"
+    },
+    "luma/silver-alder-overview": {
+      "name": "Silver alder overview",
+      "category": "Woodland",
+      "file": "silver-alder-overview-e4e8b3396220bda4.glb",
+      "width": 5.064237117767334,
+      "depth": 5.578289985656738,
+      "height": 8.089969635009766,
+      "triangles": 1236,
+      "clips": [],
+      "source": {
+        "pack": "alder-grove.pack.json",
+        "blend": "alder-grove.blend",
+        "collection": "silver-alder-overview"
+      },
+      "digest": "6167a9788b8ded30b7076bc5547b02cce138fabf9d4b93b57f196e60e6cc3de6"
+    },
+    "luma/woodland-lady-fern-overview": {
+      "name": "Woodland lady fern overview",
+      "category": "Woodland",
+      "file": "woodland-lady-fern-overview-38dac54265f8f97c.glb",
+      "width": 1.9428613185882568,
+      "depth": 2.032503128051758,
+      "height": 0.7985267043113708,
+      "triangles": 1440,
+      "clips": [],
+      "source": {
+        "pack": "alder-grove.pack.json",
+        "blend": "alder-grove.blend",
+        "collection": "woodland-lady-fern-overview"
+      },
+      "digest": "3c6a5f7829e309961891a75f9949d259002e9e53981f3892e791af47aa3478ae"
+    }
+  },
+  "wildlife": {
+    "luma/alder-blue-heron": {
+      "name": "Alder blue heron",
+      "category": "Creek wildlife",
+      "file": "alder-blue-heron-bc842949d9577790.glb",
+      "width": 0.4464077949523926,
+      "depth": 1.154353141784668,
+      "height": 1.2887927293777466,
+      "triangles": 23212,
+      "clips": [
+        {
+          "name": "Wade, watch and strike",
+          "seconds": 10
+        }
+      ],
+      "source": {
+        "pack": "alder-heron.pack.json",
+        "blend": "alder-heron.blend",
+        "collection": "alder-blue-heron"
+      },
+      "digest": "475e0c0534e15d8bb19e406965c5d32c762a0d37e96f30471964d7db488af685"
+    },
+    "luma/alder-minnow": {
+      "name": "Alder minnow",
+      "category": "Creek wildlife",
+      "file": "alder-minnow-d110b350405c94b2.glb",
+      "width": 0.14000000059604645,
+      "depth": 0.38149940967559814,
+      "height": 0.14000000059604645,
+      "triangles": 2698,
+      "clips": [
+        {
+          "name": "Minnow tail strokes",
+          "seconds": 2
+        }
+      ],
+      "source": {
+        "pack": "alder-shoal.pack.json",
+        "blend": "alder-shoal.blend",
+        "collection": "alder-minnow"
+      },
+      "digest": "bb768ea2e436bc30c2af83244769b8d8f183bdef53d51a3cb69960763f72bd1d"
+    },
+    "luma/garden-finch": {
+      "name": "Copper-capped garden finch",
+      "category": "Garden wildlife",
+      "file": "garden-finch-084e278cfa2471d5.glb",
+      "width": 0.4291706085205078,
+      "depth": 0.8250802755355835,
+      "height": 0.3728259205818176,
+      "triangles": 21140,
+      "clips": [
+        {
+          "name": "Bathe and take flight",
+          "seconds": 12
+        }
+      ],
+      "source": {
+        "pack": "garden-finch.pack.json",
+        "blend": "garden-finch.blend",
+        "collection": "garden-finch"
+      },
+      "digest": "32d634c2f2c393eb46747b79a5ec93843d45891275dcb7194ec2308631cc9fe5"
+    },
+    "luma/meridian-silk-moth": {
+      "name": "Meridian silk moth",
+      "category": "Night wildlife",
+      "file": "meridian-silk-moth-e71d2b025b9ca566.glb",
+      "width": 0.4263768196105957,
+      "depth": 0.4482329785823822,
+      "height": 0.23830342292785645,
+      "triangles": 25512,
+      "clips": [
+        {
+          "name": "Silk moth wingbeat",
+          "seconds": 1.5
+        }
+      ],
+      "source": {
+        "pack": "meridian-night-garden.pack.json",
+        "blend": "meridian-night-garden.blend",
+        "collection": "meridian-silk-moth"
+      },
+      "digest": "0aaa00989e51385c1aef16153298b8226d3b71f0379c2a6e6f478615084d65e6"
+    },
+    "luma/saltglass-harbor-seal": {
+      "name": "Saltglass harbor seal",
+      "category": "Coastal wildlife",
+      "file": "saltglass-harbor-seal-4755a104b0ccafc4.glb",
+      "width": 0.9556801319122314,
+      "depth": 2.0197036266326904,
+      "height": 0.4920002222061157,
+      "triangles": 32300,
+      "clips": [
+        {
+          "name": "Breathe and listen",
+          "seconds": 14
+        }
+      ],
+      "source": {
+        "pack": "saltglass-seals.pack.json",
+        "blend": "saltglass-seals.blend",
+        "collection": "saltglass-harbor-seal"
+      },
+      "digest": "abe11665aa3e678da7e42298900941b14a2342a0dd15a42f6238ac7933449da6"
+    },
+    "luma/saltglass-tern": {
+      "name": "Saltglass tern",
+      "category": "Coastal wildlife",
+      "file": "saltglass-tern-efbc5bea20a8a4da.glb",
+      "width": 1.1169474124908447,
+      "depth": 0.839952826499939,
+      "height": 0.203000009059906,
+      "triangles": 16072,
+      "clips": [
+        {
+          "name": "Low tide flight",
+          "seconds": 2.6666666666666665
+        }
+      ],
+      "ambientClip": "Low tide flight",
+      "source": {
+        "pack": "saltglass-tern.pack.json",
+        "blend": "saltglass-tern.blend",
+        "collection": "saltglass-tern"
+      },
+      "digest": "acb981b80811a1faeb3da3de30fcf7333354d82189543897f5164c2c1e31362b"
+    },
+    "luma/windward-hare": {
+      "name": "Windward meadow hare",
+      "category": "Meadow wildlife",
+      "file": "windward-hare-24ddaf7547741816.glb",
+      "width": 0.5574029684066772,
+      "depth": 1.0747997760772705,
+      "height": 0.6907286643981934,
+      "triangles": 17072,
+      "clips": [
+        {
+          "name": "Graze and bound",
+          "seconds": 14
+        }
+      ],
+      "source": {
+        "pack": "windward-hare.pack.json",
+        "blend": "windward-hare.blend",
+        "collection": "windward-hare"
+      },
+      "digest": "d58141a34a7335b9834414c6d7af4e5cf02592cdf27e73911f13eebc16442e7d"
+    }
+  },
+  "vehicles": {
+    "luma/alder-cable-cabin": {
+      "name": "Alder panorama cabin",
+      "category": "Transit",
+      "file": "alder-cable-cabin-c3c71ef6aa789bbf.glb",
+      "width": 2.078587532043457,
+      "depth": 2.2820003032684326,
+      "height": 2.8355000019073486,
+      "triangles": 30916,
+      "clips": [
+        {
+          "name": "Boarding doors",
+          "seconds": 4
+        }
+      ],
+      "source": {
+        "pack": "alder-cableway.pack.json",
+        "blend": "alder-cableway.blend",
+        "collection": "alder-cable-cabin"
+      },
+      "digest": "e86a12f8ccc6550289b474503c8dbfd546ac25b718aa02bd7655960483f5fdc5"
+    },
+    "luma/pebble-sweeper": {
+      "name": "Pebble courtyard sweeper",
+      "category": "Ground maintenance",
+      "file": "pebble-sweeper-b47fc01174cbe464.glb",
+      "width": 1.3633806705474854,
+      "depth": 1.5457186698913574,
+      "height": 0.9476606249809265,
+      "triangles": 40156,
+      "clips": [
+        {
+          "name": "Sweep and inspect",
+          "seconds": 8
+        }
+      ],
+      "source": {
+        "pack": "sweeper-court.pack.json",
+        "blend": "sweeper-court.blend",
+        "collection": "pebble-sweeper"
+      },
+      "digest": "60c9e7c5897698ac073afd245ace736888d4162783e92d4dd6d84253dc6f41f2"
+    },
+    "luma/saltglass-survey-skiff": {
+      "name": "Tideglass survey skiff",
+      "category": "Coastal survey",
+      "file": "saltglass-survey-skiff-9bebe2e037321cda.glb",
+      "width": 2.0316460132598877,
+      "depth": 3.3373842239379883,
+      "height": 1.7814998626708984,
+      "triangles": 47370,
+      "clips": [
+        {
+          "name": "Lower the sampling arm",
+          "seconds": 4.583333333333333
+        }
+      ],
+      "ambientClip": "Lower the sampling arm",
+      "source": {
+        "pack": "saltglass-skiff.pack.json",
+        "blend": "saltglass-skiff.blend",
+        "collection": "saltglass-survey-skiff"
+      },
+      "digest": "c35dd09b1dd1df5d0e0c605aaa06ecb428e4e4a30cb1b019e22ab4b70003c5fb"
+    }
+  }
+}

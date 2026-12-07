@@ -1,0 +1,27 @@
+{
+  "ash-timber": {
+    "tileMeters": [0.52, 1.65],
+    "normalStrength": 0.56,
+    "materials": ["Natural bronze timber deck", "Lightly oiled wood grain", "Ash service joinery"]
+  },
+  "limestone": {
+    "tileMeters": [1.04, 1.04],
+    "normalStrength": 0.56,
+    "materials": ["Light mineral pre-cast material", "Limestone composite in warm gray", "Water-washed dark bronze limestone", "Fine mineral aggregate", "Fine aggregate estuary limestone", "Traction floor warm slate", "Traction floor sage slate"]
+  },
+  "porcelain": {
+    "tileMeters": [0.61, 0.61],
+    "normalStrength": 0.32,
+    "materials": ["Warm porcelain composite", "Wash-resistant pale blue ceramic", "Sea-glass jade satin enamel", "Warm satin porcelain", "Apricot ceramic", "Salt-white glazed porcelain", "Estuary blue ceramic enamel", "Warm apricot clay"]
+  },
+  "alder-bark": {
+    "tileMeters": [0.78, 1.75],
+    "normalStrength": 0.74,
+    "materials": ["Riven alder bark"]
+  },
+  "brushed-metal": {
+    "tileMeters": [0.32, 0.88],
+    "normalStrength": 0.32,
+    "materials": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "blend": "meridian-night-garden.blend",
+  "entries": [
+    {
+      "id": "luma/meridian-moonflower-planter",
+      "name": "Meridian moonflower planter",
+      "target": "outdoor",
+      "category": "Planting",
+      "collection": "meridian-moonflower-planter",
+      "rigidParts": ["MoonflowerCorolla1", "MoonflowerCorolla2", "MoonflowerCorolla3", "MoonflowerCorolla4", "MoonflowerCorolla5"],
+      "timeline": { "name": "Unfurl the moonflowers", "last": 121 },
+      "lightSources": true
+    },
+    {
+      "id": "luma/meridian-silk-moth",
+      "name": "Meridian silk moth",
+      "target": "wildlife",
+      "category": "Night wildlife",
+      "collection": "meridian-silk-moth",
+      "rigidParts": ["MothThoraxCenter", "MothWingLeft", "MothWingRight", "MothHindLeft", "MothHindRight"],
+      "timeline": { "name": "Silk moth wingbeat", "last": 37 }
+    }
+  ]
+}

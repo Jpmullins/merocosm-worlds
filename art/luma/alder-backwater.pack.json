@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "blend": "alder-backwater.blend",
+  "entries": [
+    {
+      "id": "luma/alder-iris-bank",
+      "name": "Alder marsh iris bank",
+      "target": "outdoor",
+      "category": "Planting",
+      "collection": "alder-iris-bank",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/alder-driftwood-bank",
+      "name": "Alder driftwood bank",
+      "target": "outdoor",
+      "category": "Planting",
+      "collection": "alder-driftwood-bank",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/alder-damselfly-pool",
+      "name": "Alder damselfly pool",
+      "target": "outdoor",
+      "category": "Woodland wildlife",
+      "collection": "alder-damselfly-pool",
+      "rigidParts": [
+        "AzureBody", "AzureLeftFore", "AzureRightFore", "AzureLeftHind", "AzureRightHind",
+        "CitrineBody", "CitrineLeftFore", "CitrineRightFore", "CitrineLeftHind", "CitrineRightHind"
+      ],
+      "timeline": { "name": "Damsels over the creek", "last": 241 },
+      "ambientClip": "Damsels over the creek",
+      "ambientWeather": "dry"
+    }
+  ]
+}

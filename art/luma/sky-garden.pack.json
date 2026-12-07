@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "blend": "sky-garden.blend",
+  "entries": [
+    {
+      "id": "luma/sky-garden-lift",
+      "name": "Sky Garden glazed lift",
+      "target": "outdoor",
+      "category": "Walkways",
+      "collection": "sky-garden-lift",
+      "rigidParts": [
+        "SkyLiftCabin", "SkyLiftCounterweight", "SkyLiftGroundLeft", "SkyLiftGroundRight",
+        "SkyLiftGardenLeft", "SkyLiftGardenRight", "SkyLiftFrontLeft", "SkyLiftFrontRight",
+        "SkyLiftBackLeft", "SkyLiftBackRight"
+      ],
+      "timeline": { "name": "Ride the garden lift", "last": 529 }
+    },
+    {
+      "id": "luma/sky-garden-terrace",
+      "name": "Sky Garden terrace",
+      "target": "outdoor",
+      "category": "Walkways",
+      "collection": "sky-garden-terrace",
+      "batchStatic": true
+    }
+  ]
+}

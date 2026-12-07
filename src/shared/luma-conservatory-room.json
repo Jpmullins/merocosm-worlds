@@ -1,0 +1,11 @@
+[
+  { "asset": "luma/reading-rug", "x": -1.42, "z": -0.58, "rotation": 0 },
+  { "asset": "luma/curved-banquette", "x": -1.48, "z": -1.81, "rotation": 0 },
+  { "asset": "luma/reading-table", "x": -1.58, "z": 0.43, "rotation": 0 },
+  { "asset": "luma/reed-screen", "x": -4.34, "z": -0.52, "rotation": 1 },
+  { "asset": "luma/tea-bar", "x": 3.65, "z": -2.35, "rotation": 3 },
+  { "asset": "luma/canopy-mobile", "x": 2.64, "z": 1.02, "rotation": 2 },
+  { "asset": "luma/planter", "x": 0.75, "z": -3.78, "rotation": 0, "scale": 0.88 },
+  { "asset": "luma/planter", "x": 3.74, "z": 3.68, "rotation": 1 },
+  { "asset": "luma/waiting-bench", "x": -2.61, "z": 2.89, "rotation": 2 }
+]

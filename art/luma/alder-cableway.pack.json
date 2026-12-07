@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "blend": "alder-cableway.blend",
+  "entries": [
+    {
+      "id": "luma/alder-cableway",
+      "name": "Alder canopy cableway",
+      "target": "outdoor",
+      "category": "Transport",
+      "collection": "alder-cableway",
+      "rigidParts": ["CablewayOrigin"]
+    },
+    {
+      "id": "luma/alder-cable-cabin",
+      "name": "Alder panorama cabin",
+      "target": "vehicle",
+      "category": "Transit",
+      "collection": "alder-cable-cabin",
+      "rigidParts": ["CableCabinSuspension", "CabinDoorWestFront", "CabinDoorWestRear", "CabinDoorEastFront", "CabinDoorEastRear"],
+      "timeline": { "name": "Boarding doors", "last": 97 }
+    }
+  ]
+}

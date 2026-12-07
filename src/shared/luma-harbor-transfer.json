@@ -1,0 +1,19 @@
+{
+  "gantry": "luma/saltglass-sample-gantry",
+  "rack": "luma/saltglass-cassette-rack",
+  "cassette": "luma/saltglass-sample-cassette",
+  "clip": "Transfer the water-sample cassette",
+  "mount": 0.255,
+  "parkedZ": 1.06,
+  "minZ": -2.24,
+  "maxZ": 2.24,
+  "railHeight": 2.45,
+  "parkedHook": 1.94,
+  "gripHeight": 0.366,
+  "rackDeck": 0.48,
+  "liftHeight": 1.31,
+  "boatSeat": [0, 0.652, -1.042],
+  "demoPickupZ": -2.02,
+  "demoPickupY": 0.037,
+  "seconds": { "reach": 0.47, "couple": 1.04, "raised": 1.67, "across": 2.78, "released": 3.45, "parked": 4 }
+}

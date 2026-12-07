@@ -1,0 +1,23 @@
+{
+  "materials": {
+    "shell": ["Warm porcelain composite"],
+    "ceramic": ["Glazed ivory enamel", "Pale blue-ivory porcelain", "Wash-resistant pale blue ceramic"],
+    "enamel": ["Sea-glass jade satin enamel"],
+    "accent": ["Apricot ceramic", "Matte fired-clay lattice"],
+    "glass": ["Cool lagoon gallery glass", "Cool tide facade glass", "Petrol-blue insulating facade glass"]
+  },
+  "finishes": {
+    "canal": {
+      "name": "Canal",
+      "colors": { "shell": "#EDF0E6", "ceramic": "#BDD9D1", "enamel": "#589B92", "accent": "#49868C", "glass": "#466E7C" }
+    },
+    "kiln": {
+      "name": "Kiln",
+      "colors": { "shell": "#F5DDC6", "ceramic": "#E7BD9B", "enamel": "#CA8667", "accent": "#B5664A", "glass": "#526B65" }
+    },
+    "iris": {
+      "name": "Iris",
+      "colors": { "shell": "#EFEBF2", "ceramic": "#D4C5DF", "enamel": "#9999C4", "accent": "#7E729F", "glass": "#545F79" }
+    }
+  }
+}

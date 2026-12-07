@@ -1,0 +1,49 @@
+{
+  "modules": {
+    "luma/forum-colonnade": { "name": "Open forum colonnade", "width": 3.56, "depth": 3.56, "height": 2.58, "slot": "entry" },
+    "luma/forum-lattice": { "name": "Terracotta lattice bay", "width": 3.56, "depth": 3.56, "height": 2.58, "slot": "bay" },
+    "luma/forum-atrium": { "name": "Glazed planted atrium bay", "width": 3.56, "depth": 3.56, "height": 2.58, "slot": "bay" },
+    "luma/forum-overlook": { "name": "Ash-lined overlook bay", "width": 3.56, "depth": 3.56, "height": 2.58, "slot": "bay" },
+    "luma/forum-swept-roof": { "name": "Swept skylight roof", "width": 3.58, "depth": 3.58, "height": 0.99, "slot": "roof" },
+    "luma/forum-meridian-dome": { "name": "Meridian observation dome", "width": 3.58, "depth": 3.58, "height": 1.73, "slot": "roof" },
+    "luma/forum-garden-roof": { "name": "Stepped flowering roof", "width": 3.58, "depth": 3.58, "height": 0.84, "slot": "roof" },
+    "luma/forum-breeze-canopy": { "name": "Breeze canopy", "width": 3.58, "depth": 3.58, "height": 1.19, "slot": "roof" }
+  },
+  "buildings": {
+    "luma/assembly-hall": {
+      "name": "Assembly hall", "room": "habitat-review", "entrance": { "x": 0, "z": 1.80 },
+      "columns": [
+        { "x": -3.6, "z": 0, "bays": ["luma/forum-lattice"], "roof": "luma/forum-garden-roof" },
+        { "x": 0, "z": 0, "bays": ["luma/forum-colonnade", "luma/forum-overlook"], "roof": "luma/forum-swept-roof" },
+        { "x": 3.6, "z": 0, "bays": ["luma/forum-lattice"], "roof": "luma/forum-garden-roof", "turn": 1 }
+      ],
+      "links": []
+    },
+    "luma/canopy-conservatory": {
+      "name": "Canopy conservatory", "room": "habitat-conservatory", "entrance": { "x": 0, "z": 3.60 },
+      "columns": [
+        { "x": 0, "z": 1.8, "bays": ["luma/forum-colonnade"], "roof": "luma/forum-garden-roof" },
+        { "x": -3.6, "z": 1.8, "bays": ["luma/forum-atrium"], "roof": "luma/forum-swept-roof", "turn": 3 },
+        { "x": 0, "z": -1.8, "bays": ["luma/forum-atrium", "luma/forum-atrium"], "roof": "luma/forum-swept-roof" },
+        { "x": -3.6, "z": -1.8, "bays": ["luma/forum-atrium"], "roof": "luma/forum-garden-roof", "turn": 1 }
+      ],
+      "links": []
+    },
+    "luma/meridian-observatory": {
+      "name": "Meridian observatory", "room": "habitat-optics", "entrance": { "x": 1.8, "z": 1.80 },
+      "columns": [
+        { "x": 1.8, "z": 0, "bays": ["luma/forum-colonnade"], "roof": "luma/forum-swept-roof", "turn": 0 },
+        { "x": -1.8, "z": 0, "bays": ["luma/forum-lattice", "luma/forum-overlook"], "roof": "luma/forum-meridian-dome", "turn": 1 }
+      ],
+      "links": []
+    },
+    "luma/lantern-exchange": {
+      "name": "Lantern exchange", "room": "habitat-logistics", "entrance": { "x": -3.6, "z": 1.80 },
+      "columns": [
+        { "x": -3.6, "z": 0, "bays": ["luma/forum-colonnade", "luma/forum-atrium"], "roof": "luma/forum-garden-roof" },
+        { "x": 3.6, "z": 0, "bays": ["luma/forum-overlook", "luma/forum-lattice"], "roof": "luma/forum-swept-roof", "turn": 3 }
+      ],
+      "links": [{ "x": 0, "y": 2.80, "z": 0.21, "asset": "luma/arcade-gallery-link", "turn": 0 }]
+    }
+  }
+}

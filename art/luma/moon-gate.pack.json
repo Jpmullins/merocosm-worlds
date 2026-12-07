@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "blend": "moon-gate.blend",
+  "palettes": {
+    "street-enamel": {
+      "material": "LUMA colorway enamel",
+      "options": [
+        { "id": "porcelain", "name": "Porcelain", "color": "#ffffff" },
+        { "id": "celadon", "name": "Celadon", "color": "#86b6a5" },
+        { "id": "apricot", "name": "Apricot", "color": "#e1a480" },
+        { "id": "iris", "name": "Iris", "color": "#9aaed3" }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "id": "luma/moon-gate",
+      "name": "Moon Gate",
+      "target": "outdoor",
+      "collection": "moon-gate",
+      "category": "Lantern Court",
+      "palette": "street-enamel",
+      "timeline": { "name": "Moon crest drift", "last": 145 },
+      "ambientClip": "Moon crest drift",
+      "lightSources": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "blend": "flight-observation.blend",
+  "entries": [
+    {
+      "id": "luma/flight-observation-station",
+      "name": "Flight observation station",
+      "target": "outdoor",
+      "category": "Flight operations",
+      "collection": "flight-observation-station",
+      "timeline": { "name": "Azimuth sweep", "last": 145 },
+      "ambientClip": "Azimuth sweep"
+    }
+  ]
+}

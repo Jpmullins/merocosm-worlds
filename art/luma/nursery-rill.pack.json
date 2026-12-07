@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "blend": "nursery-rill.blend",
+  "entries": [
+    {
+      "id": "luma/nursery-rill-cistern",
+      "name": "Pearl cistern",
+      "target": "outdoor",
+      "category": "Nursery waterworks",
+      "collection": "nursery-rill-cistern",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/nursery-rill-straight",
+      "name": "Celadon straight rill",
+      "target": "outdoor",
+      "category": "Nursery waterworks",
+      "collection": "nursery-rill-straight",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/nursery-rill-elbow",
+      "name": "Swept ceramic elbow",
+      "target": "outdoor",
+      "category": "Nursery waterworks",
+      "collection": "nursery-rill-elbow",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/nursery-rill-divider",
+      "name": "Twin-outlet divider",
+      "target": "outdoor",
+      "category": "Nursery waterworks",
+      "collection": "nursery-rill-divider",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/nursery-rill-sluice",
+      "name": "Counterweighted sluice",
+      "target": "outdoor",
+      "category": "Nursery waterworks",
+      "collection": "nursery-rill-sluice",
+      "rigidParts": [
+        "RillGateLift",
+        "RillDriveWheel"
+      ],
+      "timeline": {
+        "name": "Raise the nursery sluice",
+        "last": 121
+      }
+    },
+    {
+      "id": "luma/nursery-rill-reed-bed",
+      "name": "Planted reed bed",
+      "target": "outdoor",
+      "category": "Nursery waterworks",
+      "collection": "nursery-rill-reed-bed",
+      "batchStatic": true
+    }
+  ]
+}

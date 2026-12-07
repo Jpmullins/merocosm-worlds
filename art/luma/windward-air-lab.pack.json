@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "blend": "windward-air-lab.blend",
+  "entries": [
+    {
+      "id": "luma/windward-filter-chamber",
+      "name": "Windward filter chamber",
+      "target": "furnishing",
+      "category": "Atmospheric lab",
+      "collection": "windward-filter-chamber",
+      "rigidParts": ["WindwardFilterHatch", "WindwardFilterCarrier", "WindwardFilterHead"],
+      "timeline": { "name": "Load and scan the air filter", "last": 289 },
+      "ambientClip": "Load and scan the air filter"
+    },
+    {
+      "id": "luma/windward-profile-recorder",
+      "name": "Windward profile recorder",
+      "target": "furnishing",
+      "category": "Atmospheric lab",
+      "collection": "windward-profile-recorder",
+      "rigidParts": ["WindwardChartDrum", "WindwardChartCursor"],
+      "timeline": { "name": "Read the wind profile", "last": 240 },
+      "ambientClip": "Read the wind profile"
+    },
+    {
+      "id": "luma/windward-cassette-island",
+      "name": "Windward cassette island",
+      "target": "furnishing",
+      "category": "Atmospheric lab",
+      "collection": "windward-cassette-island",
+      "batchStatic": true
+    }
+  ]
+}

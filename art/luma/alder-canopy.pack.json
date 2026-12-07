@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "blend": "alder-canopy.blend",
+  "entries": [
+    {
+      "id": "luma/alder-canopy-ramp",
+      "name": "Alder canopy ramp",
+      "target": "outdoor",
+      "category": "Walkways",
+      "collection": "alder-canopy-ramp",
+      "rigidParts": ["RampWalkwayPort_0", "RampWalkwayPort_2"]
+    },
+    {
+      "id": "luma/alder-canopy-overlook",
+      "name": "Alder canopy overlook",
+      "target": "outdoor",
+      "category": "Walkways",
+      "collection": "alder-canopy-overlook",
+      "rigidParts": ["AlderCanopyVane", "OverlookWalkwayPort_0"],
+      "timeline": { "name": "Woodland vane turn", "last": 193 },
+      "ambientClip": "Woodland vane turn"
+    }
+  ]
+}

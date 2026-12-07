@@ -1,0 +1,25 @@
+{
+  "bed": -0.94,
+  "tide": -0.36,
+  "dock": { "asset": "luma/saltglass-service-dock", "bottom": -0.84 },
+  "sealLedge": {
+    "asset": "luma/saltglass-seal-ledge",
+    "seats": [
+      { "x": 0.52, "y": 1.087, "z": 0.05, "yaw": -0.46, "scale": 1 },
+      { "x": -0.56, "y": 1.087, "z": -0.11, "yaw": 0.25, "scale": 0.73 }
+    ]
+  },
+  "cuts": {
+    "luma/saltglass-inlet": { "width": 17.4, "depth": 22 }
+  },
+  "skiff": {
+    "hull": { "halfBeam": 1.04, "halfLength": 1.69, "portOffset": 0.24 },
+    "course": [
+      [-2.58, 1.77], [-2.38, 4.17], [-3.00, 8.03], [-5.12, 10.53], [-8.33, 10.19],
+      [-10.93, 8.01], [-11.15, 4.86], [-9.52, 2.13], [-6.55, 0.91], [-4.55, 0.18],
+      [-3.64, 0.24], [-3.17, 0.59], [-2.83, 1.07], [-2.62, 1.53]
+    ],
+    "sampleFraction": 0.52,
+    "seconds": { "berth": 4.0, "outbound": 13.0, "sampling": 4.6, "homeward": 13.0 }
+  }
+}

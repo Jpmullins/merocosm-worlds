@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "blend": "alder-run.blend",
+  "entries": [
+    {
+      "id": "luma/alder-cascade",
+      "name": "Alder spring cascade",
+      "target": "outdoor",
+      "category": "Woodland water",
+      "collection": "alder-cascade",
+      "ambientClip": "Spring foam drift",
+      "rigidParts": ["CreekFoam1", "CreekFoam2", "CreekFoam3"],
+      "timeline": { "name": "Spring foam drift", "last": 121 }
+    },
+    {
+      "id": "luma/alder-reach",
+      "name": "Alder stream reach",
+      "target": "outdoor",
+      "category": "Woodland water",
+      "collection": "alder-reach",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/alder-eddy",
+      "name": "Alder stream eddy",
+      "target": "outdoor",
+      "category": "Woodland water",
+      "collection": "alder-eddy",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/alder-footbridge",
+      "name": "Alder ash footbridge",
+      "target": "outdoor",
+      "category": "Walkways",
+      "collection": "alder-footbridge",
+      "batchStatic": true
+    }
+  ]
+}

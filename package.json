@@ -1,0 +1,53 @@
+{
+  "name": "@omnicog/worlds",
+  "version": "0.1.0",
+  "description": "LUMA world renderer, scene formats, and asset tools",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24.12"
+  },
+  "exports": {
+    ".": {
+      "types": "./build/src/index.d.ts",
+      "import": "./build/src/index.js"
+    },
+    "./styles.css": "./src/worlds.css"
+  },
+  "files": [
+    "build/src",
+    "src/worlds.css",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "check": "tsc --noEmit",
+    "build": "tsc && vite build",
+    "test": "tsc && node --test build/tests/*.test.js",
+    "preview": "vite preview --host 127.0.0.1",
+    "assets:publish": "node scripts/publish-luma-assets.mjs",
+    "assets:blender": "tsc && node scripts/build-luma-blender-library.mjs"
+  },
+  "dependencies": {
+    "@a2ui/react": "0.16.1",
+    "@a2ui/web_core": "0.16.1",
+    "lucide-react": "0.577.0",
+    "three": "0.187.0",
+    "zod": "4.6.7"
+  },
+  "peerDependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "6.0.3",
+    "vite": "8.4.0"
+  }
+}

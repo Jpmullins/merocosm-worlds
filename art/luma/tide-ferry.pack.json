@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "blend": "tide-ferry.blend",
+  "entries": [
+    {
+      "id": "luma/tide-ferry-crossing",
+      "name": "Tide Ferry crossing",
+      "target": "outdoor",
+      "category": "Walkways",
+      "collection": "tide-ferry-crossing",
+      "rigidParts": [
+        "TideFerryBoat", "TideFerryRampSouth", "TideFerryRampNorth",
+        "FerryGateSouthLeft", "FerryGateSouthRight", "FerryGateNorthLeft", "FerryGateNorthRight",
+        "TideFerryWakeSouth", "TideFerryWakeNorth"
+      ],
+      "timeline": { "name": "Cross between the tide gardens", "last": 385 }
+    }
+  ]
+}

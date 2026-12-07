@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "blend": "coverage-field.blend",
+  "entries": [
+    {
+      "id": "luma/survey-coverage-field",
+      "name": "Survey coverage field",
+      "target": "outdoor",
+      "category": "Science and survey",
+      "collection": "survey-coverage-field",
+      "rigidParts": [
+        "CoverageTile01",
+        "CoverageTile02",
+        "CoverageTile03",
+        "CoverageTile04",
+        "CoverageTile05",
+        "CoverageTile06",
+        "CoverageTile07",
+        "CoverageTile08",
+        "CoverageTile09",
+        "CoverageTile10",
+        "CoverageTile11",
+        "CoverageTile12",
+        "CoverageTile13",
+        "CoverageTile14",
+        "CoverageTile15",
+        "CoverageTile16",
+        "CoverageTile17",
+        "CoverageTile18",
+        "CoverageTile19",
+        "CoverageTile20",
+        "CoverageTile21",
+        "CoverageTile22",
+        "CoverageTile23",
+        "CoverageTile24"
+      ],
+      "timeline": {
+        "name": "Calibrate and record the coverage grid",
+        "last": 193
+      }
+    }
+  ]
+}

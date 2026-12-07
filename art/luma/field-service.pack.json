@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "blend": "field-service.blend",
+  "entries": [
+    {
+      "id": "luma/lens-carousel",
+      "name": "Lens calibration carousel",
+      "target": "furnishing",
+      "category": "Fixtures",
+      "collection": "lens-carousel",
+      "ambientClip": "Lens indexing",
+      "timeline": { "name": "Lens indexing", "last": 145 }
+    },
+    {
+      "id": "luma/sample-case-shelf",
+      "name": "Sample case shelf",
+      "target": "furnishing",
+      "category": "Storage",
+      "collection": "sample-case-shelf",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/field-service-terminal",
+      "name": "Field service terminal",
+      "target": "outdoor",
+      "category": "Science and survey",
+      "collection": "field-service-terminal",
+      "batchStatic": true
+    }
+  ]
+}

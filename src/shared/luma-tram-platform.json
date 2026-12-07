@@ -1,0 +1,5 @@
+{
+  "deck": 0.317,
+  "gate": { "asset": "luma/tram-boarding-gate", "side": 1.105, "along": 0, "slide": 0.793 },
+  "signal": { "asset": "luma/tram-platform-signal", "side": 0.36, "along": 2.79, "turn": -1 }
+}

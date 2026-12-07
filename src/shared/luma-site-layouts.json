@@ -1,0 +1,605 @@
+{
+  "forum-shade-court": {
+    "name": "Forum shade court",
+    "items": [
+      { "asset": "luma/forum-louver-canopy", "x": -2.28, "z": 0, "rotation": 0 },
+      { "asset": "luma/forum-louver-canopy", "x": 2.28, "z": 0, "rotation": 0 },
+      { "asset": "luma/forum-terrace-screen", "x": -2.28, "z": -2.15, "rotation": 0 },
+      { "asset": "luma/forum-terrace-screen", "x": 2.28, "z": -2.15, "rotation": 0 },
+      { "asset": "luma/forum-planter-seat", "x": -2.28, "z": -0.44, "rotation": 0 },
+      { "asset": "luma/forum-planter-seat", "x": 2.28, "z": 0.28, "rotation": 2 }
+    ]
+  },
+  "field-service-court": {
+    "name": "Field service court",
+    "items": [
+      { "asset": "luma/courtyard-deck", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/spares-locker", "x": -2.65, "z": -2.15, "rotation": 0 },
+      { "asset": "luma/field-power-bank", "x": 0.65, "z": -2.15, "rotation": 0 },
+      { "asset": "luma/mesh-relay-mast", "x": 3.75, "z": -2.10, "rotation": 0 },
+      { "asset": "luma/rain-trough", "x": -3.85, "z": 1.15, "rotation": 1 },
+      { "asset": "luma/campus-status-pylon", "x": 3.85, "z": 1.15, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": -2.65, "z": 3.10, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": 2.65, "z": 3.10, "rotation": 0 }
+    ]
+  },
+  "water-and-shade": {
+    "name": "Water and shade",
+    "items": [
+      { "asset": "luma/courtyard-deck", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/water-recovery", "x": -2.40, "z": -1.55, "rotation": 0 },
+      { "asset": "luma/field-rest-shelter", "x": 2.30, "z": -1.30, "rotation": 0 },
+      { "asset": "luma/rain-trough", "x": -2.90, "z": 1.45, "rotation": 0 },
+      { "asset": "luma/rain-trough", "x": 2.90, "z": 1.45, "rotation": 0 },
+      { "asset": "luma/campus-status-pylon", "x": 4.45, "z": 0.55, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": -1.35, "z": 3.00, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": 1.35, "z": 3.00, "rotation": 0 }
+    ]
+  },
+  "trail-waystation": {
+    "name": "Trail waystation",
+    "items": [
+      { "asset": "luma/field-rest-shelter", "x": -0.40, "z": -0.75, "rotation": 0 },
+      { "asset": "luma/rain-trough", "x": -1.95, "z": 1.10, "rotation": 0 },
+      { "asset": "luma/campus-status-pylon", "x": 1.95, "z": 0.50, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": -3.20, "z": 2.00, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": 2.55, "z": 2.00, "rotation": 0 }
+    ]
+  },
+  "pebble-service-court": {
+    "name": "Pebble maintenance court",
+    "items": [
+      { "asset": "luma/sweeper-court", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/pebble-charging-dock", "x": -5.36, "z": 0.72, "rotation": 1 },
+      { "asset": "luma/walkway-landing", "x": 0, "z": 6.35, "rotation": 2 },
+      { "asset": "luma/walkway-landing", "x": 0, "z": -6.35, "rotation": 0 },
+      { "asset": "luma/lantern-court-lamp", "x": -2.6, "z": 4.88, "rotation": 0, "finish": "celadon" },
+      { "asset": "luma/lantern-court-lamp", "x": 2.6, "z": -4.98, "rotation": 2, "finish": "iris" },
+      { "asset": "luma/yarrow-bed", "x": 3.99, "z": 5.37, "rotation": 0 },
+      { "asset": "luma/woodland-lupine", "x": -4.21, "z": -5.36, "rotation": 0 }
+    ]
+  },
+  "ribbon-market-court": {
+    "name": "Ribbon market court",
+    "items": [
+      { "asset": "luma/courtyard-deck", "x": 0, "z": 1.4, "rotation": 0 },
+      { "asset": "luma/walkway-landing", "x": 0.2, "z": 7.6, "rotation": 2 },
+      { "asset": "luma/walkway-straight", "x": 0.2, "z": 3.6, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0.2, "z": -0.4, "rotation": 0 },
+      { "asset": "luma/walkway-landing", "x": 0.2, "z": -4.4, "rotation": 0 },
+      { "asset": "luma/market-petal-mobile", "x": -3.39, "z": 2.1, "rotation": 0 },
+      { "asset": "luma/lantern-kiosk", "x": 4.0, "z": 0.8, "rotation": 3, "finish": "celadon" },
+      { "asset": "luma/lantern-settee", "x": 3.6, "z": 4.01, "rotation": 2, "finish": "apricot" },
+      { "asset": "luma/lantern-court-lamp", "x": -2.23, "z": -0.94, "rotation": 0, "finish": "celadon" },
+      { "asset": "luma/lantern-court-lamp", "x": 2.25, "z": 2.19, "rotation": 2, "finish": "apricot" },
+      { "asset": "luma/yarrow-bed", "x": -3.4, "z": 4.98, "rotation": 0 },
+      { "asset": "luma/woodland-lupine", "x": 3.81, "z": -1.68, "rotation": 0 }
+    ]
+  },
+  "moving-promenade": {
+    "name": "Moving promenade",
+    "items": [
+      { "asset": "luma/promenade-landing", "x": 0, "z": 10.5, "rotation": 2, "finish": "celadon" },
+      { "asset": "luma/promenade-moving-walk", "x": 0, "z": 5.5, "rotation": 0, "finish": "celadon" },
+      { "asset": "luma/promenade-transfer-deck", "x": 0, "z": 1, "rotation": 0, "finish": "porcelain" },
+      { "asset": "luma/promenade-moving-walk", "x": 0, "z": -3.5, "rotation": 0, "finish": "iris" },
+      { "asset": "luma/promenade-landing", "x": 0, "z": -8.5, "rotation": 0, "finish": "iris" },
+      { "asset": "luma/lantern-court-lamp", "x": -2.61, "z": 8.32, "rotation": 0, "finish": "celadon" },
+      { "asset": "luma/lantern-court-lamp", "x": 2.50, "z": -6.64, "rotation": 2, "finish": "iris" },
+      { "asset": "luma/yarrow-bed", "x": -2.92, "z": 3.87, "rotation": 1 },
+      { "asset": "luma/yarrow-bed", "x": 2.95, "z": -1.73, "rotation": 1 },
+      { "asset": "luma/woodland-lupine", "x": -3.69, "z": -0.91, "rotation": 1 },
+      { "asset": "luma/woodland-lady-fern", "x": 3.21, "z": 2.77, "rotation": 1 }
+    ]
+  },
+  "tide-ferry-gardens": {
+    "name": "Tide Ferry gardens",
+    "items": [
+      { "asset": "luma/tide-ferry-crossing", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": 12.55, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": -12.55, "rotation": 0 },
+      { "asset": "luma/walkway-landing", "x": 0, "z": 16.55, "rotation": 2 },
+      { "asset": "luma/walkway-landing", "x": 0, "z": -16.55, "rotation": 0 },
+      { "asset": "luma/lantern-settee", "x": -3.22, "z": 12.44, "rotation": 1, "finish": "celadon" },
+      { "asset": "luma/lantern-settee", "x": 3.23, "z": -12.46, "rotation": 3, "finish": "porcelain" },
+      { "asset": "luma/lantern-court-lamp", "x": -2.41, "z": 10.83, "rotation": 0 },
+      { "asset": "luma/lantern-court-lamp", "x": 2.41, "z": -10.83, "rotation": 2 },
+      { "asset": "luma/meadow-limestone", "x": 2.92, "z": 11.87, "rotation": 1 },
+      { "asset": "luma/meadow-limestone", "x": -2.57, "z": -11.94, "rotation": 3 },
+      { "asset": "luma/meadow-daisies", "x": 3.02, "z": 13.5, "rotation": 0 },
+      { "asset": "luma/meadow-daisies", "x": -3.07, "z": -13.47, "rotation": 2 }
+    ]
+  },
+  "canopied-promenade": {
+    "name": "Canopied promenade",
+    "items": [
+      { "asset": "luma/walkway-junction", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/walkway-canopy", "x": 0, "z": 5.1, "rotation": 0 },
+      { "asset": "luma/walkway-landing", "x": 0, "z": 10.1, "rotation": 2 },
+      { "asset": "luma/walkway-corner", "x": 4.7, "z": 0, "rotation": 3 },
+      { "asset": "luma/walkway-landing", "x": 5.2, "z": 4.1, "rotation": 2 },
+      { "asset": "luma/walkway-straight", "x": -4.6, "z": -0.5, "rotation": 1 },
+      { "asset": "luma/walkway-landing", "x": -8.6, "z": -0.5, "rotation": 1 },
+      { "asset": "luma/wetland-planter", "x": -2.33, "z": 4.75, "rotation": 1 },
+      { "asset": "luma/wetland-planter", "x": 2.33, "z": 4.75, "rotation": 1 }
+    ]
+  },
+  "pollinator-garden": {
+    "name": "Pollinator garden",
+    "items": [
+      { "asset": "luma/pollinator-tower", "x": 0, "z": -2.00, "rotation": 0 },
+      { "asset": "luma/foxglove-bed", "x": -2.20, "z": -2.03, "rotation": 0 },
+      { "asset": "luma/foxglove-bed", "x": 2.20, "z": -2.03, "rotation": 0 },
+      { "asset": "luma/coneflower-bed", "x": -2.58, "z": 0.15, "rotation": 1 },
+      { "asset": "luma/coneflower-bed", "x": 2.58, "z": 0.15, "rotation": 1 },
+      { "asset": "luma/yarrow-bed", "x": -2.04, "z": 2.39, "rotation": 0 },
+      { "asset": "luma/yarrow-bed", "x": 2.04, "z": 2.39, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": -0.91, "z": 0.71, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": 0.91, "z": 0.71, "rotation": 0 }
+    ]
+  },
+  "biodiversity-plot": {
+    "name": "Biodiversity survey plot",
+    "items": [
+      { "asset": "luma/calibration-mat", "x": 0, "z": 0.50, "rotation": 0 },
+      { "asset": "luma/sampling-station", "x": 0, "z": -2.03, "rotation": 0 },
+      { "asset": "luma/wetland-planter", "x": -3.02, "z": -0.30, "rotation": 1 },
+      { "asset": "luma/wetland-planter", "x": 3.02, "z": -0.30, "rotation": 1 },
+      { "asset": "luma/court-bollard", "x": -2.63, "z": 2.24, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": 2.63, "z": 2.24, "rotation": 0 }
+    ]
+  },
+  "aerial-calibration-plot": {
+    "name": "Aerial calibration plot",
+    "items": [
+      { "asset": "luma/aerial-survey-station", "x": 0, "z": -2.55, "rotation": 0 },
+      { "asset": "luma/calibration-mat", "x": 0, "z": 0.35, "rotation": 0 },
+      { "asset": "luma/meadow-silvergrass", "x": -2.25, "z": -2.72, "rotation": 1 },
+      { "asset": "luma/meadow-daisies", "x": 2.60, "z": -2.69, "rotation": 0 },
+      { "asset": "luma/wetland-planter", "x": -3.05, "z": 0.15, "rotation": 1 },
+      { "asset": "luma/wetland-planter", "x": 3.05, "z": 0.15, "rotation": 1 },
+      { "asset": "luma/court-bollard", "x": -2.36, "z": 2.32, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": 2.36, "z": 2.32, "rotation": 0 }
+    ]
+  },
+  "birch-glade": {
+    "name": "Birch glade",
+    "items": [
+      { "asset": "luma/meadow-birch", "x": -3.6, "z": -1.6, "rotation": 1 },
+      { "asset": "luma/meadow-birch", "x": 2.7, "z": -2.6, "rotation": 3 },
+      { "asset": "luma/meadow-bank", "x": -0.5, "z": 0.5, "rotation": 1 },
+      { "asset": "luma/meadow-limestone", "x": 2.15, "z": 1.08, "rotation": 3 },
+      { "asset": "luma/meadow-limestone", "x": -3.3, "z": 2.0, "rotation": 2 },
+      { "asset": "luma/meadow-fern", "x": -2.65, "z": -0.68, "rotation": 0 },
+      { "asset": "luma/meadow-fern", "x": 3.8, "z": -1.42, "rotation": 2 },
+      { "asset": "luma/meadow-silvergrass", "x": -4.94, "z": 1.06, "rotation": 3 },
+      { "asset": "luma/meadow-silvergrass", "x": 0.2, "z": -2.44, "rotation": 0 },
+      { "asset": "luma/meadow-silvergrass", "x": 3.64, "z": 2.42, "rotation": 2 },
+      { "asset": "luma/meadow-daisies", "x": -1.43, "z": 3.03, "rotation": 3 },
+      { "asset": "luma/meadow-daisies", "x": 1.65, "z": 2.71, "rotation": 0 },
+      { "asset": "luma/meadow-daisies", "x": 5.0, "z": 0.22, "rotation": 1 }
+    ]
+  },
+  "renewables-courtyard": {
+    "name": "Renewables courtyard",
+    "items": [
+      { "asset": "luma/courtyard-deck", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/wind-rotor", "x": -3.28, "z": -1.35, "rotation": 0 },
+      { "asset": "luma/solar-canopy", "x": 2.12, "z": 0.13, "rotation": 0 },
+      { "asset": "luma/water-recovery", "x": 2.69, "z": -2.77, "rotation": 0 },
+      { "asset": "luma/microgrid-flywheel", "x": -3.26, "z": 1.56, "rotation": 0 },
+      { "asset": "luma/rain-trough", "x": -0.40, "z": -3.19, "rotation": 0 },
+      { "asset": "luma/microgrid-console", "x": -0.83, "z": 2.45, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": 0.42, "z": 3.44, "rotation": 0 },
+      { "asset": "luma/yarrow-bed", "x": -3.36, "z": 3.04, "rotation": 0 }
+    ]
+  },
+  "orchard-packing-line": {
+    "name": "Orchard wash and grading line",
+    "items": [
+      { "asset": "luma/orchard-packing-intake", "x": 0, "z": -4.2, "rotation": 0 },
+      { "asset": "luma/orchard-packing-washer", "x": 0, "z": -1.4, "rotation": 0 },
+      { "asset": "luma/orchard-packing-grader", "x": 0, "z": 1.4, "rotation": 0 },
+      { "asset": "luma/orchard-packing-collection", "x": 0, "z": 4.2, "rotation": 0 },
+      { "asset": "luma/orchard-packing-tray", "x": 1.33, "z": 4.82, "rotation": 1 }
+    ]
+  },
+  "orchard-survey-plot": {
+    "name": "Orchard survey plot",
+    "items": [
+      {"asset": "luma/orchard-scanner", "x": 0, "z": -2.9, "rotation": 0},
+      {"asset": "luma/field-service-terminal", "x": 0, "z": 5.75, "rotation": 0},
+      {"asset": "luma/orchard-blossom", "x": -4.89, "z": -5.05, "rotation": 0},
+      {"asset": "luma/orchard-apricot", "x": -4.75, "z": -0.1, "rotation": 1},
+      {"asset": "luma/orchard-apricot", "x": -4.61, "z": 4.78, "rotation": 2},
+      {"asset": "luma/orchard-apricot", "x": -8.94, "z": -4.82, "rotation": 1},
+      {"asset": "luma/orchard-apricot", "x": -8.8, "z": 0.13, "rotation": 2},
+      {"asset": "luma/orchard-blossom", "x": -8.66, "z": 5.01, "rotation": 3},
+      {"asset": "luma/orchard-rill", "x": -2.34, "z": -2.46, "rotation": 2},
+      {"asset": "luma/orchard-rill", "x": -2.34, "z": 2.4, "rotation": 2},
+      {"asset": "luma/meadow-daisies", "x": -5.62, "z": 6.73, "rotation": 3},
+      {"asset": "luma/court-bollard", "x": -1.35, "z": 5.48, "rotation": 0},
+      {"asset": "luma/court-bollard", "x": -1.35, "z": -5.14, "rotation": 0},
+      {"asset": "luma/orchard-apricot", "x": 4.61, "z": -5.05, "rotation": 1},
+      {"asset": "luma/orchard-apricot", "x": 4.75, "z": -0.1, "rotation": 2},
+      {"asset": "luma/orchard-blossom", "x": 4.89, "z": 4.78, "rotation": 3},
+      {"asset": "luma/orchard-apricot", "x": 8.66, "z": -4.82, "rotation": 2},
+      {"asset": "luma/orchard-blossom", "x": 8.8, "z": 0.13, "rotation": 3},
+      {"asset": "luma/orchard-apricot", "x": 8.94, "z": 5.01, "rotation": 0},
+      {"asset": "luma/orchard-rill", "x": 2.34, "z": -2.46, "rotation": 0},
+      {"asset": "luma/orchard-rill", "x": 2.34, "z": 2.4, "rotation": 0},
+      {"asset": "luma/meadow-daisies", "x": 5.62, "z": 6.73, "rotation": 1},
+      {"asset": "luma/court-bollard", "x": 1.35, "z": 5.48, "rotation": 0},
+      {"asset": "luma/court-bollard", "x": 1.35, "z": -5.14, "rotation": 0}
+    ]
+  },
+  "woodland-rest-stop": {
+    "name": "Woodland rest stop",
+    "items": [
+      { "asset": "luma/copperleaf-grove", "x": -4.65, "z": -2.85, "rotation": 1 },
+      { "asset": "luma/woodland-fallen-log", "x": 2.12, "z": -3.84, "rotation": 0 },
+      { "asset": "luma/woodland-juniper", "x": 3.54, "z": -1.56, "rotation": 3 },
+      { "asset": "luma/woodland-lupine", "x": -1.26, "z": -2.90, "rotation": 1 },
+      { "asset": "luma/woodland-lupine", "x": 1.63, "z": -0.88, "rotation": 0 },
+      { "asset": "luma/walkway-landing", "x": -3.48, "z": 2.2, "rotation": 1 },
+      { "asset": "luma/walkway-straight", "x": 0.53, "z": 2.2, "rotation": 1 },
+      { "asset": "luma/walkway-landing", "x": 4.50, "z": 2.2, "rotation": 3 },
+      { "asset": "luma/court-bollard", "x": -1.4, "z": 3.55, "rotation": 1 }
+    ]
+  },
+  "trailhead-walk": {
+    "name": "Woodland trailhead",
+    "items": [
+      { "asset": "luma/walkway-landing", "x": 0, "z": 10, "rotation": 2 },
+      { "asset": "luma/walkway-canopy", "x": 0, "z": 5, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": -4, "rotation": 0 },
+      { "asset": "luma/walkway-landing", "x": 0, "z": -8, "rotation": 0 },
+      { "asset": "luma/trail-heliograph", "x": 3.15, "z": -1.8, "rotation": 0 },
+      { "asset": "luma/trail-field-desk", "x": -3.25, "z": -4.95, "rotation": 1 },
+      { "asset": "luma/woodland-lupine", "x": 2.34, "z": 1.3, "rotation": 1 },
+      { "asset": "luma/woodland-lupine", "x": -2.34, "z": 1.4, "rotation": 0 },
+      { "asset": "luma/woodland-juniper", "x": 3.54, "z": 6.56, "rotation": 3 },
+      { "asset": "luma/woodland-juniper", "x": -4.32, "z": -8.3, "rotation": 1 },
+      { "asset": "luma/wind-pine-copse", "x": -8.2, "z": -4.25, "rotation": 2 },
+      { "asset": "luma/copperleaf-grove", "x": 7.1, "z": -3.9, "rotation": 3 },
+      { "asset": "luma/meadow-birch", "x": -5.9, "z": 4.25, "rotation": 0 },
+      { "asset": "luma/woodland-fallen-log", "x": 3.02, "z": -6.63, "rotation": 1 },
+      { "asset": "luma/meadow-fern", "x": -1.95, "z": -1.85, "rotation": 3 },
+      { "asset": "luma/meadow-fern", "x": 2.59, "z": -8.8, "rotation": 1 },
+      { "asset": "luma/meadow-daisies", "x": 5.3, "z": 1.15, "rotation": 2 },
+      { "asset": "luma/stratified-limestone", "x": 5.6, "z": -8.5, "rotation": 1 },
+      { "asset": "luma/court-bollard", "x": -1.55, "z": 9.75, "rotation": 1 },
+      { "asset": "luma/court-bollard", "x": 1.55, "z": -8.45, "rotation": 3 }
+    ]
+  },
+  "greenbelt-clearing": {
+    "name": "Greenbelt clearing",
+    "items": [
+      { "asset": "luma/wind-pine-copse", "x": -4.65, "z": -2.7, "rotation": 3 },
+      { "asset": "luma/copperleaf-grove", "x": 4.8, "z": -2.75, "rotation": 1 },
+      { "asset": "luma/stratified-limestone", "x": 1.6, "z": -7.95, "rotation": 0 },
+      { "asset": "luma/walkway-landing", "x": -2.3, "z": 2.9, "rotation": 0 },
+      { "asset": "luma/meadow-daisies", "x": -0.6, "z": 3.7, "rotation": 0 },
+      { "asset": "luma/meadow-fern", "x": 3.55, "z": 2.7, "rotation": 3 },
+      { "asset": "luma/meadow-fern", "x": -6.0, "z": 1.75, "rotation": 1 }
+    ]
+  },
+  "estuary-observation-bank": {
+    "name": "Estuary observation bank",
+    "items": [
+      { "asset": "luma/waterline-profiler", "x": 0.0, "z": 0.0, "rotation": 0 },
+      { "asset": "luma/estuary-reed-bank", "x": -3.75, "z": 0.15, "rotation": 0 },
+      { "asset": "luma/estuary-reed-bank", "x": 3.79, "z": 0.15, "rotation": 2 },
+      { "asset": "luma/field-service-terminal", "x": 1.70, "z": -2.28, "rotation": 2 },
+      { "asset": "luma/walkway-straight", "x": -1.39, "z": -2.34, "rotation": 1 },
+      { "asset": "luma/court-bollard", "x": -3.47, "z": -3.14, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": 1.10, "z": -3.15, "rotation": 0 }
+    ]
+  },
+  "quay-crossing": {
+    "name": "Quay crossing",
+    "items": [
+      { "asset": "luma/canal-reach", "x": 0, "z": -12, "rotation": 0 },
+      { "asset": "luma/canal-reach", "x": 0, "z": -4, "rotation": 0 },
+      { "asset": "luma/canal-reach", "x": 0, "z": 4, "rotation": 0 },
+      { "asset": "luma/canal-reach", "x": 0, "z": 12, "rotation": 0 },
+      { "asset": "luma/canal-headwater", "x": 0, "z": -17.5, "rotation": 2 },
+      { "asset": "luma/canal-headwater", "x": 0, "z": 17.5, "rotation": 0 },
+      { "asset": "luma/quay-bridge", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": -7.4, "z": 0, "rotation": 1 },
+      { "asset": "luma/walkway-straight", "x": 7.4, "z": 0, "rotation": 1 },
+      { "asset": "luma/walkway-landing", "x": -11.4, "z": 0, "rotation": 1 },
+      { "asset": "luma/walkway-landing", "x": 11.4, "z": 0, "rotation": 3 },
+      { "asset": "luma/quay-pier", "x": 3.8, "z": 6.1, "rotation": 0 },
+      { "asset": "luma/quay-pier", "x": -3.8, "z": -8, "rotation": 2 },
+      { "asset": "luma/tide-sampler", "x": -0.65, "z": -6.1, "rotation": 1 },
+      { "asset": "luma/tide-sampler", "x": 0.52, "z": 5.2, "rotation": 0 },
+      { "asset": "luma/tide-sampler", "x": -0.84, "z": 12.75, "rotation": 3 }
+    ]
+  },
+  "saltglass-transfer-berth": {
+    "name": "Saltglass sample transfer berth",
+    "items": [
+      { "asset": "luma/saltglass-inlet", "x": -10.14, "z": 1.2, "rotation": 0 },
+      { "asset": "luma/saltglass-service-dock", "x": -4.22, "z": 4.90, "rotation": 3 },
+      { "asset": "luma/saltglass-sample-gantry", "x": -4.96, "z": 4.21, "rotation": 0 },
+      { "asset": "luma/saltglass-cassette-rack", "x": -4.96, "z": 5.27, "rotation": 0 }
+    ]
+  },
+  "saltglass-harbor-walk": {
+    "name": "Saltglass harbor walk",
+    "items": [
+      { "asset": "luma/walkway-landing", "x": 0, "z": 11.4, "rotation": 2 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": 7.4, "rotation": 0 },
+      { "asset": "luma/saltglass-causeway", "x": 0, "z": 2.0, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": -3.4, "rotation": 0 },
+      { "asset": "luma/walkway-landing", "x": 0, "z": -7.4, "rotation": 0 },
+      { "asset": "luma/saltglass-lighthouse", "x": 2.51, "z": -6.17, "rotation": 0 },
+      { "asset": "luma/saltglass-inlet", "x": -10.14, "z": 1.2, "rotation": 0 },
+      { "asset": "luma/saltglass-service-dock", "x": -4.22, "z": 4.90, "rotation": 3 },
+      { "asset": "luma/saltglass-sample-gantry", "x": -4.96, "z": 4.21, "rotation": 0 },
+      { "asset": "luma/saltglass-cassette-rack", "x": -4.96, "z": 5.27, "rotation": 0 },
+      { "asset": "luma/saltglass-seal-ledge", "x": -3.68, "z": 8.22, "rotation": 1 },
+      { "asset": "luma/saltglass-chalk-headland", "x": -18.75, "z": -25.1, "rotation": 0 },
+      { "asset": "luma/saltglass-marram-dune", "x": -15.6, "z": -14.10, "rotation": 0 },
+      { "asset": "luma/saltglass-marram-dune", "x": -23.20, "z": 0.10, "rotation": 1 },
+      { "asset": "luma/aerial-survey-station", "x": 7.53, "z": -9.49, "rotation": 0 },
+      { "asset": "luma/wetland-planter", "x": 3.90, "z": 5.57, "rotation": 0 },
+      { "asset": "luma/wetland-planter", "x": 4.05, "z": -0.54, "rotation": 1 },
+      { "asset": "luma/lantern-settee", "x": 2.81, "z": 8.32, "rotation": 1, "finish": "celadon" },
+      { "asset": "luma/woodland-juniper", "x": 4.20, "z": 10.03, "rotation": 2 },
+      { "asset": "luma/woodland-lady-fern", "x": 4.98, "z": -4.49, "rotation": 1 },
+      { "asset": "luma/woodland-lupine", "x": 3.27, "z": 3.64, "rotation": 2 },
+      { "asset": "luma/silver-alder", "x": 7.27, "z": 8.16, "rotation": 3 },
+      { "asset": "luma/stratified-limestone", "x": -4.17, "z": -12.41, "rotation": 3 }
+    ]
+  },
+  "meridian-night-terrace": {
+    "name": "Meridian night terrace",
+    "items": [
+      { "asset": "luma/walkway-landing", "x": 0, "z": 9.2, "rotation": 2 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": 5.2, "rotation": 0 },
+      { "asset": "luma/meridian-deck", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": -5.2, "rotation": 0 },
+      { "asset": "luma/walkway-landing", "x": 0, "z": -9.2, "rotation": 0 },
+      { "asset": "luma/moonwatch-refractor", "x": 2.19, "z": -0.69, "rotation": 0 },
+      { "asset": "luma/meridian-chart-console", "x": -2.06, "z": 0.50, "rotation": 0 },
+      { "asset": "luma/lantern-settee", "x": -2.64, "z": -4.18, "rotation": 1, "finish": "celadon" },
+      { "asset": "luma/lantern-settee", "x": 2.68, "z": 4.25, "rotation": 3, "finish": "iris" },
+      { "asset": "luma/silver-alder", "x": -7.71, "z": -5.12, "rotation": 1 },
+      { "asset": "luma/alder-coppice", "x": 7.49, "z": 4.94, "rotation": 2 },
+      { "asset": "luma/woodland-lady-fern", "x": 3.87, "z": -4.74, "rotation": 0 },
+      { "asset": "luma/meridian-moonflower-planter", "x": -3.35, "z": 5.94, "rotation": 1 },
+      { "asset": "luma/meridian-moonflower-planter", "x": 3.48, "z": -8.62, "rotation": 3 },
+      { "asset": "luma/woodland-juniper", "x": -6.08, "z": 3.67, "rotation": 1 },
+      { "asset": "luma/woodland-lupine", "x": 2.18, "z": -6.29, "rotation": 2 },
+      { "asset": "luma/woodland-lupine", "x": -5.35, "z": 7.75, "rotation": 3 }
+    ]
+  },
+  "alder-canopy-ascent": {
+    "name": "Alder canopy ascent",
+    "items": [
+      { "asset": "luma/alder-canopy-ramp", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/alder-canopy-overlook", "x": 0, "z": -11, "rotation": 0 },
+      { "asset": "luma/alder-cableway", "x": -5.27, "z": -2.68, "rotation": 2 },
+      { "asset": "luma/silver-alder", "x": 6.3, "z": -6.15, "rotation": 1 },
+      { "asset": "luma/alder-coppice", "x": -10.43, "z": -12.35, "rotation": 3 },
+      { "asset": "luma/woodland-lady-fern", "x": -3.31, "z": -11.24, "rotation": 2 },
+      { "asset": "luma/woodland-lady-fern", "x": 3.59, "z": -2.63, "rotation": 1 },
+      { "asset": "luma/woodland-juniper", "x": 3.78, "z": -10.71, "rotation": 2 },
+      { "asset": "luma/woodland-lupine", "x": -3.13, "z": -4.57, "rotation": 2 },
+      { "asset": "luma/orchard-scanner", "x": -8.8, "z": 2.9, "rotation": 1 }
+    ]
+  },
+  "alder-backwater-habitat": {
+    "name": "Alder backwater habitat",
+    "items": [
+      { "asset": "luma/alder-damselfly-pool", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/alder-iris-bank", "x": 0.91, "z": -2.02, "rotation": 1 },
+      { "asset": "luma/alder-iris-bank", "x": -5.5, "z": 0.27, "rotation": 3 },
+      { "asset": "luma/alder-driftwood-bank", "x": 3.02, "z": -0.48, "rotation": 2 },
+      { "asset": "luma/alder-driftwood-bank", "x": -5.62, "z": 9.84, "rotation": 3 },
+      { "asset": "luma/silver-alder", "x": 6.32, "z": 8.36, "rotation": 2 },
+      { "asset": "luma/woodland-lady-fern", "x": 3.31, "z": 8.06, "rotation": 0 },
+      { "asset": "luma/woodland-lady-fern", "x": -7.63, "z": 8.96, "rotation": 3 },
+      { "asset": "luma/woodland-juniper", "x": 0.82, "z": 8.98, "rotation": 1 }
+    ]
+  },
+  "alder-heron-shallows": {
+    "name": "Alder heron shallows",
+    "items": [
+      { "asset": "luma/alder-reach", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/alder-heron-shelf", "x": -0.76, "z": -0.62, "rotation": 0 },
+      { "asset": "luma/woodland-lady-fern", "x": -2.12, "z": 0.83, "rotation": 1 }
+    ]
+  },
+  "alder-minnow-shoal": {
+    "name": "Alder minnow shoal",
+    "items": [
+      { "asset": "luma/alder-shoal-pool", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/alder-heron-shelf", "x": -0.82, "z": -1.31, "rotation": 0 },
+      { "asset": "luma/woodland-lady-fern", "x": 2.16, "z": 0.64, "rotation": 0 }
+    ]
+  },
+  "alder-stream-crossing": {
+    "name": "Alder stream crossing",
+    "items": [
+      { "asset": "luma/walkway-landing", "x": -9.1, "z": 0, "rotation": 1 },
+      { "asset": "luma/walkway-straight", "x": -5.1, "z": 0, "rotation": 1 },
+      { "asset": "luma/alder-footbridge", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 5.1, "z": 0, "rotation": 1 },
+      { "asset": "luma/walkway-landing", "x": 9.1, "z": 0, "rotation": 3 },
+      { "asset": "luma/alder-cascade", "x": 0, "z": -6, "rotation": 0 },
+      { "asset": "luma/alder-reach", "x": 0, "z": -1, "rotation": 0 },
+      { "asset": "luma/alder-shoal-pool", "x": 0, "z": 4, "rotation": 0 },
+      { "asset": "luma/alder-eddy", "x": 0, "z": 9, "rotation": 0 },
+      { "asset": "luma/alder-heron-shelf", "x": -0.82, "z": 2.69, "rotation": 0 },
+      { "asset": "luma/silver-alder", "x": -4.6, "z": -5.3, "rotation": 1 },
+      { "asset": "luma/alder-coppice", "x": 5.9, "z": -7.3, "rotation": 2 },
+      { "asset": "luma/silver-alder", "x": 3.7, "z": 6.6, "rotation": 3 },
+      { "asset": "luma/woodland-juniper", "x": -4.5, "z": 7.9, "rotation": 0 },
+      { "asset": "luma/woodland-fallen-log", "x": -4.9, "z": 4.1, "rotation": 1 },
+      { "asset": "luma/woodland-lupine", "x": 2.9, "z": -3.31, "rotation": 2 },
+      { "asset": "luma/woodland-lupine", "x": -2.95, "z": -6.74, "rotation": 1 },
+      { "asset": "luma/woodland-lady-fern", "x": -2.84, "z": 3.25, "rotation": 1 },
+      { "asset": "luma/woodland-lady-fern", "x": 3.09, "z": 8.62, "rotation": 3 },
+      { "asset": "luma/lantern-settee", "x": 5.75, "z": -2.03, "rotation": 0, "finish": "celadon" }
+    ]
+  },
+  "windward-weather-walk": {
+    "name": "Windward weather walk",
+    "items": [
+      { "asset": "luma/walkway-landing", "x": 0, "z": 10, "rotation": 2 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": 6, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": 2, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": -2, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": -6, "rotation": 0 },
+      { "asset": "luma/walkway-landing", "x": 0, "z": -10, "rotation": 0 },
+      { "asset": "luma/windward-aerostat", "x": -4.82, "z": -1.05, "rotation": 2 },
+      { "asset": "luma/windward-observation-seat", "x": 3.65, "z": -1.55, "rotation": 3 },
+      { "asset": "luma/windward-chimes", "x": 3.32, "z": 6.9, "rotation": 3 },
+      { "asset": "luma/survey-overlook-rail", "x": -2.72, "z": -1.07, "rotation": 1 },
+      { "asset": "luma/meadow-silvergrass", "x": 2.65, "z": -4.15, "rotation": 3 },
+      { "asset": "luma/meadow-silvergrass", "x": -3.24, "z": 2.25, "rotation": 1 },
+      { "asset": "luma/woodland-lupine", "x": 4.04, "z": 2.02, "rotation": 2 },
+      { "asset": "luma/meadow-daisies", "x": -2.96, "z": -4.44, "rotation": 1 },
+      { "asset": "luma/meadow-limestone", "x": -5.44, "z": -5.36, "rotation": 0 },
+      { "asset": "luma/meadow-fern", "x": 2.72, "z": 4.41, "rotation": 0 },
+      { "asset": "luma/windward-hare-refuge", "x": -3.75, "z": 4.68, "rotation": 1 },
+      { "asset": "luma/windward-hare-refuge", "x": 4.42, "z": -7.53, "rotation": 3 },
+      { "asset": "luma/silver-alder", "x": 6.93, "z": 4.30, "rotation": 2 },
+      { "asset": "luma/court-bollard", "x": -1.73, "z": 8.44, "rotation": 1 },
+      { "asset": "luma/court-bollard", "x": 1.79, "z": -8.44, "rotation": 3 }
+    ]
+  },
+  "range-survey-gallery": {
+    "name": "Range survey gallery",
+    "items": [
+      { "asset": "luma/walkway-landing", "x": 0, "z": -9.2, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": -5.2, "rotation": 0 },
+      { "asset": "luma/range-gallery-shelter", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": 5.2, "rotation": 0 },
+      { "asset": "luma/walkway-landing", "x": 0, "z": 9.2, "rotation": 2 },
+      { "asset": "luma/range-flight-atlas", "x": -2.08, "z": 0, "rotation": 1 },
+      { "asset": "luma/woodland-lady-fern", "x": -4.75, "z": -2.1, "rotation": 0 },
+      { "asset": "luma/woodland-lupine", "x": 3.74, "z": -3.10, "rotation": 3 },
+      { "asset": "luma/woodland-lupine", "x": -4.56, "z": 2.65, "rotation": 2 }
+    ]
+  },
+  "survey-dispatch-overlook": {
+    "name": "Survey dispatch overlook",
+    "items": [
+      { "asset": "luma/survey-dispatch-board", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/survey-overlook-rail", "x": 0, "z": 3.15, "rotation": 2 }
+    ]
+  },
+  "airfield-wind-strip": {
+    "name": "Airfield wind observation strip",
+    "items": [
+      { "asset": "luma/airfield-windsock", "x": -2.5, "z": -0.55, "rotation": 0 },
+      { "asset": "luma/airfield-streamers", "x": -0.31, "z": 0.92, "rotation": 1 },
+      { "asset": "luma/airfield-streamers", "x": 0.63, "z": -1.56, "rotation": 3 },
+      { "asset": "luma/airfield-wind-dial", "x": 2.28, "z": 0.89, "rotation": 1 }
+    ]
+  },
+  "skylark-turnaround": {
+    "name": "Skylark turnaround bay",
+    "items": [
+      { "asset": "luma/turnaround-shelter", "x": 0, "z": 0, "rotation": 0, "finish": "celadon" },
+      { "asset": "luma/power-pack-locker", "x": -1.04, "z": -0.18, "rotation": 0, "finish": "iris" },
+      { "asset": "luma/turnaround-caddy", "x": 1.29, "z": 0.40, "rotation": 0, "finish": "celadon" }
+    ]
+  },
+  "lantern-promenade": {
+    "name": "Lantern promenade",
+    "items": [
+      { "asset": "luma/walkway-landing", "x": 0, "z": 10, "rotation": 2 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": 6, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": 2, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": -2, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": -6, "rotation": 0 },
+      { "asset": "luma/walkway-landing", "x": 0, "z": -10, "rotation": 0 },
+      { "asset": "luma/lantern-kiosk", "x": -4.73, "z": -3.55, "rotation": 1, "finish": "celadon" },
+      { "asset": "luma/lantern-kiosk", "x": 5.15, "z": -4.37, "rotation": 3, "finish": "apricot" },
+      { "asset": "luma/lantern-kiosk", "x": 4.58, "z": 4.94, "rotation": 3, "finish": "iris" },
+      { "asset": "luma/lantern-settee", "x": -2.67, "z": 2.24, "rotation": 1, "finish": "apricot" },
+      { "asset": "luma/lantern-settee", "x": 2.72, "z": -0.04, "rotation": 3, "finish": "celadon" },
+      { "asset": "luma/lantern-settee", "x": -2.76, "z": -7.49, "rotation": 1, "finish": "iris" },
+      { "asset": "luma/moon-gate", "x": 0, "z": -10.96, "rotation": 0, "finish": "celadon" },
+      { "asset": "luma/lantern-court-lamp", "x": 2.08, "z": 7.67, "rotation": 2, "finish": "iris" },
+      { "asset": "luma/lantern-court-lamp", "x": -2.17, "z": -0.28, "rotation": 0, "finish": "celadon" },
+      { "asset": "luma/lantern-court-lamp", "x": 2.15, "z": -7.80, "rotation": 2, "finish": "apricot" },
+      { "asset": "luma/wetland-planter", "x": -4.13, "z": 5.30, "rotation": 1 },
+      { "asset": "luma/wetland-planter", "x": 4.44, "z": -1.82, "rotation": 1 },
+      { "asset": "luma/wetland-planter", "x": -4.14, "z": -6.59, "rotation": 0 },
+      { "asset": "luma/woodland-lupine", "x": 2.05, "z": -5.84, "rotation": 1 },
+      { "asset": "luma/meadow-fern", "x": -2.26, "z": 6.86, "rotation": 0 },
+      { "asset": "luma/copperleaf-grove", "x": 8.76, "z": -5.5, "rotation": 1 },
+      { "asset": "luma/meadow-birch", "x": -7.38, "z": 0.81, "rotation": 1 }
+    ]
+  },
+  "rainharp-courtyard": {
+    "name": "Rainharp courtyard",
+    "items": [
+      { "asset": "luma/walkway-landing", "x": 0, "z": 10, "rotation": 2 },
+      { "asset": "luma/walkway-canopy", "x": 0, "z": 5, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/walkway-straight", "x": 0, "z": -4, "rotation": 0 },
+      { "asset": "luma/walkway-landing", "x": 0, "z": -8, "rotation": 0 },
+      { "asset": "luma/rainharp-collector", "x": 3.77, "z": -3.52, "rotation": 0 },
+      { "asset": "luma/rainharp-basin", "x": -3.15, "z": -2.52, "rotation": 1 },
+      { "asset": "luma/rainwater-channel", "x": -6.62, "z": -2.74, "rotation": 0 },
+      { "asset": "luma/wetland-planter", "x": -5.24, "z": -4.64, "rotation": 1 },
+      { "asset": "luma/wetland-planter", "x": -8.55, "z": -3.47, "rotation": 1 },
+      { "asset": "luma/wetland-planter", "x": 2.19, "z": 1.25, "rotation": 1 },
+      { "asset": "luma/woodland-lupine", "x": 2.11, "z": -6.74, "rotation": 3 },
+      { "asset": "luma/woodland-lupine", "x": -3.12, "z": 2.41, "rotation": 1 },
+      { "asset": "luma/meadow-fern", "x": -2.07, "z": -5.55, "rotation": 3 },
+      { "asset": "luma/meadow-fern", "x": 5.95, "z": -6.41, "rotation": 0 },
+      { "asset": "luma/copperleaf-grove", "x": 8.72, "z": -3.60, "rotation": 0 },
+      { "asset": "luma/meadow-birch", "x": -7.45, "z": -8.4, "rotation": 2 },
+      { "asset": "luma/meadow-birch", "x": 6.72, "z": 4.75, "rotation": 1 },
+      { "asset": "luma/woodland-juniper", "x": -3.63, "z": -8.07, "rotation": 0 },
+      { "asset": "luma/woodland-juniper", "x": 2.92, "z": -10.92, "rotation": 3 },
+      { "asset": "luma/court-bollard", "x": 1.61, "z": 9.9, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": -1.67, "z": -8.81, "rotation": 2 }
+    ]
+  },
+  "nursery-rill-fork": {
+    "name": "Forked nursery waterworks",
+    "items": [
+      { "asset": "luma/nursery-rill-cistern", "x": 0, "z": -4.2, "rotation": 0 },
+      { "asset": "luma/nursery-rill-straight", "x": 0, "z": -1.4, "rotation": 0 },
+      { "asset": "luma/nursery-rill-divider", "x": 0, "z": 1.4, "rotation": 0 },
+      { "asset": "luma/nursery-rill-sluice", "x": 2.8, "z": 1.4, "rotation": 1 },
+      { "asset": "luma/nursery-rill-reed-bed", "x": 5.6, "z": 1.4, "rotation": 1 },
+      { "asset": "luma/nursery-rill-elbow", "x": -2.8, "z": 1.4, "rotation": 3 },
+      { "asset": "luma/nursery-rill-reed-bed", "x": -2.8, "z": 4.2, "rotation": 0 }
+    ]
+  },
+  "nursery-rill-terrace": {
+    "name": "Switchback nursery terrace",
+    "items": [
+      { "asset": "luma/nursery-rill-cistern", "x": -2.8, "z": -4.2, "rotation": 0 },
+      { "asset": "luma/nursery-rill-sluice", "x": -2.8, "z": -1.4, "rotation": 0 },
+      { "asset": "luma/nursery-rill-elbow", "x": -2.8, "z": 1.4, "rotation": 0 },
+      { "asset": "luma/nursery-rill-straight", "x": 0, "z": 1.4, "rotation": 1 },
+      { "asset": "luma/nursery-rill-elbow", "x": 2.8, "z": 1.4, "rotation": 1 },
+      { "asset": "luma/nursery-rill-reed-bed", "x": 2.8, "z": -1.4, "rotation": 2 }
+    ]
+  },
+  "rainwater-garden": {
+    "name": "Rainwater garden",
+    "items": [
+      { "asset": "luma/rainwater-channel", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/garden-footbridge", "x": 0, "z": 0, "rotation": 0 },
+      { "asset": "luma/wetland-planter", "x": -2.13, "z": -2.42, "rotation": 1 },
+      { "asset": "luma/wetland-planter", "x": 2.13, "z": -2.42, "rotation": 1 },
+      { "asset": "luma/wetland-planter", "x": -2.13, "z": 2.42, "rotation": 1 },
+      { "asset": "luma/wetland-planter", "x": 2.13, "z": 2.42, "rotation": 1 },
+      { "asset": "luma/court-bollard", "x": -3.08, "z": 0.73, "rotation": 0 },
+      { "asset": "luma/court-bollard", "x": 3.08, "z": -0.73, "rotation": 0 }
+    ]
+  }
+}

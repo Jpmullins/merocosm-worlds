@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "blend": "saltglass-tern.blend",
+  "entries": [
+    {
+      "id": "luma/saltglass-tern",
+      "name": "Saltglass tern",
+      "target": "wildlife",
+      "category": "Coastal wildlife",
+      "collection": "saltglass-tern",
+      "rigidParts": ["TernBodyCenter", "TernLeftShoulder", "TernLeftWrist", "TernRightShoulder", "TernRightWrist", "TernTail"],
+      "timeline": { "name": "Low tide flight", "last": 65 },
+      "ambientClip": "Low tide flight"
+    }
+  ]
+}

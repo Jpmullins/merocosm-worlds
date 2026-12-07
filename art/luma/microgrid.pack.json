@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "blend": "microgrid.blend",
+  "entries": [
+    {
+      "id": "luma/microgrid-flywheel",
+      "name": "Microgrid flywheel store",
+      "target": "outdoor",
+      "category": "Campus power",
+      "collection": "microgrid-flywheel",
+      "rigidParts": ["MicrogridFlywheel", "MicrogridStoreNeedle"],
+      "timeline": { "name": "Spin up the energy reserve", "last": 289 }
+    },
+    {
+      "id": "luma/microgrid-console",
+      "name": "Microgrid power console",
+      "target": "outdoor",
+      "category": "Campus power",
+      "collection": "microgrid-console",
+      "rigidParts": ["MicrogridSolarNeedle", "MicrogridWindNeedle", "MicrogridLoadNeedle", "MicrogridFlowFlag"],
+      "timeline": { "name": "Read generation and draw", "last": 289 }
+    }
+  ]
+}

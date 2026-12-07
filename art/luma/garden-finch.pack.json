@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "blend": "garden-finch.blend",
+  "entries": [
+    {
+      "id": "luma/garden-finch",
+      "name": "Copper-capped garden finch",
+      "target": "wildlife",
+      "category": "Garden wildlife",
+      "collection": "garden-finch",
+      "rigidParts": [
+        "FinchBathOrigin", "FinchFlightTrack", "FinchBody", "FinchHead", "FinchLeftWing", "FinchRightWing",
+        "FinchTail", "FinchLeftFoot", "FinchRightFoot", "FinchWake1", "FinchWake2", "FinchDroplets"
+      ],
+      "timeline": { "name": "Bathe and take flight", "last": 289 }
+    },
+    {
+      "id": "luma/finch-birdbath",
+      "name": "Garden finch birdbath",
+      "target": "outdoor",
+      "category": "Garden wildlife",
+      "collection": "finch-birdbath",
+      "batchStatic": true
+    }
+  ]
+}

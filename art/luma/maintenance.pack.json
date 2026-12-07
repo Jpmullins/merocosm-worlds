@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "blend": "maintenance.blend",
+  "entries": [
+    {
+      "id": "luma/rotor-balancing-cell",
+      "name": "Rotor balancing cell",
+      "target": "furnishing",
+      "category": "Workstations",
+      "collection": "rotor-balancing-cell",
+      "ambientClip": "Rotor balancing",
+      "timeline": { "name": "Rotor balancing", "last": 265 }
+    },
+    {
+      "id": "luma/rotor-wash-cabinet",
+      "name": "Rotor wash cabinet",
+      "target": "furnishing",
+      "category": "Fixtures",
+      "collection": "rotor-wash-cabinet",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/acoustic-workshop-screen",
+      "name": "Acoustic workshop screen",
+      "target": "furnishing",
+      "category": "Fixtures",
+      "collection": "acoustic-workshop-screen",
+      "batchStatic": true
+    }
+  ]
+}

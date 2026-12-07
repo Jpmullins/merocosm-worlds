@@ -1,0 +1,11 @@
+{
+  "span": 14.8,
+  "lanes": [-1.22, 1.22],
+  "lowerDeck": 0.697,
+  "upperDeck": 3,
+  "cabinFloor": 0.159,
+  "hangerHeight": 2.846,
+  "sag": 0.44,
+  "boardingSeconds": 4,
+  "travelSeconds": 11
+}

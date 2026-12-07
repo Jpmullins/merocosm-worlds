@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "blend": "saltglass-headland.blend",
+  "entries": [
+    {
+      "id": "luma/saltglass-chalk-headland",
+      "name": "Saltglass chalk headland",
+      "target": "outdoor",
+      "category": "Coastal landscape",
+      "collection": "saltglass-chalk-headland",
+      "overviewCollection": "saltglass-chalk-headland-overview",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/saltglass-marram-dune",
+      "name": "Saltglass marram dune",
+      "target": "outdoor",
+      "category": "Coastal landscape",
+      "collection": "saltglass-marram-dune",
+      "overviewCollection": "saltglass-marram-dune-overview",
+      "batchStatic": true
+    }
+  ]
+}

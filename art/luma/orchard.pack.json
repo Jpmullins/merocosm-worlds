@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "blend": "orchard.blend",
+  "entries": [
+    {
+      "id": "luma/orchard-apricot",
+      "name": "Fruiting apricot",
+      "target": "outdoor",
+      "category": "Orchard and gardens",
+      "collection": "orchard-apricot",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/orchard-blossom",
+      "name": "Apricot in blossom",
+      "target": "outdoor",
+      "category": "Orchard and gardens",
+      "collection": "orchard-blossom",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/orchard-rill",
+      "name": "Ceramic irrigation rill",
+      "target": "outdoor",
+      "category": "Orchard and gardens",
+      "collection": "orchard-rill",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/orchard-scanner",
+      "name": "Orchard canopy scanner",
+      "target": "outdoor",
+      "category": "Instruments",
+      "collection": "orchard-scanner",
+      "timeline": { "name": "Canopy sweep", "last": 97 }
+    }
+  ]
+}

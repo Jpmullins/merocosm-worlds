@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LUMA campus in Omnicog</title>
+  <style>
+    body { font: 16px system-ui, sans-serif; background: #f3f5ef; color: #25423a; margin: 24px auto; max-width: 1400px; padding: 0 20px; }
+    header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+    h1 { font-size: 24px; margin: 0; }
+    nav, .organization-map-controls { display: flex; gap: 8px; flex-wrap: wrap; }
+    .sample-flights { margin-bottom: 10px; }
+    .preview-tools, .survey-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .preview-tools { justify-content: space-between; }
+    .survey-controls label { display: flex; align-items: center; gap: 7px; font-size: 14px; }
+    .survey-controls output { font-size: 14px; color: #42635a; }
+    .campus-tram { flex-basis: 100%; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .campus-tram h2 { margin: 0; font-size: 14px; }
+    .campus-tram p, .campus-tram output { margin: 0; font-size: 14px; color: #42635a; }
+    .campus-tram footer { display: flex; gap: 8px; }
+    .survey-team-status { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+    .survey-team-status li { display: grid; gap: 4px; max-width: 320px; border: 1px solid #b2cbc1; background: #f8fbf6; padding: 8px 10px; border-radius: 7px; font-size: 13px; }
+    .survey-team-status li[data-airframe="scout"] { border-color: #e3c5a9; background: #fff7ee; }
+    .survey-team-status li[data-airframe="relay"] { border-color: #c7bddf; background: #f8f4fc; }
+    .survey-relay-status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; }
+    button, select { font: inherit; border: 1px solid #b2cbc1; background: #f8fbf6; color: #25423a; border-radius: 8px; padding: 6px 11px; }
+    button[aria-pressed="true"] { color: #fff; background: #25423a; }
+    button:disabled { opacity: .55; }
+    .organization-map { position: relative; height: 76vh; min-height: 460px; overflow: hidden; border-radius: 14px; }
+    .organization-map-controls { position: absolute; top: 12px; right: 12px; }
+    canvas { display: block; touch-action: none; }
+  </style>
+</head>
+<body>
+  <main id="root"></main>
+  <script type="module" src="./preview.tsx"></script>
+</body>
+</html>

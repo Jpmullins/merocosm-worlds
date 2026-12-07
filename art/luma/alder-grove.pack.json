@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "blend": "alder-grove.blend",
+  "entries": [
+    {
+      "id": "luma/silver-alder",
+      "name": "Silver alder",
+      "target": "outdoor",
+      "category": "Woodland",
+      "collection": "silver-alder",
+      "overviewCollection": "silver-alder-overview",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/alder-coppice",
+      "name": "Alder coppice",
+      "target": "outdoor",
+      "category": "Woodland",
+      "collection": "alder-coppice",
+      "overviewCollection": "alder-coppice-overview",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/woodland-lady-fern",
+      "name": "Woodland lady fern",
+      "target": "outdoor",
+      "category": "Woodland",
+      "collection": "woodland-lady-fern",
+      "overviewCollection": "woodland-lady-fern-overview",
+      "batchStatic": true
+    }
+  ]
+}

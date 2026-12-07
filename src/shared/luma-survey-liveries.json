@@ -1,0 +1,6 @@
+{
+  "apricot": { "name": "Apricot", "color": "#E98B5B" },
+  "celadon": { "name": "Celadon", "color": "#62BA90" },
+  "glacier": { "name": "Glacier", "color": "#5AADD9" },
+  "iris": { "name": "Iris", "color": "#A487D9" }
+}

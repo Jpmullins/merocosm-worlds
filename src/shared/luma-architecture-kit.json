@@ -1,0 +1,50 @@
+{
+  "modules": {
+    "luma/arcade-plinth": { "name": "Arcade foundation", "width": 3.60, "depth": 3.60, "height": 0.22, "slot": "base" },
+    "luma/arcade-glass-bay": { "name": "Wraparound glass bay", "width": 3.56, "depth": 3.56, "height": 2.58, "slot": "bay" },
+    "luma/arcade-entry-bay": { "name": "Shaded entry bay", "width": 3.56, "depth": 3.56, "height": 2.58, "slot": "entry" },
+    "luma/arcade-service-bay": { "name": "Service workshop bay", "width": 3.56, "depth": 3.56, "height": 2.58, "slot": "bay" },
+    "luma/arcade-terrace": { "name": "Planted roof terrace", "width": 3.58, "depth": 3.58, "height": 0.88, "slot": "roof" },
+    "luma/arcade-lantern": { "name": "Ventilated roof lantern", "width": 3.58, "depth": 3.58, "height": 1.02, "slot": "roof" },
+    "luma/arcade-solar-roof": { "name": "Folded solar roof", "width": 3.58, "depth": 3.58, "height": 0.92, "slot": "roof" },
+    "luma/arcade-gallery-link": { "name": "Glazed gallery link", "width": 3.68, "depth": 1.60, "height": 1.89, "slot": "link" }
+  },
+  "buildings": {
+    "luma/sunroom-pavilion": {
+      "name": "Sunroom pavilion", "room": "habitat-conservatory", "entrance": { "x": 0, "z": 1.80 },
+      "columns": [
+        { "x": -3.60, "z": 0, "bays": ["luma/arcade-glass-bay"], "roof": "luma/arcade-terrace" },
+        { "x": 0, "z": 0, "bays": ["luma/arcade-entry-bay"], "roof": "luma/arcade-lantern" },
+        { "x": 3.60, "z": 0, "bays": ["luma/arcade-glass-bay"], "roof": "luma/arcade-terrace" }
+      ],
+      "links": []
+    },
+    "luma/switchback-workshop": {
+      "name": "Switchback workshop", "room": "habitat-airframe", "entrance": { "x": 1.80, "z": 3.60 },
+      "columns": [
+        { "x": -1.80, "z": 1.80, "bays": ["luma/arcade-service-bay"], "roof": "luma/arcade-solar-roof" },
+        { "x": 1.80, "z": 1.80, "bays": ["luma/arcade-entry-bay"], "roof": "luma/arcade-solar-roof" },
+        { "x": 1.80, "z": -1.80, "bays": ["luma/arcade-service-bay", "luma/arcade-glass-bay"], "roof": "luma/arcade-solar-roof" }
+      ],
+      "links": []
+    },
+    "luma/garden-terraces": {
+      "name": "Garden terraces", "room": "habitat-grow", "entrance": { "x": 1.80, "z": 3.60 },
+      "columns": [
+        { "x": -1.80, "z": -1.80, "bays": ["luma/arcade-glass-bay", "luma/arcade-glass-bay"], "roof": "luma/arcade-lantern" },
+        { "x": -1.80, "z": 1.80, "bays": ["luma/arcade-glass-bay"], "roof": "luma/arcade-terrace" },
+        { "x": 1.80, "z": 1.80, "bays": ["luma/arcade-entry-bay"], "roof": "luma/arcade-terrace" },
+        { "x": 1.80, "z": -1.80, "bays": ["luma/arcade-service-bay"], "roof": "luma/arcade-terrace" }
+      ],
+      "links": []
+    },
+    "luma/skybridge-studios": {
+      "name": "Skybridge studios", "room": "habitat", "entrance": { "x": -3.60, "z": 1.80 },
+      "columns": [
+        { "x": -3.60, "z": 0, "bays": ["luma/arcade-entry-bay", "luma/arcade-glass-bay"], "roof": "luma/arcade-lantern" },
+        { "x": 3.60, "z": 0, "bays": ["luma/arcade-service-bay", "luma/arcade-glass-bay"], "roof": "luma/arcade-solar-roof" }
+      ],
+      "links": [{ "x": 0, "y": 2.80, "z": 0.05, "asset": "luma/arcade-gallery-link", "turn": 0 }]
+    }
+  }
+}

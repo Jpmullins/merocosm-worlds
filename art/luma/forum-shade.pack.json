@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "blend": "forum-shade.blend",
+  "entries": [
+    {
+      "id": "luma/forum-louver-canopy",
+      "name": "Forum louver canopy",
+      "target": "outdoor",
+      "category": "Forum shade court",
+      "collection": "forum-louver-canopy",
+      "rigidParts": ["ForumRoofBlade1","ForumRoofBlade2","ForumRoofBlade3","ForumRoofBlade4","ForumRoofBlade5","ForumRoofBlade6","ForumRoofBlade7"],
+      "timeline": { "name": "Open the shading roof", "last": 193 }
+    },
+    {
+      "id": "luma/forum-terrace-screen",
+      "name": "Forum turning terrace screen",
+      "target": "outdoor",
+      "category": "Forum shade court",
+      "collection": "forum-terrace-screen",
+      "rigidParts": ["ForumSideVane1","ForumSideVane2","ForumSideVane3","ForumSideVane4","ForumSideVane5","ForumSideVane6"],
+      "timeline": { "name": "Turn the terrace screen", "last": 193 }
+    },
+    {
+      "id": "luma/forum-planter-seat",
+      "name": "Forum crescent planter seat",
+      "target": "outdoor",
+      "category": "Forum shade court",
+      "collection": "forum-planter-seat",
+      "batchStatic": true,
+      "lightSources": true
+    }
+  ]
+}

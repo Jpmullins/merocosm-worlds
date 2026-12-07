@@ -1,0 +1,9 @@
+{
+  "rise": 7,
+  "deckY": 0.235,
+  "portZ": 2.45,
+  "terracePortZ": 4,
+  "doorTravel": 0.86,
+  "doorClearance": 0.72,
+  "rideSpeed": 0.98
+}

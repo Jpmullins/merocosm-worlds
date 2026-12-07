@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "blend": "woodland.blend",
+  "entries": [
+    {
+      "id": "luma/woodland-lupine",
+      "name": "Violet woodland lupines",
+      "target": "outdoor",
+      "category": "Woodland",
+      "collection": "woodland-lupine"
+    },
+    {
+      "id": "luma/woodland-juniper",
+      "name": "Berrying shore juniper",
+      "target": "outdoor",
+      "category": "Woodland",
+      "collection": "woodland-juniper",
+      "batchStatic": true
+    },
+    {
+      "id": "luma/woodland-fallen-log",
+      "name": "Fallen alder nurse log",
+      "target": "outdoor",
+      "category": "Woodland",
+      "collection": "woodland-fallen-log",
+      "batchStatic": true
+    }
+  ]
+}

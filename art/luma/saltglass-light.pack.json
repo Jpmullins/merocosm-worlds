@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "blend": "saltglass-light.blend",
+  "entries": [
+    {
+      "id": "luma/saltglass-lighthouse",
+      "name": "Saltglass lighthouse",
+      "target": "outdoor",
+      "category": "Coastal",
+      "collection": "saltglass-lighthouse",
+      "rigidParts": ["FresnelRotor", "BeaconBeamOrigin", "BeaconBeamEnd"],
+      "timeline": { "name": "Fresnel rotation", "last": 289 },
+      "ambientClip": "Fresnel rotation",
+      "lightSources": true
+    },
+    {
+      "id": "luma/saltglass-causeway",
+      "name": "Saltglass causeway",
+      "target": "outdoor",
+      "category": "Walkways",
+      "collection": "saltglass-causeway",
+      "batchStatic": true,
+      "lightSources": true
+    },
+    {
+      "id": "luma/saltglass-inlet",
+      "name": "Saltglass inlet",
+      "target": "outdoor",
+      "category": "Coastal",
+      "collection": "saltglass-inlet",
+      "batchStatic": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "blend": "market-kit.blend",
+  "entries": [
+    {
+      "id": "luma/market-petal-mobile",
+      "name": "Market petal mobile",
+      "target": "outdoor",
+      "category": "Public art",
+      "collection": "market-petal-mobile",
+      "rigidParts": ["MarketLowerCrown", "MarketMiddleCrown", "MarketUpperCrown"],
+      "timeline": { "name": "Turning petals", "last": 289 },
+      "ambientClip": "Turning petals"
+    }
+  ]
+}

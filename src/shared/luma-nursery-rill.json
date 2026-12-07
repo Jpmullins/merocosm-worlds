@@ -1,0 +1,11 @@
+{
+  "cell": 2.8,
+  "pieces": {
+    "luma/nursery-rill-cistern": { "outlets": ["front"], "source": true },
+    "luma/nursery-rill-straight": { "inlet": "back", "outlets": ["front"] },
+    "luma/nursery-rill-elbow": { "inlet": "back", "outlets": ["right"] },
+    "luma/nursery-rill-divider": { "inlet": "back", "outlets": ["left", "right"] },
+    "luma/nursery-rill-sluice": { "inlet": "back", "outlets": ["front"] },
+    "luma/nursery-rill-reed-bed": { "inlet": "back", "outlets": [] }
+  }
+}

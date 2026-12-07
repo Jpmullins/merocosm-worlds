@@ -1,0 +1,85 @@
+{
+  "deckHeight": 0.235,
+  "corner": { "x": 2.1, "z": 2.1, "radius": 2.6 },
+  "junction": { "x": 0, "z": -0.5 },
+  "landing": [
+    { "z": 2, "y": 0.235 }, { "z": -0.2, "y": 0.235 }, { "z": -0.7, "y": 0.185 },
+    { "z": -1.3, "y": 0.109 }, { "z": -1.84, "y": 0.044 }, { "z": -2, "y": 0.009 }
+  ],
+  "courses": {
+    "luma/alder-canopy-ramp": {
+      "path": [
+        { "x": 0, "z": 7.6, "y": 0.235 },
+        { "x": 0, "z": 6.7, "y": 0.255 },
+        { "x": 0.13, "z": 5.8, "y": 0.39 },
+        { "x": 0.42, "z": 4.7, "y": 0.615 },
+        { "x": 0.70, "z": 3.3, "y": 0.918 },
+        { "x": 0.87, "z": 2.0, "y": 1.192 },
+        { "x": 0.98, "z": 0.3, "y": 1.560 },
+        { "x": 0.89, "z": -1.2, "y": 1.892 },
+        { "x": 0.65, "z": -2.75, "y": 2.226 },
+        { "x": 0.31, "z": -4.40, "y": 2.578 },
+        { "x": 0.10, "z": -5.55, "y": 2.815 },
+        { "x": 0, "z": -6.8, "y": 2.980 },
+        { "x": 0, "z": -7.6, "y": 3.000 }
+      ]
+    },
+    "luma/range-gallery-shelter": {
+      "path": [
+        { "x": 0, "z": 3.2, "y": 0.235 },
+        { "x": 0.02, "z": 2.1, "y": 0.235 },
+        { "x": 0.34, "z": 1.22, "y": 0.235 },
+        { "x": 0.50, "z": 0.43, "y": 0.235 },
+        { "x": 0.43, "z": -0.39, "y": 0.235 },
+        { "x": 0.18, "z": -1.26, "y": 0.235 },
+        { "x": 0.05, "z": -2.15, "y": 0.235 },
+        { "x": 0, "z": -3.2, "y": 0.235 }
+      ]
+    },
+    "luma/alder-canopy-overlook": {
+      "terminal": "Canopy overlook",
+      "path": [
+        { "x": 0, "z": 3.4, "y": 3.00 },
+        { "x": 0, "z": 2.25, "y": 3.00 },
+        { "x": -0.20, "z": 1.20, "y": 3.00 },
+        { "x": -0.09, "z": 0.32, "y": 3.00 },
+        { "x": 0.37, "z": -0.31, "y": 3.00 },
+        { "x": 0.99, "z": -0.53, "y": 3.00 },
+        { "x": 1.54, "z": -0.39, "y": 3.00 },
+        { "x": 1.91, "z": 0.04, "y": 3.00 },
+        { "x": 2.10, "z": 0.88, "y": 3.00 },
+        { "x": 2.10, "z": 2.05, "y": 3.00 }
+      ]
+    },
+    "luma/sky-garden-terrace": {
+      "terminal": "Sky garden",
+      "path": [
+        { "x": 0, "z": 4, "y": 7.235 },
+        { "x": 0, "z": 1.5, "y": 7.235 },
+        { "x": 0.08, "z": -0.5, "y": 7.235 },
+        { "x": 0.37, "z": -2.72, "y": 7.235 }
+      ]
+    }
+  },
+  "ports": {
+    "luma/walkway-straight": [{ "x": 0, "z": 2, "face": 0 }, { "x": 0, "z": -2, "face": 2 }],
+    "luma/sweeper-court": [{ "x": 0, "z": 4.35, "face": 0 }, { "x": 0, "z": -4.35, "face": 2 }],
+    "luma/promenade-moving-walk": [{ "x": 0, "z": 3, "face": 0 }, { "x": 0, "z": -3, "face": 2 }],
+    "luma/promenade-transfer-deck": [{ "x": 0, "z": 1.5, "face": 0 }, { "x": 0, "z": -1.5, "face": 2 }],
+    "luma/promenade-landing": [{ "x": 0, "z": 2, "face": 0 }],
+    "luma/walkway-corner": [{ "x": -0.5, "z": 2.1, "face": 0 }, { "x": 2.1, "z": -0.5, "face": 1 }],
+    "luma/walkway-canopy": [{ "x": 0, "z": 3, "face": 0 }, { "x": 0, "z": -3, "face": 2 }],
+    "luma/walkway-junction": [{ "x": 0, "z": 2.1, "face": 0 }, { "x": 2.6, "z": -0.5, "face": 1 }, { "x": -2.6, "z": -0.5, "face": 3 }],
+    "luma/walkway-landing": [{ "x": 0, "z": 2, "face": 0 }],
+    "luma/quay-bridge": [{ "x": -5.4, "z": 0, "face": 3 }, { "x": 5.4, "z": 0, "face": 1 }],
+    "luma/alder-footbridge": [{ "x": -3.1, "z": 0, "face": 3 }, { "x": 3.1, "z": 0, "face": 1 }],
+    "luma/meridian-deck": [{ "x": 0, "z": 3.2, "face": 0 }, { "x": 0, "z": -3.2, "face": 2 }],
+    "luma/saltglass-causeway": [{ "x": 0, "z": 3.4, "face": 0 }, { "x": 0, "z": -3.4, "face": 2 }],
+    "luma/alder-canopy-ramp": [{ "x": 0, "z": 7.6, "face": 0 }, { "x": 0, "z": -7.6, "face": 2, "y": 3 }],
+    "luma/alder-canopy-overlook": [{ "x": 0, "z": 3.4, "face": 0, "y": 3 }],
+    "luma/range-gallery-shelter": [{ "x": 0, "z": 3.2, "face": 0 }, { "x": 0, "z": -3.2, "face": 2 }],
+    "luma/sky-garden-lift": [{ "x": 0, "z": 2.45, "face": 0 }, { "x": 0, "z": -2.45, "face": 2, "floorOffset": 1 }],
+    "luma/sky-garden-terrace": [{ "x": 0, "z": 4, "face": 0, "floorOffset": 1 }],
+    "luma/tide-ferry-crossing": [{ "x": 0, "z": 10.55, "face": 0 }, { "x": 0, "z": -10.55, "face": 2 }]
+  }
+}

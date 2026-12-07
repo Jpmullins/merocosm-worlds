@@ -1,0 +1,7 @@
+[
+  { "id": "tide-optics", "asset": "luma/saltglass-optical-bench", "x": -1.94, "z": -1.70, "rotation": 0, "scale": 1 },
+  { "id": "tidal-archive", "asset": "luma/saltglass-sample-archive", "x": 2.35, "z": -3.17, "rotation": 0, "scale": 1 },
+  { "id": "inlet-chart", "asset": "luma/saltglass-chart-table", "x": 1.85, "z": 0.79, "rotation": 1, "scale": 1 },
+  { "id": "lab-seat", "asset": "luma/waiting-bench", "x": -3.61, "z": 1.83, "rotation": 1, "scale": 1 },
+  { "id": "lab-planting", "asset": "luma/planter", "x": 3.48, "z": 3.44, "rotation": 0, "scale": 0.79 }
+]

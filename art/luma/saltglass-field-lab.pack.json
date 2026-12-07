@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "blend": "saltglass-field-lab.blend",
+  "entries": [
+    {
+      "id": "luma/saltglass-optical-bench",
+      "name": "Saltglass optical bench",
+      "target": "furnishing",
+      "category": "Coastal lab",
+      "collection": "saltglass-optical-bench",
+      "rigidParts": ["SaltglassOpticalTray", "SaltglassReadingHead"],
+      "timeline": { "name": "Read water samples", "last": 201 },
+      "ambientClip": "Read water samples"
+    },
+    {
+      "id": "luma/saltglass-sample-archive",
+      "name": "Saltglass sample archive",
+      "target": "furnishing",
+      "category": "Coastal lab",
+      "collection": "saltglass-sample-archive",
+      "rigidParts": ["SaltglassArchiveRotor"],
+      "timeline": { "name": "Index the sample carousel", "last": 255 },
+      "ambientClip": "Index the sample carousel"
+    },
+    {
+      "id": "luma/saltglass-chart-table",
+      "name": "Saltglass chart table",
+      "target": "furnishing",
+      "category": "Coastal lab",
+      "collection": "saltglass-chart-table",
+      "batchStatic": true
+    }
+  ]
+}
