@@ -12,7 +12,16 @@
       "types": "./build/src/index.d.ts",
       "import": "./build/src/index.js"
     },
-    "./styles.css": "./src/worlds.css"
+    "./styles.css": "./src/worlds.css",
+    "./ui/*": {
+      "types": "./build/src/ui/*.d.ts",
+      "import": "./build/src/ui/*.js"
+    },
+    "./shared/*": {
+      "types": "./build/src/shared/*.d.ts",
+      "import": "./build/src/shared/*.js"
+    },
+    "./shared/*.json": "./build/src/shared/*.json"
   },
   "files": [
     "build/src",
@@ -23,11 +32,13 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "check": "tsc --noEmit",
-    "build": "tsc && vite build",
+    "build": "npm run build:library && vite build",
     "test": "tsc && node --test build/tests/*.test.js",
     "preview": "vite preview --host 127.0.0.1",
     "assets:publish": "node scripts/publish-luma-assets.mjs",
-    "assets:blender": "tsc && node scripts/build-luma-blender-library.mjs"
+    "assets:blender": "tsc && node scripts/build-luma-blender-library.mjs",
+    "build:library": "tsc && node scripts/copy-catalogs.mjs",
+    "prepack": "npm run build:library"
   },
   "dependencies": {
     "@a2ui/react": "0.16.1",
