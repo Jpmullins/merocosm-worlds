@@ -105,7 +105,7 @@ export function SiteKitEditor({ name, layout, interior=false, selection, placeme
     setImportError('')
     setImporting(true)
     try {
-      if (file.size>worldFileByteLimit) throw new Error('Choose an Merocosm world file under 512 KiB.')
+      if (file.size>worldFileByteLimit) throw new Error('Choose a Merocosm world file under 512 KiB.')
       onDesign(readWorldObject(await file.text()))
       setGenerator(false)
     } catch (cause) {

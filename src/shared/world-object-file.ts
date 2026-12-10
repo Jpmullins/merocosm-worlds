@@ -28,7 +28,7 @@ export function readWorldObject(source:string):GeneratedAssembly {
   if (!result.success) {
     const issue = result.error.issues[0]
     const path = issue?.path.join('.')
-    throw new Error(path === 'format' ? 'Choose an Merocosm world artifact or world object export.' :
+    throw new Error(path === 'format' ? 'Choose a Merocosm world artifact or world object export.' :
       path ? `${path} — ${issue.message}` : issue?.message ?? 'Review the world file.')
   }
   return result.data.format === objectFormat ? result.data.object : artifactStand(result.data.artifact)
