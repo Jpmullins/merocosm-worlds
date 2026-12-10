@@ -148,7 +148,7 @@ def export_markers(path, objects):
 
 
 models = {'standing-console':lambda:console(False),'spectral-console':lambda:console(True),'service-cabinet':cabinet}
-with TemporaryDirectory(prefix='omnicog-luma-consoles-') as temporary:
+with TemporaryDirectory(prefix='merocosm-luma-consoles-') as temporary:
     kit.OUTPUT = Path(temporary)
     for index, (name, build) in enumerate(models.items()):
         before = set(bpy.context.scene.objects)

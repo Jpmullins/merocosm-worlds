@@ -15,7 +15,7 @@ import { download } from './download.js'
 import { useArtifactSignals } from './world-readings-store.js'
 import type { ArtifactReadings } from './world-readings-store.js'
 
-const catalogId = 'urn:omnicog:a2ui:world-artifact:1'
+const catalogId = 'urn:merocosm:a2ui:world-artifact:1'
 const surfaceId = 'world-artifact'
 const Actions = createContext<{
   write:(id:string,value:string,initial:string)=>void

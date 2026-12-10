@@ -304,7 +304,7 @@ if __name__ == '__main__':
     models = [('cultivation-station', grow_station, True), ('seedling-rack', seedling_rack, False),
               ('dispatch-station', dispatch_station, True), ('dispatch-rack', dispatch_rack, False),
               ('optics-station', optics_station, True), ('optical-archive', optical_archive, False)]
-    with TemporaryDirectory(prefix='omnicog-luma-workrooms-') as temporary:
+    with TemporaryDirectory(prefix='merocosm-luma-workrooms-') as temporary:
         output = Path(temporary)
         finished_dir = output / 'finished'
         finished_dir.mkdir()

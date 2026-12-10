@@ -20,7 +20,7 @@ export function animateWaterMaterial(material:MeshStandardMaterial,flow:Generate
   const speed = flow?.speed??defaultWaterFlow.speed
   const strength = flow?.ripple??defaultWaterFlow.ripple
   material.userData.generatedWater=true
-  material.customProgramCacheKey=()=>'omnicog-generated-water'
+  material.customProgramCacheKey=()=>'merocosm-generated-water'
   material.onBeforeCompile=shader=>{
     shader.uniforms.worldWaterTime=environment.time
     shader.uniforms.worldWaterWind=environment.wind

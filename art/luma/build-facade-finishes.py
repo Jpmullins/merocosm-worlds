@@ -1,4 +1,4 @@
-"""Compare the Omnicog facade finishes on four editable Blender assemblies."""
+"""Compare the Merocosm facade finishes on four editable Blender assemblies."""
 
 from functools import cache
 from importlib.util import module_from_spec, spec_from_file_location

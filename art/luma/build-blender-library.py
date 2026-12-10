@@ -1,4 +1,4 @@
-"""Assemble the Omnicog catalog into a portable Blender Asset Browser library."""
+"""Assemble the Merocosm catalog into a portable Blender Asset Browser library."""
 
 from collections import defaultdict
 from json import dumps, loads
@@ -15,7 +15,7 @@ from mathutils import Vector
 SOURCE = Path(__file__).resolve().parent
 ROOT = SOURCE.parents[1]
 PUBLIC = ROOT/'public'
-LIBRARY = 'Omnicog LUMA.blend'
+LIBRARY = 'Merocosm LUMA.blend'
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(SOURCE))
 import surface_materials
@@ -72,14 +72,14 @@ MATERIALS = {
 
 
 def catalog_uuid(path):
-    return str(uuid5(NAMESPACE_URL, 'omnicog://blender-assets/' + path))
+    return str(uuid5(NAMESPACE_URL, 'merocosm://blender-assets/' + path))
 
 
 def set_asset(block, identifier, path, description, tags, thumbnail):
     block.asset_mark()
-    block['omnicog_asset_id'] = identifier
+    block['merocosm_asset_id'] = identifier
     info = block.asset_data
-    info.author = 'Omnicog LUMA'
+    info.author = 'Merocosm LUMA'
     info.description = description
     info.catalog_id = catalog_uuid(path)
     for tag in dict.fromkeys(tags):
@@ -241,7 +241,7 @@ def make_finishes():
         material.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value = color
         surface_materials.dress([material],packed=True)
         material.name = name
-        path = 'Omnicog LUMA/Materials'
+        path = 'Merocosm LUMA/Materials'
         set_asset(material,'material/'+finish,path,
             f'LUMA {name.lower()} with packed color, roughness and normal maps.',
             ['Materials','Surface',name],f'luma-materials/{finish}-color.png')
@@ -324,7 +324,7 @@ def build(entries, output):
     masters = source_collections(entries)
     share_architecture_modules(masters)
     assets,reports,colorways = {},[],{}
-    catalog_paths = {'Omnicog LUMA'}
+    catalog_paths = {'Merocosm LUMA'}
     for entry in sorted(entries,key=lambda item:item['group']=='layout'):
         key,group = entry['id'],entry['groupLabel']
         if key in masters:
@@ -341,10 +341,10 @@ def build(entries, output):
             source = 'Worlds layout'
         else:
             model = import_export(entry)
-            source = 'Omnicog GLB'
+            source = 'Merocosm GLB'
         model.name = entry['name']
         actions = animation_names(model)
-        path = 'Omnicog LUMA/'+group
+        path = 'Merocosm LUMA/'+group
         if entry.get('category'):
             catalog_paths.add(path)
             path += '/'+entry['category']
@@ -352,7 +352,7 @@ def build(entries, output):
         tags = [group,entry.get('category',group),*key.removeprefix('luma/').replace('-',' ').split()]
         if actions:
             tags.append('Animated')
-        description = f"{entry['name']}. {source}. Omnicog ID {key}."
+        description = f"{entry['name']}. {source}. Merocosm ID {key}."
         set_asset(model,key,path,description,tags,entry['thumbnail'])
         assets[key] = model
         reports.append({'id':key,'name':model.name,'catalog':path,'source':source,'actions':actions,
@@ -365,7 +365,7 @@ def build(entries, output):
             material.asset_clear()
     for material,path in make_finishes():
         catalog_paths.add(path)
-        reports.append({'id':material['omnicog_asset_id'],'name':material.name,'catalog':path,'type':'material'})
+        reports.append({'id':material['merocosm_asset_id'],'name':material.name,'catalog':path,'type':'material'})
     scene = showcase(assets)
     bpy.ops.file.pack_all()
     bpy.context.preferences.filepaths.save_version = 0
@@ -374,8 +374,8 @@ def build(entries, output):
         f'{catalog_uuid(path)}:{path}:{path.rsplit("/",1)[-1]}\n' for path in sorted(catalog_paths)),encoding='utf-8')
     (output/'asset-index.json').write_text(dumps({'library':LIBRARY,'assets':reports},indent=2)+'\n',encoding='utf-8')
     (output/'Start here.txt').write_text(
-        'OMNICOG LUMA BLENDER ASSETS\n\n'
-        'Open Omnicog LUMA.blend to explore the survey promenade showcase. The LUMA Assets workspace opens the Asset Browser.\n'
+        'MEROCOSM LUMA BLENDER ASSETS\n\n'
+        'Open Merocosm LUMA.blend to explore the survey promenade showcase. The LUMA Assets workspace opens the Asset Browser.\n'
         'In any Blender project, add this folder under Preferences > File Paths > Asset Libraries.\n'
         'In the Asset Browser, pick the library and drag a model into your scene. Use Append (Reuse Data) to edit local copies.\n'
         'Keep blender_assets.cats.txt next to the library so the categories show up.\n\n'
@@ -394,7 +394,7 @@ def verify(entries, output):
     materials = [material for material in bpy.data.materials if material.asset_data]
     expected = {entry['id'] for entry in entries}
     assert len(physical) == len(expected)
-    assert {asset['omnicog_asset_id'] for asset in physical} == expected
+    assert {asset['merocosm_asset_id'] for asset in physical} == expected
     assert len(materials)==len(MATERIALS)
     paths = (output/'blender_assets.cats.txt').read_text().splitlines()
     catalogs = {line.split(':',1)[0] for line in paths if ':' in line}
@@ -402,7 +402,7 @@ def verify(entries, output):
     assert all(asset.preview and all(asset.preview.image_size) for asset in physical+materials)
     assert all(image.packed_file for image in bpy.data.images if image.source=='FILE' and image.users)
     assert not bpy.data.libraries
-    indexed = {collection['omnicog_asset_id']:collection for collection in physical}
+    indexed = {collection['merocosm_asset_id']:collection for collection in physical}
     assert 'Canopy sweep' in {name.split('.')[0] for name in animation_names(indexed['survey-skylark'])}
     for key,building in ARCHITECTURE['buildings'].items():
         expected_parts = sum(len(column['bays'])+2 for column in building['columns']) + len(building['links'])
@@ -410,7 +410,7 @@ def verify(entries, output):
         assert len(parts) == expected_parts
         for part in parts:
             assert part.instance_collection, f'{key} is missing a module instance'
-            asset = part.instance_collection['omnicog_asset_id']
+            asset = part.instance_collection['merocosm_asset_id']
             assert asset in ARCHITECTURE['modules'] and part.instance_collection == indexed[asset]
     for key in ('luma/workstation','survey-kingfisher','luma/waterline-profiler','survey-scout','luma/campus-tram','luma/sampling-station','luma/aerial-survey-station','luma-studio','luma/meadow-butterfly','luma/canopy-mobile','luma/tide-sampler'):
         assert animation_names(indexed[key]), f'{key} is missing its actions'

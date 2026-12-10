@@ -1,5 +1,5 @@
 {
-  "name": "@omnicog/worlds",
+  "name": "@merocosm/worlds",
   "version": "0.1.0",
   "description": "LUMA world renderer, scene formats, and asset tools",
   "type": "module",

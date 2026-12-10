@@ -5,8 +5,8 @@ import { worldArtifact } from './world-artifact.js'
 import type { WorldArtifact } from './world-artifact.js'
 
 export const worldFileByteLimit = 512 * 1024
-const artifactFormat = 'omnicog.world-artifact.v1'
-const objectFormat = 'omnicog.world-object.v1'
+const artifactFormat = 'merocosm.world-artifact.v1'
+const objectFormat = 'merocosm.world-object.v1'
 const worldFile = z.discriminatedUnion('format', [
   z.strictObject({ format:z.literal(artifactFormat), artifact:worldArtifact }),
   z.strictObject({ format:z.literal(objectFormat), object:generatedAssembly }),
@@ -23,12 +23,12 @@ export function writeWorldObject({ design,artifact,motionInputs,rotation,elevati
 export function readWorldObject(source:string):GeneratedAssembly {
   let json:unknown
   try { json = JSON.parse(source) }
-  catch { throw new Error('Choose a readable Omnicog JSON file.') }
+  catch { throw new Error('Choose a readable Merocosm JSON file.') }
   const result = worldFile.safeParse(json)
   if (!result.success) {
     const issue = result.error.issues[0]
     const path = issue?.path.join('.')
-    throw new Error(path === 'format' ? 'Choose an Omnicog world artifact or world object export.' :
+    throw new Error(path === 'format' ? 'Choose an Merocosm world artifact or world object export.' :
       path ? `${path} — ${issue.message}` : issue?.message ?? 'Review the world file.')
   }
   return result.data.format === objectFormat ? result.data.object : artifactStand(result.data.artifact)

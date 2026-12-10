@@ -91,7 +91,7 @@ function Preview() {
 
   return <main className="preview-shell">
     <header className="preview-header">
-      <h1>OmniCog Worlds</h1>
+      <h1>Merocosm Worlds</h1>
       <div className="preview-file-actions">
         <button type="button" onClick={() => fileInput.current?.click()}>Open scene</button>
         <button type="button" onClick={() => {

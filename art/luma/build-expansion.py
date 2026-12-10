@@ -235,7 +235,7 @@ if __name__ == '__main__':
     campus.ink, campus.lamp = white, warm
 
     models = {'greenhouse': greenhouse, 'supply-depot': depot, 'observatory': observatory}
-    with TemporaryDirectory(prefix='omnicog-luma-expansion-') as temporary:
+    with TemporaryDirectory(prefix='merocosm-luma-expansion-') as temporary:
         kit.OUTPUT = Path(temporary)
         finished = kit.OUTPUT / 'finished'
         finished.mkdir()

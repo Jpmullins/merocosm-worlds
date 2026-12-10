@@ -144,7 +144,7 @@ if __name__ == '__main__':
     lens=rgb('Seafoam optical glass','A4F1DB',.22,.22,1.37)
     warm=rgb('Warm amber lamp','FFD5AE',.30,.16,1.11)
     models={'survey-drone':lambda:shell(True),'survey-drone-overview':lambda:shell(False),'survey-impeller':impeller}
-    with TemporaryDirectory(prefix='omnicog-luma-survey-') as temporary:
+    with TemporaryDirectory(prefix='merocosm-luma-survey-') as temporary:
         output=Path(temporary)
         kit.OUTPUT=output
         finished=output/'finished'

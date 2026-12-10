@@ -179,7 +179,7 @@ if __name__ == '__main__':
     scene.name = 'LUMA ground mobility'
     layer = bpy.context.view_layer
     models = {'service-rover': rover, 'service-rover-wheel': wheel, 'rover-transfer-bay': transfer_bay, 'campus-crossing': crossing}
-    with TemporaryDirectory(prefix='omnicog-luma-mobility-') as temporary:
+    with TemporaryDirectory(prefix='merocosm-luma-mobility-') as temporary:
         kit.OUTPUT = Path(temporary)
         finished = kit.OUTPUT/'finished'
         finished.mkdir()

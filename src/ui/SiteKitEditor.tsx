@@ -105,7 +105,7 @@ export function SiteKitEditor({ name, layout, interior=false, selection, placeme
     setImportError('')
     setImporting(true)
     try {
-      if (file.size>worldFileByteLimit) throw new Error('Choose an Omnicog world file under 512 KiB.')
+      if (file.size>worldFileByteLimit) throw new Error('Choose an Merocosm world file under 512 KiB.')
       onDesign(readWorldObject(await file.text()))
       setGenerator(false)
     } catch (cause) {
@@ -167,7 +167,7 @@ export function SiteKitEditor({ name, layout, interior=false, selection, placeme
         <button type="button" className="quiet" disabled={!canGenerate} onClick={()=>worldFile.current?.click()}>
           {importing ? 'Reading file…' : 'Import world file'}
         </button>
-        <input type="file" hidden ref={worldFile} accept=".json,application/json" aria-label="Omnicog world file"
+        <input type="file" hidden ref={worldFile} accept=".json,application/json" aria-label="Merocosm world file"
           onChange={event=>{
             const file = event.currentTarget.files?.[0]
             event.currentTarget.value = ''

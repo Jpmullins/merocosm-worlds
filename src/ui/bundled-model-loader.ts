@@ -8,7 +8,7 @@ export function bundledModelLoader() {
   if (document.location.protocol === 'file:') {
     loader.register(parser => {
       parser.textureLoader = new TextureLoader(loader.manager)
-      return { name: 'OmnicogBundledImages' }
+      return { name: 'MerocosmBundledImages' }
     })
   }
   return loader

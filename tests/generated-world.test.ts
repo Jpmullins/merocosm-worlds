@@ -101,9 +101,9 @@ test('World files recreate the saved panel or the complete animated object at a 
   assert.equal(panel.design.name,'Celadon information stand')
   assert.equal(panel.design.joints?.length,0)
   assert.throws(()=>readWorldObject(file.replace('"rate": "rate"','"rate": "unknown"')), /Bind moving geometry/)
-  assert.throws(()=>readWorldObject(file.replace('world-object.v1','world-object.v2')), /Omnicog world artifact/)
-  assert.throws(()=>readWorldObject('{oops'), /readable Omnicog JSON/)
-  assert.throws(()=>readWorldObject(JSON.stringify({ format:'omnicog.world-object.v1',object:{ ...assembly,x:1 } })),/unrecognized key/i)
+  assert.throws(()=>readWorldObject(file.replace('world-object.v1','world-object.v2')), /Merocosm world artifact/)
+  assert.throws(()=>readWorldObject('{oops'), /readable Merocosm JSON/)
+  assert.throws(()=>readWorldObject(JSON.stringify({ format:'merocosm.world-object.v1',object:{ ...assembly,x:1 } })),/unrecognized key/i)
 })
 
 test('Custom turned profiles and extruded outlines render within their declared footprint and survive export', () => {

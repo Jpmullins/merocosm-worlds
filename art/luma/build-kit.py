@@ -271,7 +271,7 @@ def floor_deck():
 
 
 if __name__ == '__main__':
-    exports = TemporaryDirectory(prefix='omnicog-luma-')
+    exports = TemporaryDirectory(prefix='merocosm-luma-')
     OUTPUT = Path(exports.name)
     workstation()
     bpy.ops.wm.read_factory_settings(use_empty=True)

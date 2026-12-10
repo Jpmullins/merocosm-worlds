@@ -160,7 +160,7 @@ if __name__ == '__main__':
         'survey-hub': lambda: workshop(True), 'survey-hub-overview': lambda: workshop(False),
         'survey-hub-apron': hub_apron,
     }
-    with TemporaryDirectory(prefix='omnicog-survey-hub-') as path:
+    with TemporaryDirectory(prefix='merocosm-survey-hub-') as path:
         kit.OUTPUT = Path(path)
         for name, build in models.items():
             collection = bpy.data.collections.new(name)

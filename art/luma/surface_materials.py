@@ -134,7 +134,7 @@ def dress(materials, packed=False):
 
 
 def disconnect(inputs):
-    """Keep the Omnicog GLBs compact. The palette remains on the glTF material."""
+    """Keep the Merocosm GLBs compact. The palette remains on the glTF material."""
     for tree,socket in inputs:
         for link in list(socket.links):
             tree.links.remove(link)

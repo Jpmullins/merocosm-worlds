@@ -19,7 +19,7 @@ room=loads((ROOT/'src/shared/luma-seed-lab-room.json').read_text())
 args=sys.argv[sys.argv.index('--')+1:]
 bpy.ops.wm.open_mainfile(filepath=str(SOURCE/'propagation-lab.blend'))
 scene=bpy.context.scene
-props=bpy.data.collections.new('Furnishings from Omnicog Worlds')
+props=bpy.data.collections.new('Furnishings from Merocosm Worlds')
 scene.collection.children.link(props)
 
 

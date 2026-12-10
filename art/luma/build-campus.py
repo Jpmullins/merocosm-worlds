@@ -246,7 +246,7 @@ if __name__ == '__main__':
               'instrument-bench': instrument_bench, 'review-table': review_table,
               'campus-waypoint': waypoint, 'waiting-bench': seating}
 
-    with TemporaryDirectory(prefix='omnicog-luma-campus-') as temporary:
+    with TemporaryDirectory(prefix='merocosm-luma-campus-') as temporary:
         kit.OUTPUT = Path(temporary)
         finished = kit.OUTPUT / 'finished'
         finished.mkdir()

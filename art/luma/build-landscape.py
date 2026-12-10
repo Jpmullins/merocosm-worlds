@@ -249,7 +249,7 @@ def meadow_strip():
 models = {'serviceberry-tree': lambda: tree(False), 'apricot-tree': lambda: tree(True),
           'rain-garden': rain_garden, 'garden-pavilion': pavilion, 'path-light': path_light,
           'meadow-strip': meadow_strip}
-with TemporaryDirectory(prefix='omnicog-luma-landscape-') as temporary:
+with TemporaryDirectory(prefix='merocosm-luma-landscape-') as temporary:
     kit.OUTPUT = Path(temporary)
     for index, (name, build) in enumerate(models.items()):
         before = set(bpy.context.scene.objects)

@@ -196,7 +196,7 @@ if __name__ == '__main__':
     scene = bpy.context.scene
     scene.name = 'LUMA flight yard'
     layer = bpy.context.view_layer
-    with TemporaryDirectory(prefix='omnicog-luma-flight-yard-') as temporary:
+    with TemporaryDirectory(prefix='merocosm-luma-flight-yard-') as temporary:
         kit.OUTPUT = Path(temporary)
         finished = kit.OUTPUT / 'finished'
         finished.mkdir()
